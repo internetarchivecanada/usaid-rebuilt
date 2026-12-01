@@ -22,6 +22,8 @@ DESC = (
     "and files the Wayback Machine saved."
 )
 LABS = "https://wayback-labs.sf.archive.org/"
+# Date of the last passing accessibility check (security-accessibility-checks.md); update after each re-run.
+A11Y_ISO, A11Y_TEXT = "2026-11-30", "November 30, 2026"
 B = "./"  # relative on index/about; the 404 page switches to SITE so it works at any depth
 MAIL = "mailto:info@archive.org?subject=USAID%2C%20Rebuilt"
 
@@ -198,6 +200,12 @@ def page(title, body, desc, cur, path):
 <p>See also: <a href="https://wayback-labs.sf.archive.org/">other Wayback Machine Labs experiments</a>.</p>
 <p>Feedback? <a href="{MAIL}">Email us</a></p>
 <p>Last updated <time datetime="{BUILT_ISO}">{BUILT_TEXT}</time></p>
+<!-- explorer-checks:note -->
+<p class="explorer-checks-note" style="font-size:clamp(0.8333rem, 0.875em, 1rem);margin:1em 0 0">
+  Meets WCAG 2.2 Level AA accessibility (and WCAG 2.1 AA and 2.0 AA), checked
+  <time datetime="{A11Y_ISO}">{A11Y_TEXT}</time> by automated tests and manual review.
+</p>
+<!-- /explorer-checks:note -->
 </div></footer>
 </body>
 </html>
