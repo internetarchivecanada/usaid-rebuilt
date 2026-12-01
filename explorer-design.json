@@ -1,10 +1,25 @@
 {
   "checked": "2026-11-30",
   "optional": {
-    "disclaimer": {"decision": "yes", "note": "footer: not an official USAID or U.S. government publication"},
-    "source-credit": {"decision": "yes", "note": "footer names the Wayback Machine and the Internet Archive"},
-    "see-also": {"decision": "yes", "note": "header links Wayback Labs; the page itself links ten related rebuilds"},
-    "democracys-library": {"decision": "no", "note": "a Wayback Machine Labs project"},
-    "wayback-labs": {"decision": "yes", "note": "already a Wayback Labs tile"}
+    "disclaimer": {
+      "decision": "yes",
+      "note": "footer: not an official USAID or U.S. government publication"
+    },
+    "see-also": {
+      "decision": "yes",
+      "note": "footer links Wayback Labs; the page itself links ten related rebuilds"
+    },
+    "democracys-library": {
+      "decision": "no",
+      "note": "a Wayback Machine Labs project"
+    },
+    "wayback-labs": {
+      "decision": "yes",
+      "note": "already a Wayback Labs tile"
+    },
+    "credit-line": {
+      "decision": "n/a",
+      "note": "the source is the Wayback Machine, which has no archive.org/details collection page; the footer names and links it"
+    }
   }
 }

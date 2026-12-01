@@ -118,6 +118,7 @@ def page(title, body, desc, cur, path):
 <footer><div class="wrap">
 <p>A Wayback Machine Labs experiment, Internet Archive; not an official USAID or U.S. government publication.</p>
 <p>Every page and file comes from the <a href="https://web.archive.org/">Wayback Machine</a> at the <a href="https://archive.org/">Internet Archive</a>.</p>
+<p>See also: <a href="https://wayback-labs.sf.archive.org/">other Wayback Machine Labs experiments</a>.</p>
 <p>Feedback? <a href="{MAIL}">Email us</a></p>
 <p>Last updated <time datetime="{BUILT_ISO}">{BUILT_TEXT}</time></p>
 </div></footer>
