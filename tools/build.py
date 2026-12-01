@@ -3,7 +3,10 @@ libraries and data dashboards. Writes public/index.html, about.html, 404.html an
 
     python3 tools/build.py
 """
-import datetime, html, os
+
+import datetime
+import html
+import os
 
 _now = datetime.datetime.now().astimezone()
 BUILT_ISO = _now.strftime("%Y-%m-%dT%H:%M%z")
@@ -14,29 +17,97 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, "..", "public")
 SITE = "https://wayback-labs.sf.archive.org/usaid-rebuilt/"
 TITLE = "USAID, Rebuilt"
-DESC = ("Ten of USAID’s websites, document libraries and data dashboards, offline since 2025, rebuilt from the pages "
-        "and files the Wayback Machine saved.")
-B = "/usaid-rebuilt/"   # absolute paths, so the 404 page works at any depth
+DESC = (
+    "Ten of USAID’s websites, document libraries and data dashboards, offline since 2025, rebuilt from the pages "
+    "and files the Wayback Machine saved."
+)
+LABS = "https://wayback-labs.sf.archive.org/"
+B = "./"  # relative on index/about; the 404 page switches to SITE so it works at any depth
 MAIL = "mailto:info@archive.org?subject=USAID%2C%20Rebuilt"
 
 # Each rebuild's own tile text on the Wayback Labs page (waybacklabs tiles/<name>.menu, November 30, 2026).
 GROUPS = [
-    ("websites", "The websites", "USAID’s main website and related sites, page by page.", [
-        ("usaid", "USAID Website Explorer", "Everything the Wayback Machine saved from usaid.gov and 428 related USAID sites before January 20, 2025: 4.25 million web pages, PDFs, videos and other files, browsable by format, by the site’s own menu or by site, with thumbnails. Clearly marked: what went offline on or after January 20, 2025, and, separately, what had already gone before.", "Under construction"),
-        ("usaid-www", "USAID.gov as of January 19, 2025, Rebuilt", "www.usaid.gov as it stood the day before the 2025 inauguration, rebuilt from Wayback Machine captures: about 151,000 pages, 62,800 PDFs and 9,000 documents, including pages removed years earlier, with search. Links to USAID’s other rebuilt sites open those rebuilds.", ""),
-        ("usaid-archives", "USAID’s 2012–2017 and 2017–2020 Websites, Rebuilt", "The frozen copies of usaid.gov that USAID kept online at 2012-2017.usaid.gov and 2017-2020.usaid.gov, offline since March 2025, rebuilt from Wayback Machine captures: about 48,500 pages and 17,000 PDFs and documents, served as they were captured, with search across both.", ""),
-        ("neglecteddiseases", "NeglectedDiseases.gov, Rebuilt", "USAID’s Neglected Tropical Disease Program site, offline since January 31, 2025, rebuilt as a static, read-only site from Wayback Machine copies: 645 pages and 54 PDFs, each the newest copy archived before it went down, with the site’s own look and full-text search.", ""),
-    ]),
-    ("documents", "Document libraries", "The reports, evaluations and environmental reviews USAID published.", [
-        ("dec", "DEC: USAID’s Document Library, Rebuilt", "USAID’s Development Experience Clearinghouse, offline since February 2025, rebuilt as a searchable catalogue from Wayback Machine material: 313,273 evaluations, reports and studies with their USAID document IDs and titles, 234,891 of them with the file opening from a Wayback Machine copy, and a clear note on each of the rest.", ""),
-        ("ecd", "USAID’s Environmental Compliance Database, Rebuilt", "The environmental reviews USAID published for the projects it funded, offline since January 2025, rebuilt from Wayback Machine captures: 16,666 catalogued reviews from fiscal years 1974–2025 by bureau and year, 3,068 saved files opening from Wayback Machine copies, and search inside the documents.", ""),
-    ]),
-    ("data", "Data and dashboards", "USAID’s open data, and its dashboards on spending, results and partner countries.", [
-        ("usaid-ddl", "USAID’s Development Data Library, Rebuilt", "USAID’s open-data catalogue at data.usaid.gov, behind a sign-in page since February 1, 2025, rebuilt from Wayback Machine captures: 2,040 datasets, with 1,152 data tables and 2,652 attached files to download, each marked with what was and was not saved.", ""),
-        ("usaid-results", "USAID’s Dollars to Results, Rebuilt", "What USAID disbursed in 188 countries in fiscal years 2014 to 2023, and the 28,398 results it reported, by country and sector: results.usaid.gov rebuilt from Wayback Machine captures of the site’s own yearly data files, with its full dataset to download.", ""),
-        ("usaid-roadmaps", "USAID’s Country Roadmaps, Rebuilt", "USAID’s yearly scores of each partner country’s commitment and capacity, from roadmaps.usaid.gov, rebuilt from Wayback Machine captures: four releases (fiscal years 2022 to 2025, 104 to 119 countries each), every indicator behind the scores, and 3,255 country roadmap PDFs in six languages.", ""),
-        ("usaid-idea", "USAID’s IDEA, Rebuilt", "USAID’s International Data and Economic Analysis site, idea.usaid.gov, rebuilt from Wayback Machine captures: definitions and sources for 24,658 development indicators, facts on 244 countries, and 431 reports and files. Country values were saved for 7 countries.", ""),
-    ]),
+    (
+        "websites",
+        "The websites",
+        "USAID’s main website and related sites, page by page.",
+        [
+            (
+                "usaid",
+                "USAID Website Explorer",
+                "Everything the Wayback Machine saved from usaid.gov and 428 related USAID sites before January 20, 2025: 4.25 million web pages, PDFs, videos and other files, browsable by format, by the site’s own menu or by site, with thumbnails. Clearly marked: what went offline on or after January 20, 2025, and, separately, what had already gone before.",
+                "Under construction",
+            ),
+            (
+                "usaid-www",
+                "USAID.gov as of January 19, 2025, Rebuilt",
+                "www.usaid.gov as it stood the day before the 2025 inauguration, rebuilt from Wayback Machine captures: about 151,000 pages, 62,800 PDFs and 9,000 documents, including pages removed years earlier, with search. Links to USAID’s other rebuilt sites open those rebuilds.",
+                "",
+            ),
+            (
+                "usaid-archives",
+                "USAID’s 2012–2017 and 2017–2020 Websites, Rebuilt",
+                "The frozen copies of usaid.gov that USAID kept online at 2012-2017.usaid.gov and 2017-2020.usaid.gov, offline since March 2025, rebuilt from Wayback Machine captures: about 48,500 pages and 17,000 PDFs and documents, served as they were captured, with search across both.",
+                "",
+            ),
+            (
+                "neglecteddiseases",
+                "NeglectedDiseases.gov, Rebuilt",
+                "USAID’s Neglected Tropical Disease Program site, offline since January 31, 2025, rebuilt as a static, read-only site from Wayback Machine copies: 645 pages and 54 PDFs, each the newest copy archived before it went down, with the site’s own look and full-text search.",
+                "",
+            ),
+        ],
+    ),
+    (
+        "documents",
+        "Document libraries",
+        "The reports, evaluations and environmental reviews USAID published.",
+        [
+            (
+                "dec",
+                "DEC: USAID’s Document Library, Rebuilt",
+                "USAID’s Development Experience Clearinghouse, offline since February 2025, rebuilt as a searchable catalogue from Wayback Machine material: 313,273 evaluations, reports and studies with their USAID document IDs and titles, 234,891 of them with the file opening from a Wayback Machine copy, and a clear note on each of the rest.",
+                "",
+            ),
+            (
+                "ecd",
+                "USAID’s Environmental Compliance Database, Rebuilt",
+                "The environmental reviews USAID published for the projects it funded, offline since January 2025, rebuilt from Wayback Machine captures: 16,666 catalogued reviews from fiscal years 1974–2025 by bureau and year, 3,068 saved files opening from Wayback Machine copies, and search inside the documents.",
+                "",
+            ),
+        ],
+    ),
+    (
+        "data",
+        "Data and dashboards",
+        "USAID’s open data, and its dashboards on spending, results and partner countries.",
+        [
+            (
+                "usaid-ddl",
+                "USAID’s Development Data Library, Rebuilt",
+                "USAID’s open-data catalogue at data.usaid.gov, behind a sign-in page since February 1, 2025, rebuilt from Wayback Machine captures: 2,040 datasets, with 1,152 data tables and 2,652 attached files to download, each marked with what was and was not saved.",
+                "",
+            ),
+            (
+                "usaid-results",
+                "USAID’s Dollars to Results, Rebuilt",
+                "What USAID disbursed in 188 countries in fiscal years 2014 to 2023, and the 28,398 results it reported, by country and sector: results.usaid.gov rebuilt from Wayback Machine captures of the site’s own yearly data files, with its full dataset to download.",
+                "",
+            ),
+            (
+                "usaid-roadmaps",
+                "USAID’s Country Roadmaps, Rebuilt",
+                "USAID’s yearly scores of each partner country’s commitment and capacity, from roadmaps.usaid.gov, rebuilt from Wayback Machine captures: four releases (fiscal years 2022 to 2025, 104 to 119 countries each), every indicator behind the scores, and 3,255 country roadmap PDFs in six languages.",
+                "",
+            ),
+            (
+                "usaid-idea",
+                "USAID’s IDEA, Rebuilt",
+                "USAID’s International Data and Economic Analysis site, idea.usaid.gov, rebuilt from Wayback Machine captures: definitions and sources for 24,658 development indicators, facts on 244 countries, and 431 reports and files. Country values were saved for 7 countries.",
+                "",
+            ),
+        ],
+    ),
 ]
 
 CSS = """
@@ -72,7 +143,8 @@ h2{font-size:26px;margin:0 0 4px}
 .card h3{font-size:21px;line-height:1.25;margin:0 0 8px}
 .card h3 a{color:var(--ink);text-decoration:none}
 .card h3 a::after{content:"";position:absolute;inset:0}
-.card h3 a:focus-visible{outline:none}
+.card h3 a:focus-visible{outline:none;color:var(--acc);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px}
+.card h3 a:focus-visible::after{outline:3px solid var(--acc);outline-offset:-3px;border-radius:8px}
 .card:hover h3 a{color:var(--acc)}
 .card p{margin:0 0 14px;font-size:16px;color:var(--mut)}
 .card .go{margin-top:auto;font:600 15px system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--acc)}
@@ -89,9 +161,14 @@ footer p{margin:0 0 4px}
 
 def page(title, body, desc, cur, path):
     t = html.escape(title)
-    nav = "".join(f'<a href="{h}"{" aria-current=\"page\"" if k == cur else ""}>{n}</a>'
-                  for k, h, n in (("home", B, "All rebuilds"), ("about", B + "about.html", "About"),
-                                  ("labs", "/", "Wayback Labs")))
+    nav = "".join(
+        f'<a href="{h}"{' aria-current="page"' if k == cur else ""}>{n}</a>'
+        for k, h, n in (
+            ("home", B, "All rebuilds"),
+            ("about", B + "about.html", "About"),
+            ("labs", LABS, "Wayback Labs"),
+        )
+    )
     return f"""<!doctype html>
 <html lang="en">
 <head>
@@ -128,8 +205,11 @@ def page(title, body, desc, cur, path):
 
 
 def index():
-    jump = " · ".join(f'<a href="#{gid}">{html.escape(gt)}</a>' for gid, gt, _, _ in GROUPS)
-    out = [f"""<div class="intro">
+    jump = " · ".join(
+        f'<a href="#{gid}">{html.escape(gt)}</a>' for gid, gt, _, _ in GROUPS
+    )
+    out = [
+        f"""<div class="intro">
 <h1>{html.escape(TITLE)}</h1>
 <p class="lede">{html.escape(DESC)}</p>
 <p>The U.S. Agency for International Development (USAID) published its work on more than 400 websites: its main site
@@ -140,22 +220,31 @@ one after another, they went offline or behind a sign-in page.</p>
 pages and files, so that they can be read, searched and downloaded again. Each rebuild says which saved copy every page
 and file came from, and what the Wayback Machine did not save.</p>
 <p class="jump">Jump to: {jump} · <a href="{B}about.html">About these rebuilds</a></p>
-</div>"""]
+</div>"""
+    ]
     for gid, gt, gd, items in GROUPS:
-        out.append(f'<section class="grp" id="{gid}" aria-labelledby="{gid}-h"><h2 id="{gid}-h">{html.escape(gt)}<span class="count">{len(items)} rebuilds</span></h2>'
-                   f'<p>{html.escape(gd)}</p><ul class="grid">')
+        out.append(
+            f'<section class="grp" id="{gid}" aria-labelledby="{gid}-h"><h2 id="{gid}-h">{html.escape(gt)}<span class="count">{len(items)} rebuilds</span></h2>'
+            f'<p>{html.escape(gd)}</p><ul class="grid">'
+        )
         for name, title, desc, badge in items:
-            href = f"/{name}/"
+            href = f"{LABS}{name}/"
             b = f'<span class="badge">{html.escape(badge)}</span>' if badge else ""
-            out.append(f'<li class="card"><img src="{B}covers/{name}.jpg" alt="" width="1080" height="567" loading="lazy">'
-                       f'<div class="body">{b}<h3><a href="{href}">{html.escape(title)}</a></h3>'
-                       f'<p>{html.escape(desc)}</p><span class="go" aria-hidden="true">Open →</span></div></li>')
+            out.append(
+                f'<li class="card"><img src="{B}covers/{name}.jpg" alt="" width="1080" height="567" loading="lazy">'
+                f'<div class="body">{b}<h3><a href="{href}">{html.escape(title)}</a></h3>'
+                f'<p>{html.escape(desc)}</p><span class="go" aria-hidden="true">Open →</span></div></li>'
+            )
         out.append("</ul></section>")
     return page(TITLE, "\n".join(out), DESC, "home", "")
 
 
 def about():
-    rows = "".join(f'<li><a href="/{n}/">{html.escape(t)}</a></li>' for _, _, _, items in GROUPS for n, t, _, _ in items)
+    rows = "".join(
+        f'<li><a href="{LABS}{n}/">{html.escape(t)}</a></li>'
+        for _, _, _, items in GROUPS
+        for n, t, _, _ in items
+    )
     body = f"""<div class="prose">
 <h1>About {html.escape(TITLE)}</h1>
 <p>{html.escape(DESC)}</p>
@@ -192,7 +281,7 @@ rebuilds were still copying files then, so their own pages may show newer counts
 
 <h2>What is left out</h2>
 <ul>
-<li><b>Other USAID sites.</b> USAID ran far more sites than these ten. The <a href="/usaid/">USAID Website
+<li><b>Other USAID sites.</b> USAID ran far more sites than these ten. The <a href="{LABS}usaid/">USAID Website
 Explorer</a> lists everything the Wayback Machine saved from usaid.gov and 428 related sites, including the ones not
 rebuilt here.</li>
 <li><b>What the Wayback Machine never saved.</b> Some pages, files and data were never saved, often because a site
@@ -220,17 +309,24 @@ the code.</p>
 
 
 def notfound():
-    body = """<div class="prose"><h1>Page not found</h1><p>There is no page at this address.
-<a href="/usaid-rebuilt/">See all of USAID’s rebuilt sites</a>.</p></div>"""
+    global B
+    B = SITE
+    body = f"""<div class="prose"><h1>Page not found</h1><p>There is no page at this address.
+<a href="{SITE}">See all of USAID’s rebuilt sites</a>.</p></div>"""
     return page(f"Page not found · {TITLE}", body, DESC, "", "404.html")
 
 
 if __name__ == "__main__":
-    for name, text in (("index.html", index()), ("about.html", about()), ("404.html", notfound())):
+    for name, text in (
+        ("index.html", index()),
+        ("about.html", about()),
+        ("404.html", notfound()),
+    ):
         open(os.path.join(OUT, name), "w").write(text)
     open(os.path.join(OUT, "sitemap.xml"), "w").write(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
         + "".join(f"<url><loc>{SITE}{p}</loc></url>\n" for p in ("", "about.html"))
-        + "</urlset>\n")
+        + "</urlset>\n"
+    )
     open(os.path.join(OUT, "robots.txt"), "w").write(f"Sitemap: {SITE}sitemap.xml\n")
     print("wrote", OUT)
