@@ -1,0 +1,221 @@
+"""USAID, Rebuilt: one page that brings together Wayback Machine Labs' rebuilds of USAID's websites, document
+libraries and data dashboards. Writes public/index.html, about.html, 404.html and sitemap.xml.
+
+    python3 tools/build.py
+"""
+import html, os
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+OUT = os.path.join(HERE, "..", "public")
+SITE = "https://wayback-labs.sf.archive.org/usaid-rebuilt/"
+TITLE = "USAID, Rebuilt"
+DESC = ("Ten of USAID’s websites, document libraries and data dashboards, offline since 2025, rebuilt from the pages "
+        "and files the Wayback Machine saved.")
+B = "/usaid-rebuilt/"   # absolute paths, so the 404 page works at any depth
+MAIL = "mailto:info@archive.org?subject=USAID%2C%20Rebuilt"
+
+# Each rebuild's own tile text on the Wayback Labs page (waybacklabs tiles/<name>.menu, November 30, 2026).
+GROUPS = [
+    ("websites", "The websites", "USAID’s main website and related sites, page by page.", [
+        ("usaid", "USAID Website Explorer", "Everything the Wayback Machine saved from usaid.gov and 428 related USAID sites before January 20, 2025: 4.25 million web pages, PDFs, videos and other files, browsable by format, by the site’s own menu or by site, with thumbnails. Clearly marked: what went offline on or after January 20, 2025, and, separately, what had already gone before.", "Under construction"),
+        ("usaid-www", "USAID.gov as of January 19, 2025, Rebuilt", "www.usaid.gov as it stood the day before the 2025 inauguration, rebuilt from Wayback Machine captures: about 151,000 pages, 62,800 PDFs and 9,000 documents, including pages removed years earlier, with search. Links to USAID’s other rebuilt sites open those rebuilds.", ""),
+        ("usaid-archives", "USAID’s 2012–2017 and 2017–2020 Websites, Rebuilt", "The frozen copies of usaid.gov that USAID kept online at 2012-2017.usaid.gov and 2017-2020.usaid.gov, offline since March 2025, rebuilt from Wayback Machine captures: about 48,500 pages and 17,000 PDFs and documents, served as they were captured, with search across both.", ""),
+        ("neglecteddiseases", "NeglectedDiseases.gov, Rebuilt", "USAID’s Neglected Tropical Disease Program site, offline since January 31, 2025, rebuilt as a static, read-only site from Wayback Machine copies: 645 pages and 54 PDFs, each the newest copy archived before it went down, with the site’s own look and full-text search.", ""),
+    ]),
+    ("documents", "Document libraries", "The reports, evaluations and environmental reviews USAID published.", [
+        ("dec", "DEC: USAID’s Document Library, Rebuilt", "USAID’s Development Experience Clearinghouse, offline since February 2025, rebuilt as a searchable catalogue from Wayback Machine material: 313,273 evaluations, reports and studies with their USAID document IDs and titles, 234,891 of them with the file opening from a Wayback Machine copy, and a clear note on each of the rest.", ""),
+        ("ecd", "USAID’s Environmental Compliance Database, Rebuilt", "The environmental reviews USAID published for the projects it funded, offline since January 2025, rebuilt from Wayback Machine captures: 16,666 catalogued reviews from fiscal years 1974–2025 by bureau and year, 3,068 saved files opening from Wayback Machine copies, and search inside the documents.", ""),
+    ]),
+    ("data", "Data and dashboards", "USAID’s open data, and its dashboards on spending, results and partner countries.", [
+        ("usaid-ddl", "USAID’s Development Data Library, Rebuilt", "USAID’s open-data catalogue at data.usaid.gov, behind a sign-in page since February 1, 2025, rebuilt from Wayback Machine captures: 2,040 datasets, with 1,152 data tables and 2,652 attached files to download, each marked with what was and was not saved.", ""),
+        ("usaid-results", "USAID’s Dollars to Results, Rebuilt", "What USAID disbursed in 188 countries in fiscal years 2014 to 2023, and the 28,398 results it reported, by country and sector: results.usaid.gov rebuilt from Wayback Machine captures of the site’s own yearly data files, with its full dataset to download.", ""),
+        ("usaid-roadmaps", "USAID’s Country Roadmaps, Rebuilt", "USAID’s yearly scores of each partner country’s commitment and capacity, from roadmaps.usaid.gov, rebuilt from Wayback Machine captures: four releases (fiscal years 2022 to 2025, 104 to 119 countries each), every indicator behind the scores, and 3,255 country roadmap PDFs in six languages.", ""),
+        ("usaid-idea", "USAID’s IDEA, Rebuilt", "USAID’s International Data and Economic Analysis site, idea.usaid.gov, rebuilt from Wayback Machine captures: definitions and sources for 24,658 development indicators, facts on 244 countries, and 431 reports and files. Country values were saved for 7 countries.", ""),
+    ]),
+]
+
+CSS = """
+:root{--ink:#1d2430;--mut:#5a6372;--bg:#f6f4ef;--card:#fff;--rule:#ddd8cc;--bar:#14213d;--acc:#a8431c;--acc2:#7a2f12;--badge:#fde9c8;--badgeink:#6b3d00}
+@media (prefers-color-scheme:dark){:root{--ink:#e8e6e1;--mut:#a9b0bc;--bg:#15181e;--card:#1e222a;--rule:#333944;--bar:#0b1222;--acc:#f0a37e;--acc2:#ffc4a6;--badge:#4a3613;--badgeink:#fde3b6}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Georgia,"Iowan Old Style","Times New Roman",serif}
+a{color:var(--acc)}a:hover{color:var(--acc2)}
+a:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.skip{position:absolute;left:-999px}.skip:focus{left:16px;top:8px;background:#fff;color:#000;padding:6px 10px;z-index:9}
+header.bar{background:var(--bar);color:#fff}
+header.bar .wrap{display:flex;align-items:center;gap:14px;padding:10px 16px;flex-wrap:wrap}
+header.bar img{width:40px;height:40px;display:block}
+header.bar .name{color:#fff;text-decoration:none;font:600 19px/1.2 system-ui,-apple-system,"Segoe UI",sans-serif;letter-spacing:.01em}
+header.bar nav{margin-left:auto;display:flex;gap:18px;font:15px system-ui,-apple-system,"Segoe UI",sans-serif}
+header.bar nav a{color:#dfe6f3;text-decoration:none}header.bar nav a:hover,header.bar nav a[aria-current]{color:#fff;text-decoration:underline}
+.wrap{max-width:1120px;margin:0 auto;padding:0 16px}
+.intro{padding:40px 0 8px;max-width:760px}
+h1{font-size:clamp(32px,5vw,46px);line-height:1.1;margin:0 0 14px;letter-spacing:-.01em}
+.lede{font-size:20px;color:var(--ink);margin:0 0 16px}
+.intro p{margin:0 0 14px}
+.jump{font:15px system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--mut);margin:18px 0 0}
+section.grp{padding:28px 0 8px;border-top:1px solid var(--rule);margin-top:28px}
+h2{font-size:26px;margin:0 0 4px}
+.grp>p{color:var(--mut);margin:0 0 18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:22px;list-style:none;padding:0;margin:0}
+.card{background:var(--card);border:1px solid var(--rule);border-radius:6px;overflow:hidden;display:flex;flex-direction:column}
+.card img{width:100%;aspect-ratio:1200/630;object-fit:cover;display:block;background:var(--rule)}
+.card .body{padding:14px 16px 16px;display:flex;flex-direction:column;flex:1}
+.card h3{font-size:19px;line-height:1.25;margin:0 0 8px}
+.card h3 a{color:var(--ink);text-decoration:none}.card h3 a:hover{text-decoration:underline}
+.card p{margin:0 0 12px;font-size:15.5px;color:var(--mut)}
+.card .go{margin-top:auto;font:600 15px system-ui,-apple-system,"Segoe UI",sans-serif}
+.badge{display:inline-block;background:var(--badge);color:var(--badgeink);font:600 12px system-ui,sans-serif;padding:2px 8px;border-radius:10px;margin:0 0 8px;align-self:flex-start}
+.prose{max-width:760px;padding:36px 0 20px}
+.prose h2{margin-top:30px}
+.prose li{margin:0 0 6px}
+.note{color:var(--mut);font-size:15px}
+footer{border-top:1px solid var(--rule);margin-top:44px;padding:18px 0 36px;color:var(--mut);font:14px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+footer p{margin:0 0 4px}
+"""
+
+
+def page(title, body, desc, cur, path):
+    t = html.escape(title)
+    nav = "".join(f'<a href="{h}"{" aria-current=\"page\"" if k == cur else ""}>{n}</a>'
+                  for k, h, n in (("home", B, "All rebuilds"), ("about", B + "about.html", "About"),
+                                  ("labs", "/", "Wayback Labs")))
+    return f"""<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{t}</title>
+<meta name="description" content="{html.escape(desc)}">
+<link rel="canonical" href="{SITE}{path}">
+<meta property="og:title" content="{t}">
+<meta property="og:description" content="{html.escape(desc)}">
+<meta property="og:image" content="{SITE}covers/usaid-www.jpg">
+<style>{CSS}</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar"><div class="wrap">
+<a href="https://archive.org/"><img src="{B}img/internet-archive.png" alt="Internet Archive" width="40" height="40"></a>
+<a class="name" href="{B}">{html.escape(TITLE)}</a>
+<nav aria-label="Site">{nav}</nav>
+</div></header>
+<main id="main" class="wrap">
+{body}
+</main>
+<footer><div class="wrap">
+<p>A Wayback Machine Labs experiment, Internet Archive.</p>
+<p>Feedback? <a href="{MAIL}">Email us</a></p>
+</div></footer>
+</body>
+</html>
+"""
+
+
+def index():
+    jump = " · ".join(f'<a href="#{gid}">{html.escape(gt)}</a>' for gid, gt, _, _ in GROUPS)
+    out = [f"""<div class="intro">
+<h1>{html.escape(TITLE)}</h1>
+<p class="lede">{html.escape(DESC)}</p>
+<p>The U.S. Agency for International Development (USAID) published its work on more than 400 websites: its main site
+at usaid.gov, frozen copies of earlier editions of that site, a library of more than 300,000 reports and evaluations,
+an open-data catalogue, and dashboards showing where its money went and what it reported in return. From January 2025,
+one after another, they went offline or behind a sign-in page.</p>
+<p>The Wayback Machine had saved them. Wayback Machine Labs at the Internet Archive has rebuilt ten from those saved
+pages and files, so that they can be read, searched and downloaded again. Each rebuild says which saved copy every page
+and file came from, and what the Wayback Machine did not save.</p>
+<p class="jump">Jump to: {jump} · <a href="{B}about.html">About these rebuilds</a></p>
+</div>"""]
+    for gid, gt, gd, items in GROUPS:
+        out.append(f'<section class="grp" id="{gid}" aria-labelledby="{gid}-h"><h2 id="{gid}-h">{html.escape(gt)}</h2>'
+                   f'<p>{html.escape(gd)}</p><ul class="grid">')
+        for name, title, desc, badge in items:
+            href = f"/{name}/"
+            b = f'<span class="badge">{html.escape(badge)}</span>' if badge else ""
+            out.append(f'<li class="card"><a href="{href}" tabindex="-1" aria-hidden="true"><img src="{B}covers/{name}.jpg" alt="" '
+                       f'width="640" height="336" loading="lazy"></a><div class="body">{b}<h3><a href="{href}">{html.escape(title)}</a></h3>'
+                       f'<p>{html.escape(desc)}</p><a class="go" href="{href}" aria-label="Open {html.escape(title)}">Open →</a></div></li>')
+        out.append("</ul></section>")
+    return page(TITLE, "\n".join(out), DESC, "home", "")
+
+
+def about():
+    rows = "".join(f'<li><a href="/{n}/">{html.escape(t)}</a></li>' for _, _, _, items in GROUPS for n, t, _, _ in items)
+    body = f"""<div class="prose">
+<h1>About {html.escape(TITLE)}</h1>
+<p>{html.escape(DESC)}</p>
+
+<h2>The project</h2>
+<p>This page brings together Wayback Machine Labs’ rebuilds of USAID’s websites, so that they can be found in one
+place. Each rebuild is its own site, with its own About page that explains in full what it holds, what is missing,
+and how it was made.</p>
+<ul>{rows}</ul>
+
+<h2>Where the material comes from</h2>
+<p>Every page, file and data record in these rebuilds comes from the <a href="https://web.archive.org/">Wayback
+Machine</a> at the <a href="https://archive.org/">Internet Archive</a>, which saved USAID’s websites over many years
+before they went offline. Each rebuild links its pages and files to the saved copies they came from, so anyone can
+check them.</p>
+
+<h2>Dates covered</h2>
+<p>Each rebuild covers a different stretch of time:</p>
+<ul>
+<li><b>USAID Website Explorer:</b> what the Wayback Machine saved before January 20, 2025.</li>
+<li><b>USAID.gov:</b> the website as it stood on January 19, 2025, including pages removed years earlier.</li>
+<li><b>USAID’s 2012–2017 and 2017–2020 websites:</b> the two frozen editions, from their newest saved copies before
+they went offline in March 2025.</li>
+<li><b>NeglectedDiseases.gov:</b> the newest copy of each page saved before January 31, 2025.</li>
+<li><b>Environmental Compliance Database:</b> reviews from fiscal years 1974 to 2025.</li>
+<li><b>Dollars to Results:</b> fiscal years 2014 to 2023.</li>
+<li><b>Country Roadmaps:</b> fiscal years 2022 to 2025.</li>
+<li><b>Document library (DEC), Development Data Library and IDEA:</b> see each rebuild’s About page.</li>
+</ul>
+
+<h2>When the numbers were taken</h2>
+<p>The counts on this page come from each rebuild as it was built, between November 27 and November 30, 2026. Some
+rebuilds were still copying files then, so their own pages may show newer counts.</p>
+
+<h2>What is left out</h2>
+<ul>
+<li><b>Other USAID sites.</b> USAID ran far more sites than these ten. The <a href="/usaid/">USAID Website
+Explorer</a> lists everything the Wayback Machine saved from usaid.gov and 428 related sites, including the ones not
+rebuilt here.</li>
+<li><b>What the Wayback Machine never saved.</b> Some pages, files and data were never saved, often because a site
+loaded them only when a visitor clicked. Each rebuild says what it is missing.</li>
+</ul>
+
+<h2>How it was built</h2>
+<p>This page is plain HTML and CSS, written by a short Python script. The rebuilds themselves were made from the
+Wayback Machine’s list of saved addresses for each site: we copied each saved page and file, checked that it was
+complete, and built the site from those copies.</p>
+
+<h2>Web archives</h2>
+<p>Web archives are welcome to capture this site. If your crawler has trouble capturing it, contact
+<a href="mailto:info@archive.org">info@archive.org</a>.</p>
+
+<h2>Who made it</h2>
+<p>This site was made by Claude, an AI model made by Anthropic, working in Claude Code at the direction of Mark Graham
+(Internet Archive). Mark Graham decided what it should be and what it should cover; Claude did the research and wrote
+the code.</p>
+
+<p class="note">These are not USAID websites. To send a correction or ask for something to be removed, contact
+<a href="mailto:info@archive.org">info@archive.org</a>.</p>
+</div>"""
+    return page(f"About · {TITLE}", body, DESC, "about", "about.html")
+
+
+def notfound():
+    body = """<div class="prose"><h1>Page not found</h1><p>There is no page at this address.
+<a href="/usaid-rebuilt/">See all of USAID’s rebuilt sites</a>.</p></div>"""
+    return page(f"Page not found · {TITLE}", body, DESC, "", "404.html")
+
+
+if __name__ == "__main__":
+    for name, text in (("index.html", index()), ("about.html", about()), ("404.html", notfound())):
+        open(os.path.join(OUT, name), "w").write(text)
+    open(os.path.join(OUT, "sitemap.xml"), "w").write(
+        '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+        + "".join(f"<url><loc>{SITE}{p}</loc></url>\n" for p in ("", "about.html"))
+        + "</urlset>\n")
+    open(os.path.join(OUT, "robots.txt"), "w").write(f"Sitemap: {SITE}sitemap.xml\n")
+    print("wrote", OUT)
