@@ -32,14 +32,21 @@ h1{font-size:clamp(32px,5vw,46px);line-height:1.1;margin:0 0 14px;letter-spacing
 section.grp{padding:28px 0 8px;border-top:1px solid var(--rule);margin-top:28px}
 h2{font-size:26px;margin:0 0 4px}
 .grp>p{color:var(--mut);margin:0 0 18px}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:22px;list-style:none;padding:0;margin:0}
-.card{background:var(--card);border:1px solid var(--rule);border-radius:6px;overflow:hidden;display:flex;flex-direction:column}
-.card img{width:100%;aspect-ratio:1200/630;object-fit:cover;display:block;background:var(--rule)}
-.card .body{padding:14px 16px 16px;display:flex;flex-direction:column;flex:1}
-.card h3{font-size:19px;line-height:1.25;margin:0 0 8px}
-.card h3 a{color:var(--ink);text-decoration:none}.card h3 a:hover{text-decoration:underline}
-.card p{margin:0 0 12px;font-size:15.5px;color:var(--mut)}
-.card .go{margin-top:auto;font:600 15px system-ui,-apple-system,"Segoe UI",sans-serif}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px;list-style:none;padding:0;margin:0}
+@media (max-width:760px){.grid{grid-template-columns:1fr;gap:20px}}
+.card{position:relative;background:var(--card);border:1px solid var(--rule);border-radius:8px;overflow:hidden;display:flex;flex-direction:column;transition:box-shadow .15s,transform .15s,border-color .15s}
+.card:hover{box-shadow:0 6px 22px rgba(20,33,61,.14);transform:translateY(-2px);border-color:var(--acc)}
+.card:focus-within{border-color:var(--acc);box-shadow:0 0 0 3px var(--acc)}
+.card img{width:100%;height:auto;aspect-ratio:1200/630;object-fit:cover;object-position:left top;display:block;background:var(--rule);border-bottom:1px solid var(--rule)}
+.card .body{padding:16px 20px 18px;display:flex;flex-direction:column;flex:1}
+.card h3{font-size:21px;line-height:1.25;margin:0 0 8px}
+.card h3 a{color:var(--ink);text-decoration:none}
+.card h3 a::after{content:"";position:absolute;inset:0}
+.card h3 a:focus-visible{outline:none}
+.card:hover h3 a{color:var(--acc)}
+.card p{margin:0 0 14px;font-size:16px;color:var(--mut)}
+.card .go{margin-top:auto;font:600 15px system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--acc)}
+.count{display:inline-block;white-space:nowrap;vertical-align:middle;font:14px system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--mut);font-weight:400;margin-left:8px}
 .badge{display:inline-block;background:var(--badge);color:var(--badgeink);font:600 12px system-ui,sans-serif;padding:2px 8px;border-radius:10px;margin:0 0 8px;align-self:flex-start}
 .prose{max-width:760px;padding:36px 0 20px}
 .prose h2{margin-top:30px}
@@ -119,8 +126,10 @@ the code.</p>
 </div>
 </main>
 <footer><div class="wrap">
-<p>A Wayback Machine Labs experiment, Internet Archive.</p>
+<p>A Wayback Machine Labs experiment, Internet Archive; not an official USAID or U.S. government publication.</p>
+<p>Every page and file comes from the <a href="https://web.archive.org/">Wayback Machine</a> at the <a href="https://archive.org/">Internet Archive</a>.</p>
 <p>Feedback? <a href="mailto:info@archive.org?subject=USAID%2C%20Rebuilt">Email us</a></p>
+<p>Last updated <time datetime="2026-11-30T17:34-08:00">November 30, 2026, 5:34 PM PST</time></p>
 </div></footer>
 </body>
 </html>

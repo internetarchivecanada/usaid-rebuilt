@@ -3,7 +3,12 @@ libraries and data dashboards. Writes public/index.html, about.html, 404.html an
 
     python3 tools/build.py
 """
-import html, os
+import datetime, html, os
+
+_now = datetime.datetime.now().astimezone()
+BUILT_ISO = _now.strftime("%Y-%m-%dT%H:%M%z")
+BUILT_ISO = BUILT_ISO[:-2] + ":" + BUILT_ISO[-2:]
+BUILT_TEXT = f"{_now:%B} {_now.day}, {_now.year}, {_now.hour % 12 or 12}:{_now:%M} {_now:%p} {_now.tzname()}"
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, "..", "public")
@@ -57,14 +62,21 @@ h1{font-size:clamp(32px,5vw,46px);line-height:1.1;margin:0 0 14px;letter-spacing
 section.grp{padding:28px 0 8px;border-top:1px solid var(--rule);margin-top:28px}
 h2{font-size:26px;margin:0 0 4px}
 .grp>p{color:var(--mut);margin:0 0 18px}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:22px;list-style:none;padding:0;margin:0}
-.card{background:var(--card);border:1px solid var(--rule);border-radius:6px;overflow:hidden;display:flex;flex-direction:column}
-.card img{width:100%;aspect-ratio:1200/630;object-fit:cover;display:block;background:var(--rule)}
-.card .body{padding:14px 16px 16px;display:flex;flex-direction:column;flex:1}
-.card h3{font-size:19px;line-height:1.25;margin:0 0 8px}
-.card h3 a{color:var(--ink);text-decoration:none}.card h3 a:hover{text-decoration:underline}
-.card p{margin:0 0 12px;font-size:15.5px;color:var(--mut)}
-.card .go{margin-top:auto;font:600 15px system-ui,-apple-system,"Segoe UI",sans-serif}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px;list-style:none;padding:0;margin:0}
+@media (max-width:760px){.grid{grid-template-columns:1fr;gap:20px}}
+.card{position:relative;background:var(--card);border:1px solid var(--rule);border-radius:8px;overflow:hidden;display:flex;flex-direction:column;transition:box-shadow .15s,transform .15s,border-color .15s}
+.card:hover{box-shadow:0 6px 22px rgba(20,33,61,.14);transform:translateY(-2px);border-color:var(--acc)}
+.card:focus-within{border-color:var(--acc);box-shadow:0 0 0 3px var(--acc)}
+.card img{width:100%;height:auto;aspect-ratio:1200/630;object-fit:cover;object-position:left top;display:block;background:var(--rule);border-bottom:1px solid var(--rule)}
+.card .body{padding:16px 20px 18px;display:flex;flex-direction:column;flex:1}
+.card h3{font-size:21px;line-height:1.25;margin:0 0 8px}
+.card h3 a{color:var(--ink);text-decoration:none}
+.card h3 a::after{content:"";position:absolute;inset:0}
+.card h3 a:focus-visible{outline:none}
+.card:hover h3 a{color:var(--acc)}
+.card p{margin:0 0 14px;font-size:16px;color:var(--mut)}
+.card .go{margin-top:auto;font:600 15px system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--acc)}
+.count{display:inline-block;white-space:nowrap;vertical-align:middle;font:14px system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--mut);font-weight:400;margin-left:8px}
 .badge{display:inline-block;background:var(--badge);color:var(--badgeink);font:600 12px system-ui,sans-serif;padding:2px 8px;border-radius:10px;margin:0 0 8px;align-self:flex-start}
 .prose{max-width:760px;padding:36px 0 20px}
 .prose h2{margin-top:30px}
@@ -104,8 +116,10 @@ def page(title, body, desc, cur, path):
 {body}
 </main>
 <footer><div class="wrap">
-<p>A Wayback Machine Labs experiment, Internet Archive.</p>
+<p>A Wayback Machine Labs experiment, Internet Archive; not an official USAID or U.S. government publication.</p>
+<p>Every page and file comes from the <a href="https://web.archive.org/">Wayback Machine</a> at the <a href="https://archive.org/">Internet Archive</a>.</p>
 <p>Feedback? <a href="{MAIL}">Email us</a></p>
+<p>Last updated <time datetime="{BUILT_ISO}">{BUILT_TEXT}</time></p>
 </div></footer>
 </body>
 </html>
@@ -127,14 +141,14 @@ and file came from, and what the Wayback Machine did not save.</p>
 <p class="jump">Jump to: {jump} · <a href="{B}about.html">About these rebuilds</a></p>
 </div>"""]
     for gid, gt, gd, items in GROUPS:
-        out.append(f'<section class="grp" id="{gid}" aria-labelledby="{gid}-h"><h2 id="{gid}-h">{html.escape(gt)}</h2>'
+        out.append(f'<section class="grp" id="{gid}" aria-labelledby="{gid}-h"><h2 id="{gid}-h">{html.escape(gt)}<span class="count">{len(items)} rebuilds</span></h2>'
                    f'<p>{html.escape(gd)}</p><ul class="grid">')
         for name, title, desc, badge in items:
             href = f"/{name}/"
             b = f'<span class="badge">{html.escape(badge)}</span>' if badge else ""
-            out.append(f'<li class="card"><a href="{href}" tabindex="-1" aria-hidden="true"><img src="{B}covers/{name}.jpg" alt="" '
-                       f'width="640" height="336" loading="lazy"></a><div class="body">{b}<h3><a href="{href}">{html.escape(title)}</a></h3>'
-                       f'<p>{html.escape(desc)}</p><a class="go" href="{href}" aria-label="Open {html.escape(title)}">Open →</a></div></li>')
+            out.append(f'<li class="card"><img src="{B}covers/{name}.jpg" alt="" width="1080" height="567" loading="lazy">'
+                       f'<div class="body">{b}<h3><a href="{href}">{html.escape(title)}</a></h3>'
+                       f'<p>{html.escape(desc)}</p><span class="go" aria-hidden="true">Open →</span></div></li>')
         out.append("</ul></section>")
     return page(TITLE, "\n".join(out), DESC, "home", "")
 
