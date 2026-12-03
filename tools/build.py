@@ -293,7 +293,7 @@ def search():
     global B
     keep, B = B, "../"
     rows = "".join(
-        f'<li><a href="/{d["key"]}/{SEARCH[d["key"]][2].replace("?q={q}", "")}">{html.escape(d["name"])}</a>: {html.escape(d["what"])}</li>'
+        f'<li><a href="{LABS}{d["key"]}/{SEARCH[d["key"]][2].replace("?q={q}", "")}">{html.escape(d["name"])}</a>: {html.escape(d["what"])}</li>'
         for d in sites_for_search()
     )
     desc = f"Search all {n_sites()} of USAID’s rebuilt websites, document libraries and data dashboards at once."
