@@ -72,6 +72,12 @@ form.find input:focus-visible,form.find button:focus-visible{outline:3px solid v
 .none{border-top:1px solid var(--rule);margin-top:26px;padding-top:16px;max-width:860px;font:15px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--mut)}
 .none h2{font-size:17px;margin:0 0 4px;color:var(--ink)}
 .none ul{margin:0;padding-left:20px}
+.g{margin:10px 0 0}.g h2{font:700 14px system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--card);margin:0;padding:5px 10px;border-bottom:1px solid var(--rule)}
+ul.its{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 24px}
+li.it{display:flex;gap:12px;align-items:center;padding:7px 4px;border-bottom:1px solid var(--rule);font:15px/1.35 system-ui,-apple-system,"Segoe UI",sans-serif}
+li.it a.th{flex:none;line-height:0}li.it img{width:132px;height:69px;object-fit:cover;object-position:left top;border:1px solid var(--rule);border-radius:3px;background:var(--rule)}
+li.it a.nm{font-weight:600;font-size:16px}li.it .ds{color:var(--ink)}li.it .sz{color:var(--mut);font-size:14px}
+@media (max-width:760px){ul.its{grid-template-columns:1fr}li.it img{width:104px;height:55px}}
 .intro-short{padding:14px 0 0;max-width:900px}
 .intro-short h1{font-size:clamp(26px,3.5vw,32px);margin:0 0 4px}
 .intro-short .lede{font-size:16px;margin:0 0 4px}
@@ -126,7 +132,7 @@ its own matches: how many it has, and its first five. Follow a site’s link to 
 <p>Every page and file comes from the <a href="https://web.archive.org/">Wayback Machine</a> at the <a href="https://archive.org/">Internet Archive</a>.</p>
 <p>See also: <a href="https://wayback-labs.sf.archive.org/">other Wayback Machine Labs experiments</a>.</p>
 <p>Feedback? <a href="mailto:info@archive.org?subject=USAID%2C%20Rebuilt">Email us</a></p>
-<p>Last updated <time datetime="2026-12-03T12:16-08:00">December 3, 2026, 12:16 PM PST</time></p>
+<p>Last updated <time datetime="2026-12-03T12:20-08:00">December 3, 2026, 12:20 PM PST</time></p>
 <!-- explorer-checks:note -->
 <p class="explorer-checks-note" style="font-size:clamp(0.8333rem, 0.875em, 1rem);margin:1em 0 0">
   Meets WCAG 2.2 Level AA accessibility (and WCAG 2.1 AA and 2.0 AA), checked

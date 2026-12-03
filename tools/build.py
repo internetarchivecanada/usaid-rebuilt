@@ -213,6 +213,12 @@ form.find input:focus-visible,form.find button:focus-visible{outline:3px solid v
 .none{border-top:1px solid var(--rule);margin-top:26px;padding-top:16px;max-width:860px;font:15px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--mut)}
 .none h2{font-size:17px;margin:0 0 4px;color:var(--ink)}
 .none ul{margin:0;padding-left:20px}
+.g{margin:10px 0 0}.g h2{font:700 14px system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--card);margin:0;padding:5px 10px;border-bottom:1px solid var(--rule)}
+ul.its{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 24px}
+li.it{display:flex;gap:12px;align-items:center;padding:7px 4px;border-bottom:1px solid var(--rule);font:15px/1.35 system-ui,-apple-system,"Segoe UI",sans-serif}
+li.it a.th{flex:none;line-height:0}li.it img{width:132px;height:69px;object-fit:cover;object-position:left top;border:1px solid var(--rule);border-radius:3px;background:var(--rule)}
+li.it a.nm{font-weight:600;font-size:16px}li.it .ds{color:var(--ink)}li.it .sz{color:var(--mut);font-size:14px}
+@media (max-width:760px){ul.its{grid-template-columns:1fr}li.it img{width:104px;height:55px}}
 .intro-short{padding:14px 0 0;max-width:900px}
 .intro-short h1{font-size:clamp(26px,3.5vw,32px);margin:0 0 4px}
 .intro-short .lede{font-size:16px;margin:0 0 4px}
@@ -358,26 +364,24 @@ def search_js():
 
 def index():
     jump = " · ".join(f'<a href="#{gid}">{html.escape(gt)}</a>' for gid, gt, _, _ in GROUPS)
-    rows = []
+    secs = []
     for gid, gt, gd, items in GROUPS:
-        rows.append(f'<tr class="grp"><td colspan="3" id="{gid}"><strong>{html.escape(gt)}</strong></td></tr>')
+        lis = []
         for name, title, desc, badge in items:
             label, short, size = SHORT[name]
-            b = f'<span class="badge-s">{html.escape(badge)}</span>' if badge else ""
-            rows.append(
-                f'<tr><td><a class="sl" href="{LABS}{name}/" title="{html.escape(title)}"><img src="{B}covers/{name}.jpg" alt="" width="56" height="30" loading="lazy"><span>{html.escape(label)}</span></a>{b}</td>'
-                f'<td>{html.escape(short)}</td><td class="size">{html.escape(size)}</td></tr>'
+            b = f' <span class="badge-s">{html.escape(badge)}</span>' if badge else ""
+            lis.append(
+                f'<li class="it"><a class="th" href="{LABS}{name}/" tabindex="-1" aria-hidden="true"><img src="{B}covers/{name}.jpg" alt="" width="132" height="69" loading="lazy"></a>'
+                f'<div><a class="nm" href="{LABS}{name}/" title="{html.escape(title)}">{html.escape(label)}</a>{b}'
+                f'<div class="ds">{html.escape(short)}</div><div class="sz">{html.escape(size)}</div></div></li>'
             )
+        secs.append(f'<section class="g" aria-labelledby="{gid}"><h2 id="{gid}">{html.escape(gt)}</h2><ul class="its">{"".join(lis)}</ul></section>')
     body = f"""<div class="intro-short">
 <h1>{html.escape(TITLE)}</h1>
 <p class="lede">{html.escape(DESC)} <a href="{B}about.html">About these rebuilds</a>.</p>
 <div class="tools">{find_form("search/", "")}<p class="jump">Jump to: {jump}</p></div>
 </div>
-<table class="sites"><caption>The ten rebuilt USAID sites</caption>
-<thead><tr><th scope="col">Site</th><th scope="col">What it holds</th><th scope="col">Size</th></tr></thead>
-<tbody>
-{chr(10).join(rows)}
-</tbody></table>"""
+{"".join(secs)}"""
     return page(TITLE, body, DESC, "home", "")
 
 
