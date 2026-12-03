@@ -226,7 +226,9 @@ table.sites thead th{font-size:13px;letter-spacing:.05em;text-transform:uppercas
 table.sites tr.grp td{background:var(--card);font-size:14px;padding:5px 10px;border-top:6px solid var(--bg);white-space:normal}
 table.sites td:first-child{white-space:nowrap}
 table.sites td:first-child a{font-weight:600}
+table.sites a.sl{display:inline-flex;align-items:center;gap:10px}table.sites a.sl img{width:56px;height:30px;object-fit:cover;object-position:left top;border:1px solid var(--rule);border-radius:3px;background:var(--rule);flex:none}table.sites a.sl span{text-decoration:underline}
 table.sites td.size{white-space:nowrap;color:var(--mut)}
+table.sites td{vertical-align:middle}table.sites td:first-child{width:46%}table.sites tr:not(.grp) td{padding-top:3px;padding-bottom:3px}
 table.sites tr:hover td{background:var(--card)}
 .badge-s{display:inline-block;margin-left:6px;background:var(--badge);color:var(--badgeink);font:600 11px system-ui,sans-serif;padding:1px 7px;border-radius:9px;vertical-align:1px}
 @media (max-width:760px){table.sites thead{display:none}table.sites,table.sites tbody,table.sites tr,table.sites td,table.sites th{display:block}table.sites tr{padding:8px 0;border-bottom:1px solid var(--rule)}table.sites td,table.sites th{border:0;padding:1px 10px}table.sites td:first-child{white-space:normal}table.sites tr.grp td{border-top:0;margin-top:10px}}
@@ -363,7 +365,7 @@ def index():
             label, short, size = SHORT[name]
             b = f'<span class="badge-s">{html.escape(badge)}</span>' if badge else ""
             rows.append(
-                f'<tr><td><a href="{LABS}{name}/" title="{html.escape(title)}">{html.escape(label)}</a>{b}</td>'
+                f'<tr><td><a class="sl" href="{LABS}{name}/" title="{html.escape(title)}"><img src="{B}covers/{name}.jpg" alt="" width="56" height="30" loading="lazy"><span>{html.escape(label)}</span></a>{b}</td>'
                 f'<td>{html.escape(short)}</td><td class="size">{html.escape(size)}</td></tr>'
             )
     body = f"""<div class="intro-short">

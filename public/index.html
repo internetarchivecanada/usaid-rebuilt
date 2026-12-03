@@ -85,7 +85,9 @@ table.sites thead th{font-size:13px;letter-spacing:.05em;text-transform:uppercas
 table.sites tr.grp td{background:var(--card);font-size:14px;padding:5px 10px;border-top:6px solid var(--bg);white-space:normal}
 table.sites td:first-child{white-space:nowrap}
 table.sites td:first-child a{font-weight:600}
+table.sites a.sl{display:inline-flex;align-items:center;gap:10px}table.sites a.sl img{width:56px;height:30px;object-fit:cover;object-position:left top;border:1px solid var(--rule);border-radius:3px;background:var(--rule);flex:none}table.sites a.sl span{text-decoration:underline}
 table.sites td.size{white-space:nowrap;color:var(--mut)}
+table.sites td{vertical-align:middle}table.sites td:first-child{width:46%}table.sites tr:not(.grp) td{padding-top:3px;padding-bottom:3px}
 table.sites tr:hover td{background:var(--card)}
 .badge-s{display:inline-block;margin-left:6px;background:var(--badge);color:var(--badgeink);font:600 11px system-ui,sans-serif;padding:1px 7px;border-radius:9px;vertical-align:1px}
 @media (max-width:760px){table.sites thead{display:none}table.sites,table.sites tbody,table.sites tr,table.sites td,table.sites th{display:block}table.sites tr{padding:8px 0;border-bottom:1px solid var(--rule)}table.sites td,table.sites th{border:0;padding:1px 10px}table.sites td:first-child{white-space:normal}table.sites tr.grp td{border-top:0;margin-top:10px}}
@@ -110,18 +112,18 @@ footer p{margin:0 0 4px}
 <thead><tr><th scope="col">Site</th><th scope="col">What it holds</th><th scope="col">Size</th></tr></thead>
 <tbody>
 <tr class="grp"><td colspan="3" id="websites"><strong>The websites</strong></td></tr>
-<tr><td><a href="https://wayback-labs.sf.archive.org/usaid/" title="USAID Website Explorer">USAID Website Explorer</a><span class="badge-s">Under construction</span></td><td>Everything saved from usaid.gov and 428 related sites</td><td class="size">4.25 million items</td></tr>
-<tr><td><a href="https://wayback-labs.sf.archive.org/usaid-www/" title="USAID.gov as of January 19, 2025, Rebuilt">USAID.gov, Jan 19, 2025</a></td><td>The main site as it stood the day before the inauguration</td><td class="size">151,000 pages</td></tr>
-<tr><td><a href="https://wayback-labs.sf.archive.org/usaid-archives/" title="USAID’s 2012–2017 and 2017–2020 Websites, Rebuilt">2012–2017 and 2017–2020 sites</a></td><td>USAID’s two frozen editions of usaid.gov</td><td class="size">48,500 pages</td></tr>
-<tr><td><a href="https://wayback-labs.sf.archive.org/neglecteddiseases/" title="NeglectedDiseases.gov, Rebuilt">NeglectedDiseases.gov</a></td><td>The Neglected Tropical Disease Program site</td><td class="size">645 pages</td></tr>
+<tr><td><a class="sl" href="https://wayback-labs.sf.archive.org/usaid/" title="USAID Website Explorer"><img src="./covers/usaid.jpg" alt="" width="56" height="30" loading="lazy"><span>USAID Website Explorer</span></a><span class="badge-s">Under construction</span></td><td>Everything saved from usaid.gov and 428 related sites</td><td class="size">4.25 million items</td></tr>
+<tr><td><a class="sl" href="https://wayback-labs.sf.archive.org/usaid-www/" title="USAID.gov as of January 19, 2025, Rebuilt"><img src="./covers/usaid-www.jpg" alt="" width="56" height="30" loading="lazy"><span>USAID.gov, Jan 19, 2025</span></a></td><td>The main site as it stood the day before the inauguration</td><td class="size">151,000 pages</td></tr>
+<tr><td><a class="sl" href="https://wayback-labs.sf.archive.org/usaid-archives/" title="USAID’s 2012–2017 and 2017–2020 Websites, Rebuilt"><img src="./covers/usaid-archives.jpg" alt="" width="56" height="30" loading="lazy"><span>2012–2017 and 2017–2020 sites</span></a></td><td>USAID’s two frozen editions of usaid.gov</td><td class="size">48,500 pages</td></tr>
+<tr><td><a class="sl" href="https://wayback-labs.sf.archive.org/neglecteddiseases/" title="NeglectedDiseases.gov, Rebuilt"><img src="./covers/neglecteddiseases.jpg" alt="" width="56" height="30" loading="lazy"><span>NeglectedDiseases.gov</span></a></td><td>The Neglected Tropical Disease Program site</td><td class="size">645 pages</td></tr>
 <tr class="grp"><td colspan="3" id="documents"><strong>Document libraries</strong></td></tr>
-<tr><td><a href="https://wayback-labs.sf.archive.org/dec/" title="DEC: USAID’s Document Library, Rebuilt">Document library (DEC)</a></td><td>Evaluations, reports and studies, with files</td><td class="size">313,273 documents</td></tr>
-<tr><td><a href="https://wayback-labs.sf.archive.org/ecd/" title="USAID’s Environmental Compliance Database, Rebuilt">Environmental Compliance Database</a></td><td>Environmental reviews of funded projects</td><td class="size">16,666 reviews</td></tr>
+<tr><td><a class="sl" href="https://wayback-labs.sf.archive.org/dec/" title="DEC: USAID’s Document Library, Rebuilt"><img src="./covers/dec.jpg" alt="" width="56" height="30" loading="lazy"><span>Document library (DEC)</span></a></td><td>Evaluations, reports and studies, with files</td><td class="size">313,273 documents</td></tr>
+<tr><td><a class="sl" href="https://wayback-labs.sf.archive.org/ecd/" title="USAID’s Environmental Compliance Database, Rebuilt"><img src="./covers/ecd.jpg" alt="" width="56" height="30" loading="lazy"><span>Environmental Compliance Database</span></a></td><td>Environmental reviews of funded projects</td><td class="size">16,666 reviews</td></tr>
 <tr class="grp"><td colspan="3" id="data"><strong>Data and dashboards</strong></td></tr>
-<tr><td><a href="https://wayback-labs.sf.archive.org/usaid-ddl/" title="USAID’s Development Data Library, Rebuilt">Development Data Library</a></td><td>Open-data catalogue with data tables</td><td class="size">2,040 datasets</td></tr>
-<tr><td><a href="https://wayback-labs.sf.archive.org/usaid-results/" title="USAID’s Dollars to Results, Rebuilt">Dollars to Results</a></td><td>Spending and reported results, FY 2014–2023</td><td class="size">188 countries</td></tr>
-<tr><td><a href="https://wayback-labs.sf.archive.org/usaid-roadmaps/" title="USAID’s Country Roadmaps, Rebuilt">Country Roadmaps</a></td><td>Country commitment and capacity scores</td><td class="size">3,255 PDFs</td></tr>
-<tr><td><a href="https://wayback-labs.sf.archive.org/usaid-idea/" title="USAID’s IDEA, Rebuilt">IDEA</a></td><td>Development indicators, countries and reports</td><td class="size">24,658 indicators</td></tr>
+<tr><td><a class="sl" href="https://wayback-labs.sf.archive.org/usaid-ddl/" title="USAID’s Development Data Library, Rebuilt"><img src="./covers/usaid-ddl.jpg" alt="" width="56" height="30" loading="lazy"><span>Development Data Library</span></a></td><td>Open-data catalogue with data tables</td><td class="size">2,040 datasets</td></tr>
+<tr><td><a class="sl" href="https://wayback-labs.sf.archive.org/usaid-results/" title="USAID’s Dollars to Results, Rebuilt"><img src="./covers/usaid-results.jpg" alt="" width="56" height="30" loading="lazy"><span>Dollars to Results</span></a></td><td>Spending and reported results, FY 2014–2023</td><td class="size">188 countries</td></tr>
+<tr><td><a class="sl" href="https://wayback-labs.sf.archive.org/usaid-roadmaps/" title="USAID’s Country Roadmaps, Rebuilt"><img src="./covers/usaid-roadmaps.jpg" alt="" width="56" height="30" loading="lazy"><span>Country Roadmaps</span></a></td><td>Country commitment and capacity scores</td><td class="size">3,255 PDFs</td></tr>
+<tr><td><a class="sl" href="https://wayback-labs.sf.archive.org/usaid-idea/" title="USAID’s IDEA, Rebuilt"><img src="./covers/usaid-idea.jpg" alt="" width="56" height="30" loading="lazy"><span>IDEA</span></a></td><td>Development indicators, countries and reports</td><td class="size">24,658 indicators</td></tr>
 </tbody></table>
 </main>
 <footer><div class="wrap">
@@ -129,7 +131,7 @@ footer p{margin:0 0 4px}
 <p>Every page and file comes from the <a href="https://web.archive.org/">Wayback Machine</a> at the <a href="https://archive.org/">Internet Archive</a>.</p>
 <p>See also: <a href="https://wayback-labs.sf.archive.org/">other Wayback Machine Labs experiments</a>.</p>
 <p>Feedback? <a href="mailto:info@archive.org?subject=USAID%2C%20Rebuilt">Email us</a></p>
-<p>Last updated <time datetime="2026-12-03T12:00-08:00">December 3, 2026, 12:00 PM PST</time></p>
+<p>Last updated <time datetime="2026-12-03T12:16-08:00">December 3, 2026, 12:16 PM PST</time></p>
 <!-- explorer-checks:note -->
 <p class="explorer-checks-note" style="font-size:clamp(0.8333rem, 0.875em, 1rem);margin:1em 0 0">
   Meets WCAG 2.2 Level AA accessibility (and WCAG 2.1 AA and 2.0 AA), checked
