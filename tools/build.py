@@ -28,7 +28,7 @@ DESC = (
 )
 LABS = "https://wayback-labs.sf.archive.org/"
 # Date of the last passing accessibility check (security-accessibility-checks.md); update after each re-run.
-A11Y_ISO, A11Y_TEXT = "2026-11-30", "November 30, 2026"
+A11Y_ISO, A11Y_TEXT = "2026-12-03", "December 3, 2026"
 B = "./"  # relative on index/about; the 404 page switches to SITE so it works at any depth
 MAIL = "mailto:info@archive.org?subject=USAID%2C%20Rebuilt"
 NUMBER = ["zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve"]
