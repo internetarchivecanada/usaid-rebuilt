@@ -4,12 +4,12 @@
 |---|---|
 | Explorer | USAID, Rebuilt (the hub page, its search across all rebuilds, and the bar every rebuild shows) |
 | Live | https://wayback-labs.sf.archive.org/usaid-rebuilt/ |
-| Repository | https://github.com/internetarchivecanada/usaid-rebuilt, checked at `668c98f` (first run) and `82ea5db` (after fixes) |
+| Repository | https://github.com/internetarchivecanada/usaid-rebuilt, checked at `668c98f` (first run), `82ea5db` (after fixes) and `61607ba` (restyled bar) |
 | Date | December 3, 2026 |
 | Checkers | explorer-checks 2026.11.30.1 (axe-core 4.14.1, html5lib, ruff, bandit, pip-audit, headless Chromium) |
 | Pages checked | `public/`, `public/about.html`, `public/search/`, `public/404.html` from the repository; on the live site the search page with results and with none, and the bar on one page of each kind of rebuild (16 pages) |
 
-**Status: passing** at commit `82ea5db` on the local `explorer-checks` branch, after four fixes made the same day. Full detail: `security-accessibility-checks.md`. The first run of the day, at `668c98f`, was not passing; its findings are the table below.
+**Status: passing** at commit `61607ba`, after four fixes made the same day and a restyle of the bar (version 3: a rust band in place of the near-black navy line, so it stands apart from the black notice under it; re-tested the same way). Full detail: `security-accessibility-checks.md`. The first run of the day, at `668c98f`, was not passing; its findings are the table below.
 
 ## Summary
 

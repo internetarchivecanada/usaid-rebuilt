@@ -1,11 +1,11 @@
 # Security and accessibility checks
 
-**Status: passing.** All three checks passed on 2026-12-03 at commit `82ea5dbaec`. Nothing is open. Advisory items below are optional.
+**Status: passing.** All three checks passed on 2026-12-03 at commit `61607ba4f9`. Nothing is open. Advisory items below are optional.
 
 | | |
 |---|---|
 | Explorer | https://github.com/internetarchivecanada/usaid-rebuilt |
-| Commit | `82ea5dbaec` on `explorer-checks` |
+| Commit | `61607ba4f9` on `explorer-checks` |
 | Date | 2026-12-03 |
 | Pages checked | `public/`, `public/about.html`, `public/search/`, `public/404.html` |
 | Served from | repository root, served locally |
@@ -26,7 +26,7 @@
 
 ## Standards met
 
-Checked December 3, 2026 at commit `82ea5dbaec`, on the pages listed above:
+Checked December 3, 2026 at commit `61607ba4f9`, on the pages listed above:
 
 - **WCAG 2.2 Level AA**: every Level A and AA success criterion, by automated tests and a manual review of each criterion (checklists under each check below).
 - **WCAG 2.1 Level AA** and **WCAG 2.0 Level AA**, which WCAG 2.2 includes. 4.1.1 Parsing, dropped from 2.2 but still in 2.0 and 2.1, is covered by the code validity check (no HTML parse errors, no duplicate ids).
@@ -74,9 +74,9 @@ No open items.
 | 1.3.1 Info and relationships | pass | Search page: one h1, an h2 per rebuild with matches, results in an ordered list, the box has a visible <label for=q>. Bar: a nav landmark named 'USAID, Rebuilt', lists under plain-text group names. |
 | 1.3.2 Meaningful sequence | pass | Results are placed in the page's fixed order whatever order the answers arrive in; the bar is first in the DOM on every rebuild (after the skip link where a site has one). |
 | 1.4.1 Use of color | pass | Links are underlined on the hub; in the bar the current site is marked in words, '(this site)'. |
-| 1.4.3 Contrast (minimum) | pass | axe-core: no contrast violation on the four hub pages, on the search page with results (light and dark, 1280 and 320 px), or inside this commit's bar on six kinds of page with the menu closed and open. At 320 px axe could not decide a few menu links because the open panel overlaps the page; measured |
-| 1.4.11 Non-text contrast | pass | Hub: 3 px accent ring. Bar: its own ring now shows on every host page, #ffd166 on the navy bar and #0b4f8a on the white menu, including NeglectedDiseases where the site's rule used to win (fixed in b246554; measured there after the fix: 'solid 2px rgb(255, 209, 102)' on the button, 'solid 2px rgb(11 |
-| 1.4.4 Resize text / 1.4.12 Text spacing | pass | Nothing clips at 320 px, which is narrower than 200% zoom of a 1280 px window; the bar wraps to two rows (64 px) instead of clipping. |
+| 1.4.3 Contrast (minimum) | pass | axe-core: no contrast violation on the four hub pages, on the search page with results (light and dark, 1280 and 320 px), or inside the version 3 bar on six kinds of page with the menu closed and open. Bar text: white on #a8431c 6.0:1, tagline #fff3ea 5.5:1. Where the open menu overlaps the page axe |
+| 1.4.11 Non-text contrast | pass | Hub: 3 px accent ring. Bar (version 3, a rust band #a8431c): its ring is white on the band (6.0:1) and #7a2f12 on the white menu (9.4:1), and shows on every host page including NeglectedDiseases, where the site's own rule used to win (measured there: 'solid 2px rgb(255, 255, 255)' on the button, 'so |
+| 1.4.4 Resize text / 1.4.12 Text spacing | pass | Nothing clips at 320 px, which is narrower than 200% zoom of a 1280 px window; the bar wraps to two rows (80 px at 375 px wide) instead of clipping. |
 | 1.4.10 Reflow | pass | No sideways scroll at 320 px on index, about, search (empty and with nine result sections) or 404. The bar itself stays inside the screen on all six kinds of page; where a rebuild's own page scrolls sideways (Dollars to Results country page, Explorer site list) the bar is not the cause. |
 | 2.1.1 Keyboard | pass | Search: Tab to the box, Enter submits. Bar: 14 stops reached by Tab; Enter and Space open the menu, Enter closes it, Escape closes it from inside. |
 | 2.1.2 No keyboard trap | pass | Focus leaves the open menu with Tab in both directions; the menu closes behind it. |
@@ -84,9 +84,9 @@ No open items.
 | 2.4.3 Focus order | pass | Skip link, logo, title, nav, then the search box; on the search page the box takes focus on load, which suits a page whose one job is that box. |
 | 2.4.4 Link purpose | pass | Each result link is the result's title; 'See all of them in <site>' and 'Search inside its documents' name their target. |
 | 2.4.6 Headings and labels | pass | Result headings are the rebuilds' names with the count; the box is labelled 'Search all ten rebuilt sites at once'. |
-| 2.4.7 Focus visible | pass | Hub pages: 3 px outline on links, box and button. Bar: tabbed through with a real keyboard on a local copy of four kinds of page carrying this commit's bar (NeglectedDiseases with that site's own styles, a captured usaid.gov page, the document library, the Explorer): 14 stops, none without a ring (f |
+| 2.4.7 Focus visible | pass | Hub pages: 3 px outline on links, box and button. Bar version 3: tabbed through with a real keyboard on a local copy of four kinds of page (NeglectedDiseases with that site's own styles, a captured usaid.gov page, the document library, the Explorer): 14 stops, none without a ring. |
 | 2.4.11 Focus not obscured | pass | Hub pages have nothing sticky. Bar: the menu now closes when focus leaves it, so of the first six page links reached after the bar none is under it on the document library, Dollars to Results or the Explorer (was 4, 3 and 2). Escape closes it and returns focus to its button; a click outside closes i |
-| 2.5.8 Target size | pass | axe-core target-size: no violation on the search results or in the bar; the bar's links and button are at least 24 px tall (measured 27 px). |
+| 2.5.8 Target size | pass | axe-core target-size: no violation on the search results or in the bar; the bar's links and button are at least 24 px tall (the version 3 bar is 49 px tall). |
 | 1.4.13 Content on hover or focus | n/a | The menu opens on activation, not on hover or focus. |
 | 2.2.2 Pause, stop, hide | n/a | Results arrive once per search; nothing moves or repeats. |
 | 3.1.1 Language of page | pass | lang='en' on every hub page. |
@@ -96,35 +96,9 @@ No open items.
 | 4.1.3 Status messages | pass | The line under the box is role='status' and reports progress and the outcome ('Matches in 9 of 10 rebuilt sites'). |
 | Media (1.2.x, 1.4.2) | n/a | No audio or video. |
 | Rest of WCAG 2.2 A and AA | pass | Titles name each page and the search words (2.4.2); the nav is in the same order on every page (3.2.3); Feedback and About stay in the same place (3.2.6); errors: an empty search is simply not sent (3.3.1 n/a). |
-| How the bar was checked | pass | The bar (shared/rebuilt_strip.py) is shown by the other rebuilds, not by the hub's own pages. This commit's bar was checked on a local server running each rebuild's app with it, plus live NeglectedDiseases pages with the bar swapped in. The live rebuilds carry it only after their next deploy; the ea |
+| How the bar was checked | pass | The bar (shared/rebuilt_strip.py, version 3) is shown by the other rebuilds, not by the hub's own pages. It was checked on a local server running each rebuild's app with it, plus live NeglectedDiseases pages with the bar swapped in: axe-core with the menu closed and open, light and dark, 1280 and 32 |
 
 </details>
-
-## Fixed since the last run
-
-- `A-6f1714` The bar's menu button shows no focus ring on NeglectedDiseases pages
-- `A-d21083` With the bar's menu left open, the next page links a keyboard user reaches are hidden under it
-- `S-1cb936` The search page uses the links each rebuild sends back as they come
-- `V-01edb5` Link to a file that is not in the repository: /usaid-results/countries
-- `V-0e280d` Link to a file that is not in the repository: /usaid-idea/indicators
-- `V-31183a` Link to a file that is not in the repository: /neglecteddiseases/search/
-- `V-31a3bf` Link to a file that is not in the repository: /usaid-archives/search
-- `V-33729c` Link to a file that is not in the repository: /usaid-archives/search
-- `V-33ee19` Link to a file that is not in the repository: /usaid-roadmaps/
-- `V-6f3f2f` Link to a file that is not in the repository: /usaid-idea/indicators
-- `V-75f31c` Link to a file that is not in the repository: /usaid-results/countries
-- `V-76da3c` Link to a file that is not in the repository: /usaid-ddl/datasets
-- `V-778fb6` Link to a file that is not in the repository: /ecd/search
-- `V-997685` Link to a file that is not in the repository: /usaid-www/search
-- `V-b63fc6` Link to a file that is not in the repository: /dec/search
-- `V-bd7848` Link to a file that is not in the repository: /usaid/search
-- `V-c3c84d` Link to a file that is not in the repository: /neglecteddiseases/search/
-- `V-da0366` Link to a file that is not in the repository: /dec/search
-- `V-dee988` Link to a file that is not in the repository: /usaid-www/search
-- `V-e15d00` Link to a file that is not in the repository: /usaid-ddl/datasets
-- `V-e30e4e` Link to a file that is not in the repository: /ecd/search
-- `V-e97397` Link to a file that is not in the repository: /usaid/search
-- `V-fabdb5` Link to a file that is not in the repository: /usaid-roadmaps/
 
 ## Advisory (2)
 
@@ -135,4 +109,4 @@ Optional. These items never block a pass.
 | `S-2146b5` | security | No content-security-policy header | `https://wayback-labs.sf.archive.org/usaid-rebuilt/` | A02:2025 · ASVS V3 | Set it; it limits the damage of any XSS that gets through; a <meta http-equiv> CSP works on static hosts. |
 | `S-bcd479` | security | Page contacts a third party: wayback-labs.sf.archive.org | `/public/404.html` | ASVS V3 | Every visitor's IP address and the page they are on go to this host. Serve the file from the explorer itself (fonts and libraries can be vendored), or keep it and say so in the review. |
 
-<!-- explorer-checks:state {"passing": true, "date": "2026-12-03", "commit": "82ea5dbaece5e1332d828b519cf5ac2cf5de0152", "open": [], "titles": {}} -->
+<!-- explorer-checks:state {"passing": true, "date": "2026-12-03", "commit": "61607ba4f9de3300dc8406461c4e5265d7d8578a", "open": [], "titles": {}} -->
