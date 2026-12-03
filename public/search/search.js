@@ -107,6 +107,11 @@ const SITES = [
     var d = new DOMParser().parseFromString(String(htmlText || ""), "text/html");
     return (d.body.textContent || "").replace(/\s+/g, " ").trim();
   }
+  // An address in a rebuild's answer is used only if it is a path on this site: "/dec/doc/…", never another
+  // site's address or a "javascript:" one.
+  function sitePath(u) {
+    return typeof u === "string" && u.charAt(0) === "/" && u.charAt(1) !== "/" && u.indexOf("\\") === -1 ? u : null;
+  }
   function count(r) {
     if (r.total === null || r.total === undefined) return "many matches";
     if (r.capped) return num(r.total) + " or more matches";
@@ -139,11 +144,11 @@ const SITES = [
   function section(site, q, r) {
     var own = site.own ? site.own.replace("{q}", encodeURIComponent(q)) : site.home;
     var list = el("ol", {}, r.results.map(function (x) {
-      return el("li", {}, [el("a", { href: x.url, text: x.title }), x.note ? el("div", { "class": "meta", text: x.note }) : null]);
+      return el("li", {}, [el("a", { href: x.url, text: String(x.title || x.url) }), x.note ? el("div", { "class": "meta", text: String(x.note) }) : null]);
     }));
     var all = r.total === null || r.total === undefined || r.capped || r.total > r.results.length;
     var more = el("p", { "class": "more" }, [
-      el("a", { href: all ? (r.more || own) : site.home, text: (all ? "See all of them in " : "Open ") + site.name + " →" }),
+      el("a", { href: all ? (sitePath(r.more) || own) : site.home, text: (all ? "See all of them in " : "Open ") + site.name + " →" }),
       site.inside ? el("a", { href: site.inside.replace("{q}", encodeURIComponent(q)), text: "Search inside its documents →" }) : null
     ]);
     return el("section", { "class": "hit", "aria-labelledby": "h-" + site.key }, [
@@ -195,6 +200,9 @@ const SITES = [
       // A static search index gives no sign when it hangs, so it gets the same time limit by hand.
       var limit = new Promise(function (_, no) { setTimeout(function () { no(new Error("timeout")); }, TIMEOUT); });
       Promise.race([ask, limit]).then(function (r) {
+        if (r && Array.isArray(r.results)) {
+          r.results = r.results.filter(function (x) { return x && sitePath(x.url); });
+        }
         if (r && r.results && r.results.length) {
           found += 1;
           slots[i].appendChild(section(site, q, r));
