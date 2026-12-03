@@ -136,6 +136,20 @@ SEARCH = {
 # Searches that look inside the files as well; offered as extra links under that rebuild's matches.
 INSIDE = {"dec": "search?in=text&q={q}", "ecd": "search?in=text&q={q}"}
 
+# One line and one size figure per rebuild, for the compact list on the front page (numbers as in GROUPS above).
+SHORT = {
+    "usaid": ("USAID Website Explorer", "Everything saved from usaid.gov and 428 related sites", "4.25 million items"),
+    "usaid-www": ("USAID.gov, Jan 19, 2025", "The main site as it stood the day before the inauguration", "151,000 pages"),
+    "usaid-archives": ("2012–2017 and 2017–2020 sites", "USAID’s two frozen editions of usaid.gov", "48,500 pages"),
+    "neglecteddiseases": ("NeglectedDiseases.gov", "The Neglected Tropical Disease Program site", "645 pages"),
+    "dec": ("Document library (DEC)", "Evaluations, reports and studies, with files", "313,273 documents"),
+    "ecd": ("Environmental Compliance Database", "Environmental reviews of funded projects", "16,666 reviews"),
+    "usaid-ddl": ("Development Data Library", "Open-data catalogue with data tables", "2,040 datasets"),
+    "usaid-results": ("Dollars to Results", "Spending and reported results, FY 2014–2023", "188 countries"),
+    "usaid-roadmaps": ("Country Roadmaps", "Country commitment and capacity scores", "3,255 PDFs"),
+    "usaid-idea": ("IDEA", "Development indicators, countries and reports", "24,658 indicators"),
+}
+
 CSS = """
 :root{--ink:#1d2430;--mut:#5a6372;--bg:#f6f4ef;--card:#fff;--rule:#ddd8cc;--bar:#14213d;--acc:#a8431c;--acc2:#7a2f12;--badge:#fde9c8;--badgeink:#6b3d00}
 @media (prefers-color-scheme:dark){:root{--ink:#e8e6e1;--mut:#a9b0bc;--bg:#15181e;--card:#1e222a;--rule:#333944;--bar:#0b1222;--acc:#f0a37e;--acc2:#ffc4a6;--badge:#4a3613;--badgeink:#fde3b6}}
@@ -199,6 +213,23 @@ form.find input:focus-visible,form.find button:focus-visible{outline:3px solid v
 .none{border-top:1px solid var(--rule);margin-top:26px;padding-top:16px;max-width:860px;font:15px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--mut)}
 .none h2{font-size:17px;margin:0 0 4px;color:var(--ink)}
 .none ul{margin:0;padding-left:20px}
+.intro-short{padding:14px 0 0;max-width:900px}
+.intro-short h1{font-size:clamp(26px,3.5vw,32px);margin:0 0 4px}
+.intro-short .lede{font-size:16px;margin:0 0 4px}
+.tools{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:flex-end;margin:6px 0 4px}
+.tools form.find{flex:1 1 360px;margin:4px 0 0}.tools form.find label{font-size:14px}
+.tools .jump{margin:0 0 6px}
+table.sites{width:100%;border-collapse:collapse;margin:8px 0 0;font:15px/1.35 system-ui,-apple-system,"Segoe UI",sans-serif}
+table.sites caption{position:absolute;left:-999px}
+table.sites th,table.sites td{padding:4px 10px;border-bottom:1px solid var(--rule);text-align:left;vertical-align:baseline}
+table.sites thead th{font-size:13px;letter-spacing:.05em;text-transform:uppercase;color:var(--mut);border-bottom:2px solid var(--rule)}
+table.sites tr.grp td{background:var(--card);font-size:14px;padding:5px 10px;border-top:6px solid var(--bg);white-space:normal}
+table.sites td:first-child{white-space:nowrap}
+table.sites td:first-child a{font-weight:600}
+table.sites td.size{white-space:nowrap;color:var(--mut)}
+table.sites tr:hover td{background:var(--card)}
+.badge-s{display:inline-block;margin-left:6px;background:var(--badge);color:var(--badgeink);font:600 11px system-ui,sans-serif;padding:1px 7px;border-radius:9px;vertical-align:1px}
+@media (max-width:760px){table.sites thead{display:none}table.sites,table.sites tbody,table.sites tr,table.sites td,table.sites th{display:block}table.sites tr{padding:8px 0;border-bottom:1px solid var(--rule)}table.sites td,table.sites th{border:0;padding:1px 10px}table.sites td:first-child{white-space:normal}table.sites tr.grp td{border-top:0;margin-top:10px}}
 footer{border-top:1px solid var(--rule);margin-top:44px;padding:18px 0 36px;color:var(--mut);font:14px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
 footer p{margin:0 0 4px}
 """
@@ -324,39 +355,28 @@ def search_js():
 
 
 def index():
-    jump = " · ".join(
-        f'<a href="#{gid}">{html.escape(gt)}</a>' for gid, gt, _, _ in GROUPS
-    )
-    out = [
-        f"""<div class="intro">
-<h1>{html.escape(TITLE)}</h1>
-<p class="lede">{html.escape(DESC)}</p>
-{find_form("search/", "")}
-<p>The U.S. Agency for International Development (USAID) published its work on more than 400 websites: its main site
-at usaid.gov, frozen copies of earlier editions of that site, a library of more than 300,000 reports and evaluations,
-an open-data catalogue, and dashboards showing where its money went and what it reported in return. From January 2025,
-one after another, they went offline or behind a sign-in page.</p>
-<p>The Wayback Machine had saved them. Wayback Machine Labs at the Internet Archive has rebuilt ten from those saved
-pages and files, so that they can be read, searched and downloaded again. Each rebuild says which saved copy every page
-and file came from, and what the Wayback Machine did not save.</p>
-<p class="jump">Jump to: {jump} · <a href="{B}about.html">About these rebuilds</a></p>
-</div>"""
-    ]
+    jump = " · ".join(f'<a href="#{gid}">{html.escape(gt)}</a>' for gid, gt, _, _ in GROUPS)
+    rows = []
     for gid, gt, gd, items in GROUPS:
-        out.append(
-            f'<section class="grp" id="{gid}" aria-labelledby="{gid}-h"><h2 id="{gid}-h">{html.escape(gt)}<span class="count">{len(items)} rebuilds</span></h2>'
-            f'<p>{html.escape(gd)}</p><ul class="grid">'
-        )
+        rows.append(f'<tr class="grp"><td colspan="3" id="{gid}"><strong>{html.escape(gt)}</strong></td></tr>')
         for name, title, desc, badge in items:
-            href = f"{LABS}{name}/"
-            b = f'<span class="badge">{html.escape(badge)}</span>' if badge else ""
-            out.append(
-                f'<li class="card"><img src="{B}covers/{name}.jpg" alt="" width="1080" height="567" loading="lazy">'
-                f'<div class="body">{b}<h3><a href="{href}">{html.escape(title)}</a></h3>'
-                f'<p>{html.escape(desc)}</p><span class="go" aria-hidden="true">Open →</span></div></li>'
+            label, short, size = SHORT[name]
+            b = f'<span class="badge-s">{html.escape(badge)}</span>' if badge else ""
+            rows.append(
+                f'<tr><td><a href="{LABS}{name}/" title="{html.escape(title)}">{html.escape(label)}</a>{b}</td>'
+                f'<td>{html.escape(short)}</td><td class="size">{html.escape(size)}</td></tr>'
             )
-        out.append("</ul></section>")
-    return page(TITLE, "\n".join(out), DESC, "home", "")
+    body = f"""<div class="intro-short">
+<h1>{html.escape(TITLE)}</h1>
+<p class="lede">{html.escape(DESC)} <a href="{B}about.html">About these rebuilds</a>.</p>
+<div class="tools">{find_form("search/", "")}<p class="jump">Jump to: {jump}</p></div>
+</div>
+<table class="sites"><caption>The ten rebuilt USAID sites</caption>
+<thead><tr><th scope="col">Site</th><th scope="col">What it holds</th><th scope="col">Size</th></tr></thead>
+<tbody>
+{chr(10).join(rows)}
+</tbody></table>"""
+    return page(TITLE, body, DESC, "home", "")
 
 
 def about():
