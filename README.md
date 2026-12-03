@@ -8,3 +8,15 @@ dashboards, served on the studio at `/usaid-rebuilt/` (static).
 - `tools/make_cover.py` makes `cover/usaid-rebuilt-cover.jpg` (the tile cover) from `public/covers/`.
 
 After editing: `python3 tools/build.py`, commit, push, then on the studio `sudo deploy-tile deploy usaid-rebuilt`.
+
+## The bar on every rebuild, and the search across all of them
+
+- `shared/rebuilt_strip.py` is the "USAID, Rebuilt" bar shown at the top of every page of every rebuild (a link back
+  here, a menu of all rebuilds, a link to the search). Each rebuild's repo carries an identical copy. Change it here,
+  run `python3 tools/sync_strip.py` (or `... check`), then commit and deploy each repo it changed. usaid-www runs the
+  usaid-archives app and has no copy of its own.
+- `public/search/` is the search across all rebuilds. `tools/search.js` asks each rebuild's `/search.json?q=` for its
+  count and first five matches (NeglectedDiseases, a static site, is asked through its Pagefind index). The list of
+  rebuilds and what each one searches is `SEARCH` in `tools/build.py`.
+- Adding a rebuild: add it to `GROUPS` and `SEARCH` in `tools/build.py` and to `GROUPS` in `shared/rebuilt_strip.py`,
+  give its app a `/search.json`, then build, sync and deploy.

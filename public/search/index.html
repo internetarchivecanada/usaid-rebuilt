@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Search · USAID, Rebuilt</title>
+<meta name="description" content="Search all ten of USAID’s rebuilt websites, document libraries and data dashboards at once.">
+<link rel="canonical" href="https://wayback-labs.sf.archive.org/usaid-rebuilt/search/">
+<meta property="og:title" content="Search · USAID, Rebuilt">
+<meta property="og:description" content="Search all ten of USAID’s rebuilt websites, document libraries and data dashboards at once.">
+<meta property="og:image" content="https://wayback-labs.sf.archive.org/usaid-rebuilt/covers/usaid-www.jpg">
+<style>
+:root{--ink:#1d2430;--mut:#5a6372;--bg:#f6f4ef;--card:#fff;--rule:#ddd8cc;--bar:#14213d;--acc:#a8431c;--acc2:#7a2f12;--badge:#fde9c8;--badgeink:#6b3d00}
+@media (prefers-color-scheme:dark){:root{--ink:#e8e6e1;--mut:#a9b0bc;--bg:#15181e;--card:#1e222a;--rule:#333944;--bar:#0b1222;--acc:#f0a37e;--acc2:#ffc4a6;--badge:#4a3613;--badgeink:#fde3b6}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Georgia,"Iowan Old Style","Times New Roman",serif}
+a{color:var(--acc)}a:hover{color:var(--acc2)}
+a:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.skip{position:absolute;left:-999px}.skip:focus{left:16px;top:8px;background:#fff;color:#000;padding:6px 10px;z-index:9}
+header.bar{background:var(--bar);color:#fff}
+header.bar .wrap{display:flex;align-items:center;gap:14px;padding:10px 16px;flex-wrap:wrap}
+header.bar img{width:40px;height:40px;display:block}
+header.bar .name{color:#fff;text-decoration:none;font:600 19px/1.2 system-ui,-apple-system,"Segoe UI",sans-serif;letter-spacing:.01em}
+header.bar nav{margin-left:auto;display:flex;gap:18px;font:15px system-ui,-apple-system,"Segoe UI",sans-serif}
+header.bar nav a{color:#dfe6f3;text-decoration:none}header.bar nav a:hover,header.bar nav a[aria-current]{color:#fff;text-decoration:underline}
+.wrap{max-width:1120px;margin:0 auto;padding:0 16px}
+.intro{padding:40px 0 8px;max-width:760px}
+h1{font-size:clamp(32px,5vw,46px);line-height:1.1;margin:0 0 14px;letter-spacing:-.01em}
+.lede{font-size:20px;color:var(--ink);margin:0 0 16px}
+.intro p{margin:0 0 14px}
+.jump{font:15px system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--mut);margin:18px 0 0}
+section.grp{padding:28px 0 8px;border-top:1px solid var(--rule);margin-top:28px}
+h2{font-size:26px;margin:0 0 4px}
+.grp>p{color:var(--mut);margin:0 0 18px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px;list-style:none;padding:0;margin:0}
+@media (max-width:760px){.grid{grid-template-columns:1fr;gap:20px}}
+.card{position:relative;background:var(--card);border:1px solid var(--rule);border-radius:8px;overflow:hidden;display:flex;flex-direction:column;transition:box-shadow .15s,transform .15s,border-color .15s}
+.card:hover{box-shadow:0 6px 22px rgba(20,33,61,.14);transform:translateY(-2px);border-color:var(--acc)}
+.card:focus-within{border-color:var(--acc);box-shadow:0 0 0 3px var(--acc)}
+.card img{width:100%;height:auto;aspect-ratio:1200/630;object-fit:cover;object-position:left top;display:block;background:var(--rule);border-bottom:1px solid var(--rule)}
+.card .body{padding:16px 20px 18px;display:flex;flex-direction:column;flex:1}
+.card h3{font-size:21px;line-height:1.25;margin:0 0 8px}
+.card h3 a{color:var(--ink);text-decoration:none}
+.card h3 a::after{content:"";position:absolute;inset:0}
+.card h3 a:focus-visible{outline:none;color:var(--acc);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px}
+.card h3 a:focus-visible::after{outline:3px solid var(--acc);outline-offset:-3px;border-radius:8px}
+.card:hover h3 a{color:var(--acc)}
+.card p{margin:0 0 14px;font-size:16px;color:var(--mut)}
+.card .go{margin-top:auto;font:600 15px system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--acc)}
+.count{display:inline-block;white-space:nowrap;vertical-align:middle;font:14px system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--mut);font-weight:400;margin-left:8px}
+.badge{display:inline-block;background:var(--badge);color:var(--badgeink);font:600 12px system-ui,sans-serif;padding:2px 8px;border-radius:10px;margin:0 0 8px;align-self:flex-start}
+.prose{max-width:760px;padding:36px 0 20px}
+.prose h2{margin-top:30px}
+.prose li{margin:0 0 6px}
+.note{color:var(--mut);font-size:15px}
+form.find{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 6px;max-width:760px}
+form.find label{flex:1 0 100%;font:600 15px system-ui,-apple-system,"Segoe UI",sans-serif}
+form.find input{flex:1;min-width:200px;font:17px system-ui,-apple-system,"Segoe UI",sans-serif;padding:10px 12px;border:1px solid var(--mut);border-radius:6px;background:var(--card);color:var(--ink)}
+form.find button{font:600 16px system-ui,-apple-system,"Segoe UI",sans-serif;padding:10px 18px;border:0;border-radius:6px;background:var(--bar);color:#fff;cursor:pointer}
+form.find input:focus-visible,form.find button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.status{font:15px system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--mut);margin:14px 0 0;min-height:1.5em}
+.hit{border-top:1px solid var(--rule);margin-top:22px;padding-top:18px;max-width:860px}
+.hit h2{font-size:22px;margin:0 0 2px}
+.hit h2 a{color:var(--ink)}
+.hit .what{font:14px system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--mut);margin:0 0 10px}
+.hit ol{list-style:none;margin:0;padding:0}
+.hit li{margin:0 0 12px}
+.hit li a{font-size:18px}
+.hit .meta{font:14px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--mut);overflow-wrap:anywhere}
+.hit .more{font:600 15px system-ui,-apple-system,"Segoe UI",sans-serif;margin:4px 0 0}
+.hit .more a+a{margin-left:18px}
+.none{border-top:1px solid var(--rule);margin-top:26px;padding-top:16px;max-width:860px;font:15px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--mut)}
+.none h2{font-size:17px;margin:0 0 4px;color:var(--ink)}
+.none ul{margin:0;padding-left:20px}
+footer{border-top:1px solid var(--rule);margin-top:44px;padding:18px 0 36px;color:var(--mut);font:14px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+footer p{margin:0 0 4px}
+</style>
+<script src="search.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar"><div class="wrap">
+<a href="https://archive.org/"><img src="../img/internet-archive.png" alt="Internet Archive" width="40" height="40"></a>
+<a class="name" href="../">USAID, Rebuilt</a>
+<nav aria-label="Site"><a href="../">All rebuilds</a><a href="../search/" aria-current="page">Search</a><a href="../about.html">About</a><a href="https://wayback-labs.sf.archive.org/">Wayback Labs</a></nav>
+</div></header>
+<main id="main" class="wrap">
+<div class="prose" style="padding-bottom:0">
+<h1>Search all ten rebuilt sites</h1>
+<p>One search across USAID’s rebuilt websites, document libraries and data dashboards. Each rebuilt site answers with
+its own matches: how many it has, and its first five. Follow a site’s link to see all of its matches.</p>
+<form class="find" id="find" action="./" role="search"><label for="q">Search all ten rebuilt sites at once</label><input id="q" name="q" type="search" autocomplete="off" placeholder="For example: Kenya malaria" autofocus><button>Search</button></form>
+<p class="status" id="status" role="status"></p>
+<noscript><p>This search needs JavaScript. Without it, each rebuilt site can still be searched or browsed on its own:</p>
+<ul><li><a href="/usaid-www/search">USAID.gov as of January 19, 2025</a>: the text of its pages, PDFs and documents</li><li><a href="/usaid-archives/search">USAID’s 2012–2017 and 2017–2020 websites</a>: the text of their pages, PDFs and documents</li><li><a href="/neglecteddiseases/search/">NeglectedDiseases.gov</a>: the text of its pages</li><li><a href="/dec/search">Document library (Development Experience Clearinghouse)</a>: document titles and document IDs</li><li><a href="/ecd/search">Environmental Compliance Database</a>: review titles and file numbers</li><li><a href="/usaid-ddl/datasets">Development Data Library</a>: dataset titles, descriptions, keywords and column names</li><li><a href="/usaid-results/countries">Dollars to Results</a>: country and sector names</li><li><a href="/usaid-roadmaps/">Country Roadmaps</a>: country and indicator names</li><li><a href="/usaid-idea/indicators">IDEA</a>: country names, report titles and indicator names</li><li><a href="/usaid/search">USAID Website Explorer</a>: titles and addresses of everything saved from usaid.gov and 428 related sites</li></ul></noscript>
+</div>
+<div id="results"></div>
+<div class="prose" style="padding-top:26px">
+<h2>What is searched</h2>
+<p>Each rebuilt site searches what it holds, so the same words reach different things in each:</p>
+<ul><li><a href="/usaid-www/search">USAID.gov as of January 19, 2025</a>: the text of its pages, PDFs and documents</li><li><a href="/usaid-archives/search">USAID’s 2012–2017 and 2017–2020 websites</a>: the text of their pages, PDFs and documents</li><li><a href="/neglecteddiseases/search/">NeglectedDiseases.gov</a>: the text of its pages</li><li><a href="/dec/search">Document library (Development Experience Clearinghouse)</a>: document titles and document IDs</li><li><a href="/ecd/search">Environmental Compliance Database</a>: review titles and file numbers</li><li><a href="/usaid-ddl/datasets">Development Data Library</a>: dataset titles, descriptions, keywords and column names</li><li><a href="/usaid-results/countries">Dollars to Results</a>: country and sector names</li><li><a href="/usaid-roadmaps/">Country Roadmaps</a>: country and indicator names</li><li><a href="/usaid-idea/indicators">IDEA</a>: country names, report titles and indicator names</li><li><a href="/usaid/search">USAID Website Explorer</a>: titles and addresses of everything saved from usaid.gov and 428 related sites</li></ul>
+<p>The two document libraries can also search inside their documents; a link under their matches does that.</p>
+</div>
+</main>
+<footer><div class="wrap">
+<p>A Wayback Machine Labs experiment, Internet Archive; not an official USAID or U.S. government publication.</p>
+<p>Every page and file comes from the <a href="https://web.archive.org/">Wayback Machine</a> at the <a href="https://archive.org/">Internet Archive</a>.</p>
+<p>See also: <a href="https://wayback-labs.sf.archive.org/">other Wayback Machine Labs experiments</a>.</p>
+<p>Feedback? <a href="mailto:info@archive.org?subject=USAID%2C%20Rebuilt">Email us</a></p>
+<p>Last updated <time datetime="2026-12-03T09:23-08:00">December 3, 2026, 9:23 AM PST</time></p>
+<!-- explorer-checks:note -->
+<p class="explorer-checks-note" style="font-size:clamp(0.8333rem, 0.875em, 1rem);margin:1em 0 0">
+  Meets WCAG 2.2 Level AA accessibility (and WCAG 2.1 AA and 2.0 AA), checked
+  <time datetime="2026-11-30">November 30, 2026</time> by automated tests and manual review.
+</p>
+<!-- /explorer-checks:note -->
+</div></footer>
+</body>
+</html>

@@ -1,11 +1,16 @@
 """USAID, Rebuilt: one page that brings together Wayback Machine Labs' rebuilds of USAID's websites, document
-libraries and data dashboards. Writes public/index.html, about.html, 404.html and sitemap.xml.
+libraries and data dashboards. Writes public/index.html, about.html, search/index.html, search/search.js, 404.html
+and sitemap.xml.
+
+The bar that every rebuild shows at the top of its pages is shared/rebuilt_strip.py; tools/sync_strip.py copies it
+into the other repos.
 
     python3 tools/build.py
 """
 
 import datetime
 import html
+import json
 import os
 
 _now = datetime.datetime.now().astimezone()
@@ -26,6 +31,7 @@ LABS = "https://wayback-labs.sf.archive.org/"
 A11Y_ISO, A11Y_TEXT = "2026-11-30", "November 30, 2026"
 B = "./"  # relative on index/about; the 404 page switches to SITE so it works at any depth
 MAIL = "mailto:info@archive.org?subject=USAID%2C%20Rebuilt"
+NUMBER = ["zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve"]
 
 # Each rebuild's own tile text on the Wayback Labs page (waybacklabs tiles/<name>.menu, November 30, 2026).
 GROUPS = [
@@ -112,6 +118,24 @@ GROUPS = [
     ),
 ]
 
+# The search across all rebuilds (search/index.html). For each rebuild: a short name, what its search covers, the
+# address of its own search page ({q} = the words), and where the first few matches come from: "json" = the
+# rebuild's /search.json, "pagefind" = the static search index a static rebuild ships.
+SEARCH = {
+    "usaid": ("USAID Website Explorer", "titles and addresses of everything saved from usaid.gov and 428 related sites", "search?q={q}", "json"),
+    "usaid-www": ("USAID.gov as of January 19, 2025", "the text of its pages, PDFs and documents", "search?q={q}", "json"),
+    "usaid-archives": ("USAID’s 2012–2017 and 2017–2020 websites", "the text of their pages, PDFs and documents", "search?q={q}", "json"),
+    "neglecteddiseases": ("NeglectedDiseases.gov", "the text of its pages", "search/?q={q}", "pagefind"),
+    "dec": ("Document library (Development Experience Clearinghouse)", "document titles and document IDs", "search?q={q}", "json"),
+    "ecd": ("Environmental Compliance Database", "review titles and file numbers", "search?q={q}", "json"),
+    "usaid-ddl": ("Development Data Library", "dataset titles, descriptions, keywords and column names", "datasets?q={q}", "json"),
+    "usaid-results": ("Dollars to Results", "country and sector names", "countries", "json"),
+    "usaid-roadmaps": ("Country Roadmaps", "country and indicator names", "", "json"),
+    "usaid-idea": ("IDEA", "country names, report titles and indicator names", "indicators?q={q}", "json"),
+}
+# Searches that look inside the files as well; offered as extra links under that rebuild's matches.
+INSIDE = {"dec": "search?in=text&q={q}", "ecd": "search?in=text&q={q}"}
+
 CSS = """
 :root{--ink:#1d2430;--mut:#5a6372;--bg:#f6f4ef;--card:#fff;--rule:#ddd8cc;--bar:#14213d;--acc:#a8431c;--acc2:#7a2f12;--badge:#fde9c8;--badgeink:#6b3d00}
 @media (prefers-color-scheme:dark){:root{--ink:#e8e6e1;--mut:#a9b0bc;--bg:#15181e;--card:#1e222a;--rule:#333944;--bar:#0b1222;--acc:#f0a37e;--acc2:#ffc4a6;--badge:#4a3613;--badgeink:#fde3b6}}
@@ -156,17 +180,37 @@ h2{font-size:26px;margin:0 0 4px}
 .prose h2{margin-top:30px}
 .prose li{margin:0 0 6px}
 .note{color:var(--mut);font-size:15px}
+form.find{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 6px;max-width:760px}
+form.find label{flex:1 0 100%;font:600 15px system-ui,-apple-system,"Segoe UI",sans-serif}
+form.find input{flex:1;min-width:200px;font:17px system-ui,-apple-system,"Segoe UI",sans-serif;padding:10px 12px;border:1px solid var(--mut);border-radius:6px;background:var(--card);color:var(--ink)}
+form.find button{font:600 16px system-ui,-apple-system,"Segoe UI",sans-serif;padding:10px 18px;border:0;border-radius:6px;background:var(--bar);color:#fff;cursor:pointer}
+form.find input:focus-visible,form.find button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.status{font:15px system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--mut);margin:14px 0 0;min-height:1.5em}
+.hit{border-top:1px solid var(--rule);margin-top:22px;padding-top:18px;max-width:860px}
+.hit h2{font-size:22px;margin:0 0 2px}
+.hit h2 a{color:var(--ink)}
+.hit .what{font:14px system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--mut);margin:0 0 10px}
+.hit ol{list-style:none;margin:0;padding:0}
+.hit li{margin:0 0 12px}
+.hit li a{font-size:18px}
+.hit .meta{font:14px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--mut);overflow-wrap:anywhere}
+.hit .more{font:600 15px system-ui,-apple-system,"Segoe UI",sans-serif;margin:4px 0 0}
+.hit .more a+a{margin-left:18px}
+.none{border-top:1px solid var(--rule);margin-top:26px;padding-top:16px;max-width:860px;font:15px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--mut)}
+.none h2{font-size:17px;margin:0 0 4px;color:var(--ink)}
+.none ul{margin:0;padding-left:20px}
 footer{border-top:1px solid var(--rule);margin-top:44px;padding:18px 0 36px;color:var(--mut);font:14px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
 footer p{margin:0 0 4px}
 """
 
 
-def page(title, body, desc, cur, path):
+def page(title, body, desc, cur, path, head=""):
     t = html.escape(title)
     nav = "".join(
         f'<a href="{h}"{' aria-current="page"' if k == cur else ""}>{n}</a>'
         for k, h, n in (
             ("home", B, "All rebuilds"),
+            ("search", B + "search/", "Search"),
             ("about", B + "about.html", "About"),
             ("labs", LABS, "Wayback Labs"),
         )
@@ -183,7 +227,7 @@ def page(title, body, desc, cur, path):
 <meta property="og:description" content="{html.escape(desc)}">
 <meta property="og:image" content="{SITE}covers/usaid-www.jpg">
 <style>{CSS}</style>
-</head>
+{head}</head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="bar"><div class="wrap">
@@ -212,6 +256,73 @@ def page(title, body, desc, cur, path):
 """
 
 
+def n_sites():
+    n = sum(len(items) for _, _, _, items in GROUPS)
+    return NUMBER[n] if n < len(NUMBER) else str(n)
+
+
+def find_form(action, extra):
+    """The box that searches every rebuild at once. A plain GET form: the search page reads ?q= from its address."""
+    return (
+        f'<form class="find" id="find" action="{action}" role="search"><label for="q">Search all {n_sites()} rebuilt sites at once</label>'
+        f'<input id="q" name="q" type="search" autocomplete="off" placeholder="For example: Kenya malaria"{extra}><button>Search</button></form>'
+    )
+
+
+def sites_for_search():
+    """The list search.js works from: the order of this page, with the Website Explorer moved to the end."""
+    out = []
+    for _, _, _, items in GROUPS:
+        for key, _, _, _ in items:
+            name, what, own, kind = SEARCH[key]
+            d = {"key": key, "name": name, "what": what, "home": f"/{key}/", "own": f"/{key}/{own}" if own else ""}
+            if kind == "pagefind":
+                d["pagefind"] = f"/{key}/pagefind/pagefind.js"
+            else:
+                d["json"] = f"/{key}/search.json"
+            if key in INSIDE:
+                d["inside"] = f"/{key}/{INSIDE[key]}"
+            out.append(d)
+    # The Explorer lists everything saved from every USAID site, so its matches repeat the other rebuilds': it goes last.
+    out.sort(key=lambda d: d["key"] == "usaid")
+    return out
+
+
+def search():
+    """search/index.html: one box, answers from every rebuild. The page sits one folder down, so B is '../'."""
+    global B
+    keep, B = B, "../"
+    rows = "".join(
+        f'<li><a href="/{d["key"]}/{SEARCH[d["key"]][2].replace("?q={q}", "")}">{html.escape(d["name"])}</a>: {html.escape(d["what"])}</li>'
+        for d in sites_for_search()
+    )
+    desc = f"Search all {n_sites()} of USAID’s rebuilt websites, document libraries and data dashboards at once."
+    body = f"""<div class="prose" style="padding-bottom:0">
+<h1>Search all {n_sites()} rebuilt sites</h1>
+<p>One search across USAID’s rebuilt websites, document libraries and data dashboards. Each rebuilt site answers with
+its own matches: how many it has, and its first five. Follow a site’s link to see all of its matches.</p>
+{find_form("./", " autofocus")}
+<p class="status" id="status" role="status"></p>
+<noscript><p>This search needs JavaScript. Without it, each rebuilt site can still be searched or browsed on its own:</p>
+<ul>{rows}</ul></noscript>
+</div>
+<div id="results"></div>
+<div class="prose" style="padding-top:26px">
+<h2>What is searched</h2>
+<p>Each rebuilt site searches what it holds, so the same words reach different things in each:</p>
+<ul>{rows}</ul>
+<p>The two document libraries can also search inside their documents; a link under their matches does that.</p>
+</div>"""
+    out = page(f"Search · {TITLE}", body, desc, "search", "search/", head='<script src="search.js" defer></script>\n')
+    B = keep
+    return out
+
+
+def search_js():
+    src = open(os.path.join(HERE, "search.js"), encoding="utf-8").read()
+    return "const SITES = " + json.dumps(sites_for_search(), ensure_ascii=False, indent=1) + ";\n" + src
+
+
 def index():
     jump = " · ".join(
         f'<a href="#{gid}">{html.escape(gt)}</a>' for gid, gt, _, _ in GROUPS
@@ -220,6 +331,7 @@ def index():
         f"""<div class="intro">
 <h1>{html.escape(TITLE)}</h1>
 <p class="lede">{html.escape(DESC)}</p>
+{find_form("search/", "")}
 <p>The U.S. Agency for International Development (USAID) published its work on more than 400 websites: its main site
 at usaid.gov, frozen copies of earlier editions of that site, a library of more than 300,000 reports and evaluations,
 an open-data catalogue, and dashboards showing where its money went and what it reported in return. From January 2025,
@@ -296,8 +408,16 @@ rebuilt here.</li>
 loaded them only when a visitor clicked. Each rebuild says what it is missing.</li>
 </ul>
 
+<h2>Searching all of them</h2>
+<p>The <a href="{B}search/">search page</a> sends your words to every rebuild and shows each one’s own answer: how many
+matches it has, and its first five. Nothing is indexed here. What is searched differs from site to site (the text of
+pages on the website rebuilds, titles in the document libraries, names in the dashboards); the search page lists it
+for each.</p>
+<p>Every page of every rebuild also carries a bar at the top that leads back here and lists the other rebuilds.</p>
+
 <h2>How it was built</h2>
-<p>This page is plain HTML and CSS, written by a short Python script. The rebuilds themselves were made from the
+<p>These pages are plain HTML and CSS, written by a short Python script; the search page adds one small script that
+asks each rebuild for its matches. The rebuilds themselves were made from the
 Wayback Machine’s list of saved addresses for each site: we copied each saved page and file, checked that it was
 complete, and built the site from those copies.</p>
 
@@ -325,12 +445,15 @@ def notfound():
 
 
 if __name__ == "__main__":
+    os.makedirs(os.path.join(OUT, "search"), exist_ok=True)
     for name, text in (
         ("index.html", index()),
         ("about.html", about()),
+        ("search/index.html", search()),
+        ("search/search.js", search_js()),
         ("404.html", notfound()),
     ):
-        open(os.path.join(OUT, name), "w").write(text)
+        open(os.path.join(OUT, name), "w", encoding="utf-8").write(text)
     open(os.path.join(OUT, "sitemap.xml"), "w").write(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
         + "".join(f"<url><loc>{SITE}{p}</loc></url>\n" for p in ("", "about.html"))
