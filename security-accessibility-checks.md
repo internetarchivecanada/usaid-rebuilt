@@ -1,39 +1,28 @@
 # Security and accessibility checks
 
-**Status: passing.** All three checks passed on 2026-11-30 at commit `49eddbffc3`. Nothing is open. Advisory items below are optional.
-
-> The checkout had uncommitted changes when this ran, so it describes a working tree, not a commit.
+**Status: not passing.** 3 of 3 checks have open items. Each one below has a recommended fix. Make the fixes, then re-run the explorer-checks skill. This file is replaced on every run.
 
 | | |
 |---|---|
 | Explorer | https://github.com/internetarchivecanada/usaid-rebuilt |
-| Commit | `49eddbffc3` on `explorer-checks` |
-| Date | 2026-11-30 |
-| Pages checked | `public/`, `public/about.html`, `public/404.html` |
+| Commit | `668c98fcd3` on `explorer-checks` |
+| Date | 2026-12-03 |
+| Pages checked | `public/`, `public/about.html`, `public/search/`, `public/404.html` |
 | Served from | repository root, served locally |
 | Live site (headers) | https://wayback-labs.sf.archive.org/usaid-rebuilt/ |
 | Standard | WCAG 2.2 Level AA |
 | Security references | OWASP Top 10:2025 and ASVS 5.0.0 |
 | Tools | axe-core 4.14.1, html5lib, ruff, bandit, pip-audit, headless Chromium |
-| Reviewed by | Claude (claude-opus-5-5) via the explorer-checks skill |
+| Reviewed by | Claude (claude-fable-5-2) via the explorer-checks skill |
 | Skill version | 2026.11.30.1 |
 
 ## Summary
 
 | Check | Result | Must fix | Needs review | Advisory |
 |---|---|---:|---:|---:|
-| Code validity | Pass | 0 | 0 | 0 |
-| Code security | Pass | 0 | 0 | 2 |
-| Accessibility (WCAG 2.2 AA) | Pass | 0 | 0 | 0 |
-
-## Standards met
-
-Checked November 30, 2026 at commit `49eddbffc3`, on the pages listed above:
-
-- **WCAG 2.2 Level AA**: every Level A and AA success criterion, by automated tests and a manual review of each criterion (checklists under each check below).
-- **WCAG 2.1 Level AA** and **WCAG 2.0 Level AA**, which WCAG 2.2 includes. 4.1.1 Parsing, dropped from 2.2 but still in 2.0 and 2.1, is covered by the code validity check (no HTML parse errors, no duplicate ids).
-- These are the web content requirements of **Section 508** (US federal; WCAG 2.0 AA) and **EN 301 549** clause 9 (WCAG 2.1 AA).
-- Security was checked against the OWASP Top 10:2025 risks and ASVS 5.0.0 chapters that apply to an explorer; each finding and checklist item names its category. That is not an ASVS verification at any level.
+| Code validity | **Not passing** | 20 | 0 | 0 |
+| Code security | **Not passing** | 1 | 0 | 2 |
+| Accessibility (WCAG 2.2 AA) | **Not passing** | 2 | 0 | 0 |
 
 ## What a pass means
 
@@ -41,63 +30,230 @@ Each check combines automated tools with a review of the code and pages against 
 
 ## Code validity
 
-No open items.
+### `V-997685` Link to a file that is not in the repository: /usaid-www/search
+
+- **Must fix** · found by explorer-checks
+- **Where:** `public/search/index.html:101`
+
+**Recommended fix:** Point the link at a file that exists, or add the file. If it is generated at build time, say so in the README and re-run with the build output present.
+
+### `V-31a3bf` Link to a file that is not in the repository: /usaid-archives/search
+
+- **Must fix** · found by explorer-checks
+- **Where:** `public/search/index.html:101`
+
+**Recommended fix:** Point the link at a file that exists, or add the file. If it is generated at build time, say so in the README and re-run with the build output present.
+
+### `V-c3c84d` Link to a file that is not in the repository: /neglecteddiseases/search/
+
+- **Must fix** · found by explorer-checks
+- **Where:** `public/search/index.html:101`
+
+**Recommended fix:** Point the link at a file that exists, or add the file. If it is generated at build time, say so in the README and re-run with the build output present.
+
+### `V-b63fc6` Link to a file that is not in the repository: /dec/search
+
+- **Must fix** · found by explorer-checks
+- **Where:** `public/search/index.html:101`
+
+**Recommended fix:** Point the link at a file that exists, or add the file. If it is generated at build time, say so in the README and re-run with the build output present.
+
+### `V-778fb6` Link to a file that is not in the repository: /ecd/search
+
+- **Must fix** · found by explorer-checks
+- **Where:** `public/search/index.html:101`
+
+**Recommended fix:** Point the link at a file that exists, or add the file. If it is generated at build time, say so in the README and re-run with the build output present.
+
+### `V-e15d00` Link to a file that is not in the repository: /usaid-ddl/datasets
+
+- **Must fix** · found by explorer-checks
+- **Where:** `public/search/index.html:101`
+
+**Recommended fix:** Point the link at a file that exists, or add the file. If it is generated at build time, say so in the README and re-run with the build output present.
+
+### `V-75f31c` Link to a file that is not in the repository: /usaid-results/countries
+
+- **Must fix** · found by explorer-checks
+- **Where:** `public/search/index.html:101`
+
+**Recommended fix:** Point the link at a file that exists, or add the file. If it is generated at build time, say so in the README and re-run with the build output present.
+
+### `V-33ee19` Link to a file that is not in the repository: /usaid-roadmaps/
+
+- **Must fix** · found by explorer-checks
+- **Where:** `public/search/index.html:101`
+
+**Recommended fix:** Point the link at a file that exists, or add the file. If it is generated at build time, say so in the README and re-run with the build output present.
+
+### `V-0e280d` Link to a file that is not in the repository: /usaid-idea/indicators
+
+- **Must fix** · found by explorer-checks
+- **Where:** `public/search/index.html:101`
+
+**Recommended fix:** Point the link at a file that exists, or add the file. If it is generated at build time, say so in the README and re-run with the build output present.
+
+### `V-e97397` Link to a file that is not in the repository: /usaid/search
+
+- **Must fix** · found by explorer-checks
+- **Where:** `public/search/index.html:101`
+
+**Recommended fix:** Point the link at a file that exists, or add the file. If it is generated at build time, say so in the README and re-run with the build output present.
+
+### `V-dee988` Link to a file that is not in the repository: /usaid-www/search
+
+- **Must fix** · found by explorer-checks
+- **Where:** `public/search/index.html:95`
+
+**Recommended fix:** Point the link at a file that exists, or add the file. If it is generated at build time, say so in the README and re-run with the build output present.
+
+### `V-33729c` Link to a file that is not in the repository: /usaid-archives/search
+
+- **Must fix** · found by explorer-checks
+- **Where:** `public/search/index.html:95`
+
+**Recommended fix:** Point the link at a file that exists, or add the file. If it is generated at build time, say so in the README and re-run with the build output present.
+
+### `V-31183a` Link to a file that is not in the repository: /neglecteddiseases/search/
+
+- **Must fix** · found by explorer-checks
+- **Where:** `public/search/index.html:95`
+
+**Recommended fix:** Point the link at a file that exists, or add the file. If it is generated at build time, say so in the README and re-run with the build output present.
+
+### `V-da0366` Link to a file that is not in the repository: /dec/search
+
+- **Must fix** · found by explorer-checks
+- **Where:** `public/search/index.html:95`
+
+**Recommended fix:** Point the link at a file that exists, or add the file. If it is generated at build time, say so in the README and re-run with the build output present.
+
+### `V-e30e4e` Link to a file that is not in the repository: /ecd/search
+
+- **Must fix** · found by explorer-checks
+- **Where:** `public/search/index.html:95`
+
+**Recommended fix:** Point the link at a file that exists, or add the file. If it is generated at build time, say so in the README and re-run with the build output present.
+
+### `V-76da3c` Link to a file that is not in the repository: /usaid-ddl/datasets
+
+- **Must fix** · found by explorer-checks
+- **Where:** `public/search/index.html:95`
+
+**Recommended fix:** Point the link at a file that exists, or add the file. If it is generated at build time, say so in the README and re-run with the build output present.
+
+### `V-01edb5` Link to a file that is not in the repository: /usaid-results/countries
+
+- **Must fix** · found by explorer-checks
+- **Where:** `public/search/index.html:95`
+
+**Recommended fix:** Point the link at a file that exists, or add the file. If it is generated at build time, say so in the README and re-run with the build output present.
+
+### `V-fabdb5` Link to a file that is not in the repository: /usaid-roadmaps/
+
+- **Must fix** · found by explorer-checks
+- **Where:** `public/search/index.html:95`
+
+**Recommended fix:** Point the link at a file that exists, or add the file. If it is generated at build time, say so in the README and re-run with the build output present.
+
+### `V-6f3f2f` Link to a file that is not in the repository: /usaid-idea/indicators
+
+- **Must fix** · found by explorer-checks
+- **Where:** `public/search/index.html:95`
+
+**Recommended fix:** Point the link at a file that exists, or add the file. If it is generated at build time, say so in the README and re-run with the build output present.
+
+### `V-bd7848` Link to a file that is not in the repository: /usaid/search
+
+- **Must fix** · found by explorer-checks
+- **Where:** `public/search/index.html:95`
+
+**Recommended fix:** Point the link at a file that exists, or add the file. If it is generated at build time, say so in the README and re-run with the build output present.
 
 ## Code security
 
-No open items.
+### `S-1cb936` The search page uses the links each rebuild sends back as they come
 
-<details><summary>Manual checklist (5 pass, 0 fail, 5 n/a)</summary>
+- **Must fix** · found by review · OWASP A05 · V1
+- **Where:** `tools/search.js (section(): x.url and r.more become href)`
+
+```text
+Each rebuild's /search.json answer, and the NeglectedDiseases search index, supply the address of every result. search.js sets them as href without looking at them. They come from our own sites on the same host, so nothing is wrong today, but a 'javascript:' or off-site address in an answer would be followed as given. Text is safe: every title and note goes in as textContent.
+```
+
+**Recommended fix:** In tools/search.js keep a result only if its address is a path on this site (starts with '/' and not '//'); fall back to the rebuild's own search page for 'more'. Rebuild with tools/build.py.
+
+<details><summary>Manual checklist (5 pass, 1 fail, 4 n/a)</summary>
 
 | Item | Result | Note |
 |---|---|---|
-| No secrets (A07 · V13) | pass | Repository holds a build script, a cover script, static HTML, JPEG covers and a Caddy 404 handler; no keys, tokens or passwords. |
-| Untrusted data is escaped (A05 · V1) | pass | No JavaScript in the pages. tools/build.py writes every title and description through html.escape(); all values are literals in GROUPS. |
-| URLs from data are safe (A05 · V1) | pass | Every href is a literal in build.py: relative in-site paths, https://wayback-labs.sf.archive.org/<name>/, archive.org, web.archive.org and a mailto. |
-| Harvested data is validated (A08 · V2) | n/a | Nothing is harvested; the page text is written by hand in build.py. |
-| Third-party code is pinned (A08 · V3) | n/a | The pages load no scripts or stylesheets from elsewhere. |
+| No secrets (A07 · V13) | pass | Build scripts, one browser script, static HTML, JPEG covers and a Caddy 404 handler; no keys, tokens or passwords. gitleaks-style scan in the automated run found none. |
+| Untrusted data is escaped (A05 · V1) | pass | tools/build.py writes every title and description through html.escape(). tools/search.js builds results with createElement, textContent and setAttribute only; the NeglectedDiseases excerpt is reduced to text with DOMParser before use. No innerHTML, no eval. |
+| URLs from data are safe (A05 · V1) | fail | See the finding 'The search page uses the links each rebuild sends back as they come'. |
+| Harvested data is validated (A08 · V2) | n/a | Nothing is harvested at build time. At run time a malformed answer makes that rebuild show under 'Could not be searched just now' (checked by pointing the page at a site that returns 404). |
+| Third-party code is pinned (A08 · V3) | pass | No script or stylesheet from another host. The search page imports /neglecteddiseases/pagefind/pagefind.js, which is our own rebuild on the same host. |
 | No mixed content (A04 · V12) | pass | Every absolute URL is https. |
-| Dependencies are pinned and maintained (A03 · V15) | n/a | The build uses only the Python standard library; make_cover.py uses Pillow, run by hand once to make the tile cover, not served. |
+| Dependencies are pinned and maintained (A03 · V15) | n/a | The build uses only the Python standard library; make_cover.py uses Pillow, run by hand once, not served. |
 | Dependencies have no known vulnerabilities (A03 · V15) | n/a | No requirements file and no served dependencies. |
-| Third parties a visitor's browser contacts (V3) | pass | The pages themselves contact only wayback-labs.sf.archive.org (the 404 page loads the logo by full address from the same host). On the live site the studio adds Internet Archive analytics to every service: Umami on the same host and Matomo at apollo.archive.org, an Internet Archive host, with cookie |
-| What Pages publishes (A01 · V13) | n/a | Not on GitHub Pages; the repository is public and served from public/ only. |
+| Third parties a visitor's browser contacts (V3) | pass | The pages themselves contact only wayback-labs.sf.archive.org. On the live site the studio adds its own page-view counter at apollo.archive.org (an Internet Archive host) to every tile; it is not in this repository. |
+| What Pages publishes (A01 · V13) | n/a | Not on GitHub Pages; the repository is public and the studio serves public/ only. |
 
 </details>
 
 ## Accessibility (WCAG 2.2 AA)
 
-No open items.
+### `A-6f1714` The bar's menu button shows no focus ring on NeglectedDiseases pages
 
-<details><summary>Manual checklist (20 pass, 0 fail, 6 n/a)</summary>
+- **Must fix** · found by review · WCAG 2.4.7, 1.4.11
+- **Where:** `shared/rebuilt_strip.py (CSS, the two :focus-visible rules); seen on https://wayback-labs.sf.archive.org/neglecteddiseases/`
+
+```text
+Tabbing to 'All rebuilt sites' there gives a computed outline of 'solid 0px rgb(255, 255, 255)'. That site's own style.css has ':focus {outline: 0 solid #fff !important}', which beats the bar's rule. The bar's links there get that site's ring instead, 2px rgb(94, 158, 214): about 2.9:1 on the white menu panel, under the 3:1 a focus ring needs. On the other nine rebuilds every one of the bar's 14 stops shows the bar's own 2px ring (tabbed through on four kinds of page).
+```
+
+**Recommended fix:** In shared/rebuilt_strip.py make both focus rules win on any host page: '#ur-strip a:focus-visible,#ur-strip summary:focus-visible{outline:2px solid #ffd166 !important;outline-offset:2px !important}' and '#ur-strip .ur-panel a:focus-visible{outline-color:#0b4f8a !important}'. Then run tools/sync_strip.py and redeploy the rebuilds.
+
+### `A-d21083` With the bar's menu left open, the next page links a keyboard user reaches are hidden under it
+
+- **Must fix** · found by review · WCAG 2.4.11
+- **Where:** `shared/rebuilt_strip.py (the details menu); seen on /dec/doc/PA00JWVF, /usaid-results/country/KEN and /usaid/sites`
+
+```text
+Opened the menu with Enter, tabbed on past its last link: of the first six page links focused, 4 were wholly under the open panel on the document library (Search, Browse, About), 3 on Dollars to Results, 2 on the Website Explorer. Escape does not close the menu; only going back to the button does.
+```
+
+**Recommended fix:** Add a few lines of script to the bar in shared/rebuilt_strip.py: close the menu when focus leaves it, when Escape is pressed (focus returns to the button), and on a click outside it. The menu still opens and closes without script.
+
+<details><summary>Manual checklist (20 pass, 3 fail, 3 n/a)</summary>
 
 | Item | Result | Note |
 |---|---|---|
-| 1.1.1 Non-text content | pass | Logo alt 'Internet Archive'. Card covers have alt='' because the card heading right below names the same rebuild; the covers repeat the title in a picture. |
-| 1.3.1 Info and relationships | pass | One h1, an h2 per group, an h3 per card; cards are list items in a ul; header, nav, main and footer landmarks. |
-| 1.3.2 Meaningful sequence | pass | DOM order is image, badge, heading, description, 'Open'; reads sensibly without CSS. |
-| 1.4.1 Use of color | pass | Links in text are underlined; the 'Under construction' badge is a word, not a colour. |
-| 1.4.11 Non-text contrast | pass | Focus ring is 3 px in the accent colour #a8431c on #fbfaf6 cards and the cream page. |
-| 1.4.4 Resize text / 1.4.12 Text spacing | pass | At 200% zoom at 640 px nothing overflows (scrollWidth equals viewport width). |
-| 1.4.10 Reflow | pass | At 320 px index and about have no horizontal scroll; the grid drops to one column under 760 px. |
-| 1.4.3 Contrast (minimum) | pass | axe-core reported no contrast violations on the three pages; muted text #5a5f6b on cream checked by axe. |
-| 2.4.4 Link purpose | pass | Each card has one link, its full title; the decorative 'Open →' is aria-hidden. |
-| 2.4.6 Headings and labels | pass | Group headings name the kind of rebuild and give the count. |
-| 3.1.1 Language of page | pass | lang='en' on every page. |
-| 2.1.1 Keyboard | pass | Only links; all reachable by Tab. |
-| 2.1.2 No keyboard trap | pass | No widgets. |
-| 2.4.1 Bypass blocks | pass | Skip link to #main, and landmarks. |
-| 2.4.3 Focus order | pass | Tabbed through: skip link, logo, title, nav, jump links, then cards in reading order. |
-| 2.4.7 Focus visible | pass | Text links get a 3 px outline. Cards: the full-card overlay gets a 3 px ring and the title is underlined (fixed in 8769507; seen in the browser). |
-| 2.4.11 Focus not obscured | pass | No sticky header or footer. |
-| 2.5.8 Target size | pass | Cards are the whole card; nav links are 16 px text with padding, and inline links are exempt. |
-| 1.4.13 Content on hover or focus | n/a | Hover only lifts the card; no content appears. |
-| 2.2.2 Pause, stop, hide | n/a | Nothing moves or updates. |
-| 3.2.2 On input | n/a | No inputs. |
-| 3.3.2 Labels or instructions | n/a | No search box or filters. |
-| 4.1.2 Name, role, value | pass | No custom widgets; the current nav item has aria-current='page'. |
-| 4.1.3 Status messages | n/a | No dynamic messages. |
+| 1.1.1 Non-text content | pass | Logo alt 'Internet Archive'; card covers alt='' because the heading below names the same rebuild. The search page adds no images. |
+| 1.3.1 Info and relationships | pass | Search page: one h1, an h2 per rebuild with matches, results in an ordered list, the box has a visible <label for=q>. Bar: a nav landmark named 'USAID, Rebuilt', lists under plain-text group names. |
+| 1.3.2 Meaningful sequence | pass | Results are placed in the page's fixed order whatever order the answers arrive in; the bar is first in the DOM on every rebuild (after the skip link where a site has one). |
+| 1.4.1 Use of color | pass | Links are underlined on the hub; in the bar the current site is marked in words, '(this site)'. |
+| 1.4.3 Contrast (minimum) | pass | axe-core: no contrast violation on the four hub pages, on the search page with results (light and dark, 1280 and 320 px), or inside the bar on six kinds of page with the menu closed and open. At 320 px axe could not decide three menu links because the open panel overlaps the page; measured instead:  |
+| 1.4.11 Non-text contrast | fail | Hub: 3 px accent ring passes. Bar: its own ring passes (#ffd166 on #14213d; #0b4f8a on the white panel), but on NeglectedDiseases the site's ring is used and is under 3:1 on the panel. See the focus-ring finding. |
+| 1.4.4 Resize text / 1.4.12 Text spacing | pass | Nothing clips at 320 px, which is narrower than 200% zoom of a 1280 px window; the bar wraps to two rows (64 px) instead of clipping. |
+| 1.4.10 Reflow | pass | No sideways scroll at 320 px on index, about, search (empty and with nine result sections) or 404. The bar itself stays inside the screen on all six kinds of page; where a rebuild's own page scrolls sideways (Dollars to Results country page, Explorer site list) the bar is not the cause. |
+| 2.1.1 Keyboard | pass | Search: Tab to the box, Enter submits. Bar: 14 stops reached by Tab on four kinds of page; Enter on the button opens and closes the menu. |
+| 2.1.2 No keyboard trap | pass | Focus leaves the open menu with Tab in both directions. |
+| 2.4.1 Bypass blocks | pass | Hub pages have a skip link to #main. The bar adds three stops ahead of each rebuild's content; the Explorer's skip link comes before it. Rebuilds without a skip link of their own are noted for their owners, not counted here. |
+| 2.4.3 Focus order | pass | Skip link, logo, title, nav, then the search box; on the search page the box takes focus on load, which suits a page whose one job is that box. |
+| 2.4.4 Link purpose | pass | Each result link is the result's title; 'See all of them in <site>' and 'Search inside its documents' name their target. |
+| 2.4.6 Headings and labels | pass | Result headings are the rebuilds' names with the count; the box is labelled 'Search all ten rebuilt sites at once'. |
+| 2.4.7 Focus visible | fail | Hub pages pass (3 px outline on links, box and button). Bar: passes on nine rebuilds, fails on NeglectedDiseases. See the focus-ring finding. |
+| 2.4.11 Focus not obscured | fail | Hub pages have nothing sticky. Bar: the open menu covers the page links that follow it. See the finding. |
+| 2.5.8 Target size | pass | axe-core target-size: no violation on the search results or in the bar; the bar's links and button are at least 24 px tall (measured 27 px). |
+| 1.4.13 Content on hover or focus | n/a | The menu opens on activation, not on hover or focus. |
+| 2.2.2 Pause, stop, hide | n/a | Results arrive once per search; nothing moves or repeats. |
+| 3.1.1 Language of page | pass | lang='en' on every hub page. |
+| 3.2.2 On input | pass | Typing does nothing by itself; the search runs on submit, as a plain GET with its own address. |
+| 3.3.2 Labels or instructions | pass | Visible label and an example in the placeholder; the label does not rely on the placeholder. |
+| 4.1.2 Name, role, value | pass | Native form controls and a native details/summary; current nav item has aria-current='page', the current site in the bar aria-current='true'. |
+| 4.1.3 Status messages | pass | The line under the box is role='status' and reports progress and the outcome ('Matches in 9 of 10 rebuilt sites'). |
 | Media (1.2.x, 1.4.2) | n/a | No audio or video. |
-| Rest of WCAG 2.2 A and AA | pass | Titles name each page (2.4.2); nav repeats in the same order on every page (3.2.3); Feedback link and About in the same place (3.2.6); text is text (1.4.5); works in both orientations (1.3.4); no shortcuts, time limits, flashing, gestures, dragging, forms or sign-in. |
+| Rest of WCAG 2.2 A and AA | pass | Titles name each page and the search words (2.4.2); the nav is in the same order on every page (3.2.3); Feedback and About stay in the same place (3.2.6); errors: an empty search is simply not sent (3.3.1 n/a). |
 
 </details>
 
@@ -110,4 +266,4 @@ Optional. These items never block a pass.
 | `S-2146b5` | security | No content-security-policy header | `https://wayback-labs.sf.archive.org/usaid-rebuilt/` | A02:2025 · ASVS V3 | Set it; it limits the damage of any XSS that gets through; a <meta http-equiv> CSP works on static hosts. |
 | `S-bcd479` | security | Page contacts a third party: wayback-labs.sf.archive.org | `/public/404.html` | ASVS V3 | Every visitor's IP address and the page they are on go to this host. Serve the file from the explorer itself (fonts and libraries can be vendored), or keep it and say so in the review. |
 
-<!-- explorer-checks:state {"passing": true, "date": "2026-11-30", "commit": "49eddbffc378aab212ece84e55b18f00655b8add", "open": [], "titles": {}} -->
+<!-- explorer-checks:state {"passing": false, "date": "2026-12-03", "commit": "668c98fcd3f65d198ed658bbcc7ed10e8a9e540c", "open": ["A-6f1714", "A-d21083", "S-1cb936", "V-01edb5", "V-0e280d", "V-31183a", "V-31a3bf", "V-33729c", "V-33ee19", "V-6f3f2f", "V-75f31c", "V-76da3c", "V-778fb6", "V-997685", "V-b63fc6", "V-bd7848", "V-c3c84d", "V-da0366", "V-dee988", "V-e15d00", "V-e30e4e", "V-e97397", "V-fabdb5"], "titles": {"V-dee988": "Link to a file that is not in the repository: /usaid-www/search", "V-33729c": "Link to a file that is not in the repository: /usaid-archives/search", "V-31183a": "Link to a file that is not in the repository: /neglecteddiseases/search/", "V-da0366": "Link to a file that is not in the repository: /dec/search", "V-e30e4e": "Link to a file that is not in the repository: /ecd/search", "V-76da3c": "Link to a file that is not in the repository: /usaid-ddl/datasets", "V-01edb5": "Link to a file that is not in the repository: /usaid-results/countries", "V-fabdb5": "Link to a file that is not in the repository: /usaid-roadmaps/", "V-6f3f2f": "Link to a file that is not in the repository: /usaid-idea/indicators", "V-bd7848": "Link to a file that is not in the repository: /usaid/search", "V-997685": "Link to a file that is not in the repository: /usaid-www/search", "V-31a3bf": "Link to a file that is not in the repository: /usaid-archives/search", "V-c3c84d": "Link to a file that is not in the repository: /neglecteddiseases/search/", "V-b63fc6": "Link to a file that is not in the repository: /dec/search", "V-778fb6": "Link to a file that is not in the repository: /ecd/search", "V-e15d00": "Link to a file that is not in the repository: /usaid-ddl/datasets", "V-75f31c": "Link to a file that is not in the repository: /usaid-results/countries", "V-33ee19": "Link to a file that is not in the repository: /usaid-roadmaps/", "V-0e280d": "Link to a file that is not in the repository: /usaid-idea/indicators", "V-e97397": "Link to a file that is not in the repository: /usaid/search", "A-6f1714": "The bar's menu button shows no focus ring on NeglectedDiseases pages", "A-d21083": "With the bar's menu left open, the next page links a keyboard user reaches are hidden under it", "S-1cb936": "The search page uses the links each rebuild sends back as they come"}} -->

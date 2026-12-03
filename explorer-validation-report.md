@@ -2,43 +2,46 @@
 
 | | |
 |---|---|
-| Explorer | USAID, Rebuilt |
-| Live URL | https://wayback-labs.sf.archive.org/usaid-rebuilt/ |
-| Repository | https://github.com/internetarchivecanada/usaid-rebuilt |
-| Commit checked | `49eddbf` |
-| Date | November 30, 2026 |
-| Checker | explorer-checks skill 2026.11.30.1; axe-core 4.14.1, html5lib, ruff, bandit, pip-audit, headless Chromium |
-| Pages checked | `public/` (index), `public/about.html`, `public/404.html` |
+| Explorer | USAID, Rebuilt (the hub page, its search across all rebuilds, and the bar every rebuild shows) |
+| Live | https://wayback-labs.sf.archive.org/usaid-rebuilt/ |
+| Repository | https://github.com/internetarchivecanada/usaid-rebuilt at `668c98f` |
+| Date | December 3, 2026 |
+| Checkers | explorer-checks 2026.11.30.1 (axe-core 4.14.1, html5lib, ruff, bandit, pip-audit, headless Chromium) |
+| Pages checked | `public/`, `public/about.html`, `public/search/`, `public/404.html` from the repository; on the live site the search page with results and with none, and the bar on one page of each kind of rebuild (16 pages) |
+
+**Status: not passing.** Full detail: `security-accessibility-checks.md`.
 
 ## Summary
 
 | Category | Must fix | Issues filed |
 |---|---:|---|
-| Accessibility | 0 | none |
-| Security | 0 | none |
-| Code validity | 0 | none |
-| Best practices: missing element | 0 | none (explorer design checker passed except this report, November 30, 2026) |
+| Accessibility | 2 | not filed |
+| Security | 1 | not filed |
+| Code validity | 20 (one cause) | not filed |
+| Best practices: missing element | not checked (the design checker was not run) | |
 
-## Findings fixed in this run
+## Findings
 
-| What | Category | Where | Fixed in |
+| What | Category | Where | Issue |
 |---|---|---|---|
-| Keyboard focus on the cards was not visible: the link's own outline was turned off and the card ring did not show | Accessibility (WCAG 2.4.7) | `tools/build.py` card CSS | `8769507` |
-| 45 links pointed at `/usaid-rebuilt/…` and the sibling rebuilds by site-absolute path, so they could not be checked against the repository; in-site links are now relative and sibling links full addresses | Code validity | `tools/build.py` | `8769507` |
-| Five style warnings (several imports or statements on one line) | Code validity | `tools/build.py`, `tools/make_cover.py` | `8769507` |
+| The bar's menu button shows no focus ring on NeglectedDiseases pages, because that site's own style sheet removes focus rings with `!important`; the bar's links there get that site's ring, which is too faint on the white menu. | Accessibility (WCAG 2.4.7, 1.4.11) | `shared/rebuilt_strip.py`, the two `:focus-visible` rules | not filed |
+| With the bar's menu left open, the next page links a keyboard user reaches are hidden under it, and Escape does not close it. | Accessibility (WCAG 2.4.11) | `shared/rebuilt_strip.py`, the menu | not filed |
+| The search page uses the result addresses each rebuild sends back without checking that they are addresses on this site. | Security (OWASP A05, ASVS V1) | `tools/search.js`, `section()` | not filed |
+| The search page's two lists of the rebuilds link to them by site path (`/dec/search`), not by full address, so the links cannot be checked from the repository; the other pages use full addresses. Twenty links, one cause. | Code validity | `tools/build.py`, `search()` | not filed |
 
 ## Looked at, not failing
 
-- **Code validity:** the three pages parse without errors, every local link and image resolves, and the pages load in Chromium with no console errors or failed requests. The footer has a Last updated date, time and zone written at build time.
-- **Security:** no JavaScript in the pages; every title and description passes through `html.escape()` and every link is a literal in `tools/build.py`. No secrets, nothing over `http:`, no served dependencies.
-- **Accessibility:** axe-core found no WCAG 2.0, 2.1 or 2.2 A or AA violation. By hand: reflow at 320 px, 200% zoom, heading order, landmarks and skip link, focus order and visibility, alt text, link purpose.
+- **Accessibility.** axe-core found no violation on the four hub pages, on the search page with results (light and dark, 1280 and 320 px wide), or inside the bar on six kinds of page with its menu closed and open. The bar was tabbed through with a real keyboard on four kinds of page: 14 stops, Enter opens and closes the menu, and its own focus ring shows on nine of the ten rebuilds. No hub page scrolls sideways at 320 px, and the bar stays inside the screen. The search page's progress line is a status message.
+- **Security.** No secrets. Every title and note from a rebuild is put on the page as text, never as markup. No code from another host.
+- **Code validity.** HTML parses, the script has no syntax error, the Python lints clean, the pages load without script errors.
 
-## Not decided, for the owners (advisory)
+## Not decided, for the owners
 
-- **No Content-Security-Policy header.** A strict policy would also block the analytics the studio adds to every service, so it is a studio-wide decision.
-- **Analytics.** On the live site the studio adds Internet Archive analytics to every service: Umami on the same host and Matomo at apollo.archive.org, with cookies disabled. This repository does not set it.
+- Two advisories stand as before: the studio sends no content-security-policy header, and it adds its own page-view counter (apollo.archive.org) to every tile.
+- The footer statement "Meets WCAG 2.2 Level AA, checked November 30, 2026" was written before the search page existed. It should be re-dated only after a passing run.
 
 ## Could not check
 
-- Testing with people who use screen readers or other assistive technology.
-- The studio host itself (Caddy configuration and server).
+- This report covers the hub's repository. The checks on the live rebuilds also showed problems that belong to those sites, not to the bar: for example unnamed thumbnail links and a low-contrast button in dark mode on the document library, faint notes and a sideways scroll at 320 px on the Website Explorer's site list, a sideways scroll on Dollars to Results country pages, and small touch targets on Country Roadmaps. None of the ten rebuilds has been through this checker itself.
+- The `/search.json` answers the search page reads are code in the other rebuilds' repositories.
+- usaid-www captured pages did not finish loading inside the checker's 90 seconds; the bar on one was tested separately once the page's own content had arrived.
