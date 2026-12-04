@@ -24,6 +24,14 @@ const SITES = [
   "pagefind": "/neglecteddiseases/pagefind/pagefind.js"
  },
  {
+  "key": "feedthefuture",
+  "name": "FeedTheFuture.gov",
+  "what": "the text of its pages",
+  "home": "/feedthefuture/",
+  "own": "/feedthefuture/search/?q={q}",
+  "pagefind": "/feedthefuture/pagefind/pagefind.js"
+ },
+ {
   "key": "dec",
   "name": "Document library (Development Experience Clearinghouse)",
   "what": "document titles and document IDs",

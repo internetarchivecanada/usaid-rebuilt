@@ -22,10 +22,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, "..", "public")
 SITE = "https://wayback-labs.sf.archive.org/usaid-rebuilt/"
 TITLE = "USAID, Rebuilt"
-DESC = (
-    "Ten of USAID’s websites, document libraries and data dashboards, offline since 2025, rebuilt from the pages "
-    "and files the Wayback Machine saved."
-)
+DESC = ""   # set after GROUPS, once the number of rebuilds is known
 LABS = "https://wayback-labs.sf.archive.org/"
 # Date of the last passing accessibility check (security-accessibility-checks.md); update after each re-run.
 A11Y_ISO, A11Y_TEXT = "2026-12-03", "December 3, 2026"
@@ -62,6 +59,30 @@ GROUPS = [
                 "neglecteddiseases",
                 "NeglectedDiseases.gov, Rebuilt",
                 "USAID’s Neglected Tropical Disease Program site, offline since January 31, 2025, rebuilt as a static, read-only site from Wayback Machine copies: 645 pages and 54 PDFs, each the newest copy archived before it went down, with the site’s own look and full-text search.",
+                "",
+            ),
+            (
+                "feedthefuture",
+                "FeedTheFuture.gov, Rebuilt",
+                "The website of Feed the Future, as the Wayback Machine last saved it before it went offline in January 2025: about 2,050 pages of stories, news, country pages and resources, with the reports they link to and 465 documents from its earlier versions.",
+                "",
+            ),
+            (
+                "usaid-blog",
+                "USAID Impact Blog, Rebuilt",
+                "The posts of Impact, the official blog of the U.S. Agency for International Development, published at blog.usaid.gov from 2010 to 2018, rebuilt from copies saved by the Wayback Machine: 2,488 posts to read by date, topic, country or author, with search. USAID retired the blog in autumn 2023.",
+                "",
+            ),
+            (
+                "usaid-stories",
+                "USAID Stories, Rebuilt",
+                "The 59 photo and video stories USAID published at stories.usaid.gov from 2015 to 2021, rebuilt from copies saved by the Wayback Machine, with their photos and videos. USAID retired that site in autumn 2023.",
+                "",
+            ),
+            (
+                "pmi",
+                "PMI.gov, Rebuilt",
+                "The website of the President’s Malaria Initiative, as the Wayback Machine last saved it before the address began answering “temporarily unavailable” on January 31, 2025: 1,532 pages, 1,743 documents and 790 earlier documents.",
                 "",
             ),
         ],
@@ -132,9 +153,23 @@ SEARCH = {
     "usaid-results": ("Dollars to Results", "country and sector names", "countries", "json"),
     "usaid-roadmaps": ("Country Roadmaps", "country and indicator names", "", "json"),
     "usaid-idea": ("IDEA", "country names, report titles and indicator names", "indicators?q={q}", "json"),
+    "feedthefuture": ("FeedTheFuture.gov", "the text of its pages", "search/?q={q}", "pagefind"),
+    "usaid-blog": ("USAID Impact blog", "the text of its 2,488 posts, 2010 to 2018", "search/?q={q}", "pagefind"),
+    "usaid-stories": ("USAID Stories", "the text of its 59 photo and video stories", "search/?q={q}", "pagefind"),
+    "pmi": ("PMI.gov", "the text of its pages and stories and the titles of its documents", "search/?q={q}", "pagefind"),
 }
 # Searches that look inside the files as well; offered as extra links under that rebuild's matches.
 INSIDE = {"dec": "search?in=text&q={q}", "ecd": "search?in=text&q={q}"}
+
+# Rebuilds that are built but not yet live at their address stay off the page, the search and the About list until they
+# answer. Take a name out of this set when its site is deployed.
+PENDING = {"usaid-blog", "usaid-stories", "pmi"}
+GROUPS = [(gid, gt, gd, [i for i in items if i[0] not in PENDING]) for gid, gt, gd, items in GROUPS]
+_N = sum(len(items) for _, _, _, items in GROUPS)
+DESC = (
+    f"{NUMBER[_N].capitalize()} of USAID’s websites, document libraries and data dashboards, taken offline or retired "
+    "between 2023 and 2025, rebuilt from the pages and files the Wayback Machine saved."
+)
 
 # One line and one size figure per rebuild, for the compact list on the front page (numbers as in GROUPS above).
 SHORT = {
@@ -148,6 +183,10 @@ SHORT = {
     "usaid-results": ("Dollars to Results", "Spending and reported results, FY 2014–2023", "188 countries"),
     "usaid-roadmaps": ("Country Roadmaps", "Country commitment and capacity scores", "3,255 PDFs"),
     "usaid-idea": ("IDEA", "Development indicators, countries and reports", "24,658 indicators"),
+    "feedthefuture": ("FeedTheFuture.gov", "The food security initiative’s website, with its documents", "2,050 pages"),
+    "usaid-blog": ("USAID Impact blog", "Posts by staff and partners, 2010–2018", "2,488 posts"),
+    "usaid-stories": ("USAID Stories", "Photo and video stories, 2015–2021", "59 stories"),
+    "pmi": ("PMI.gov", "The President’s Malaria Initiative website, with its documents", "1,532 pages"),
 }
 
 CSS = """
@@ -213,12 +252,12 @@ form.find input:focus-visible,form.find button:focus-visible{outline:3px solid v
 .none{border-top:1px solid var(--rule);margin-top:26px;padding-top:16px;max-width:860px;font:15px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--mut)}
 .none h2{font-size:17px;margin:0 0 4px;color:var(--ink)}
 .none ul{margin:0;padding-left:20px}
-.g{margin:10px 0 0}.g h2{font:700 14px system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--card);margin:0;padding:5px 10px;border-bottom:1px solid var(--rule)}
-ul.its{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 24px}
-li.it{display:flex;gap:12px;align-items:center;padding:7px 4px;border-bottom:1px solid var(--rule);font:15px/1.35 system-ui,-apple-system,"Segoe UI",sans-serif}
-li.it a.th{flex:none;line-height:0}li.it img{width:132px;height:69px;object-fit:cover;object-position:left top;border:1px solid var(--rule);border-radius:3px;background:var(--rule)}
-li.it a.nm{font-weight:600;font-size:16px}li.it .ds{color:var(--ink)}li.it .sz{color:var(--mut);font-size:14px}
-@media (max-width:760px){ul.its{grid-template-columns:1fr}li.it img{width:104px;height:55px}}
+.its{margin-top:10px !important;border-top:1px solid var(--rule) !important}.g{margin:10px 0 0}.g h2{font:700 14px system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--card);margin:0;padding:5px 10px;border-bottom:1px solid var(--rule)}
+ul.its{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:0 20px}
+li.it{display:flex;gap:10px;align-items:center;padding:5px 4px;border-bottom:1px solid var(--rule);font:15px/1.35 system-ui,-apple-system,"Segoe UI",sans-serif}
+li.it a.th{flex:none;line-height:0}li.it img{width:120px;height:63px;object-fit:cover;object-position:left top;border:1px solid var(--rule);border-radius:3px;background:var(--rule)}
+li.it .gl{font:700 11px system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--mut)}li.it a.nm{font-weight:600;font-size:16px}li.it .ds{color:var(--ink)}li.it .sz{color:var(--mut);font-size:14px}
+@media (max-width:760px){ul.its{grid-template-columns:1fr}li.it img{width:104px;height:55px}}.wrap{max-width:1240px}header.bar .wrap{max-width:1240px}
 .intro-short{padding:14px 0 0;max-width:900px}
 .intro-short h1{font-size:clamp(26px,3.5vw,32px);margin:0 0 4px}
 .intro-short .lede{font-size:16px;margin:0 0 4px}
@@ -363,25 +402,22 @@ def search_js():
 
 
 def index():
-    jump = " · ".join(f'<a href="#{gid}">{html.escape(gt)}</a>' for gid, gt, _, _ in GROUPS)
-    secs = []
+    lis = []
     for gid, gt, gd, items in GROUPS:
-        lis = []
         for name, title, desc, badge in items:
             label, short, size = SHORT[name]
             b = f' <span class="badge-s">{html.escape(badge)}</span>' if badge else ""
             lis.append(
-                f'<li class="it"><a class="th" href="{LABS}{name}/" tabindex="-1" aria-hidden="true"><img src="{B}covers/{name}.jpg" alt="" width="132" height="69" loading="lazy"></a>'
-                f'<div><a class="nm" href="{LABS}{name}/" title="{html.escape(title)}">{html.escape(label)}</a>{b}'
+                f'<li class="it"><a class="th" href="{LABS}{name}/" tabindex="-1" aria-hidden="true"><img src="{B}covers/{name}.jpg" alt="" width="120" height="63" loading="lazy"></a>'
+                f'<div><div class="gl">{html.escape(gt)}</div><a class="nm" href="{LABS}{name}/" title="{html.escape(title)}">{html.escape(label)}</a>{b}'
                 f'<div class="ds">{html.escape(short)}</div><div class="sz">{html.escape(size)}</div></div></li>'
             )
-        secs.append(f'<section class="g" aria-labelledby="{gid}"><h2 id="{gid}">{html.escape(gt)}</h2><ul class="its">{"".join(lis)}</ul></section>')
     body = f"""<div class="intro-short">
 <h1>{html.escape(TITLE)}</h1>
 <p class="lede">{html.escape(DESC)} <a href="{B}about.html">About these rebuilds</a>.</p>
-<div class="tools">{find_form("search/", "")}<p class="jump">Jump to: {jump}</p></div>
+<div class="tools">{find_form("search/", "")}</div>
 </div>
-{"".join(secs)}"""
+<ul class="its" aria-label="The rebuilt sites">{"".join(lis)}</ul>"""
     return page(TITLE, body, DESC, "home", "")
 
 
@@ -415,6 +451,7 @@ check them.</p>
 <li><b>USAID’s 2012–2017 and 2017–2020 websites:</b> the two frozen editions, from their newest saved copies before
 they went offline in March 2025.</li>
 <li><b>NeglectedDiseases.gov:</b> the newest copy of each page saved before January 31, 2025.</li>
+<li><b>FeedTheFuture.gov:</b> the newest copy of each page saved before the site stopped serving its own content in January 2025.</li>
 <li><b>Environmental Compliance Database:</b> reviews from fiscal years 1974 to 2025.</li>
 <li><b>Dollars to Results:</b> fiscal years 2014 to 2023.</li>
 <li><b>Country Roadmaps:</b> fiscal years 2022 to 2025.</li>
@@ -427,7 +464,7 @@ rebuilds were still copying files then, so their own pages may show newer counts
 
 <h2>What is left out</h2>
 <ul>
-<li><b>Other USAID sites.</b> USAID ran far more sites than these ten. The <a href="{LABS}usaid/">USAID Website
+<li><b>Other USAID sites.</b> USAID ran far more sites than these {n_sites()}. The <a href="{LABS}usaid/">USAID Website
 Explorer</a> lists everything the Wayback Machine saved from usaid.gov and 428 related sites, including the ones not
 rebuilt here.</li>
 <li><b>What the Wayback Machine never saved.</b> Some pages, files and data were never saved, often because a site
