@@ -27,6 +27,7 @@ COPIES = {
     "pmi": "pmi/rebuilt_strip.py",
     "usaid-blog": "tools/rebuilt_strip.py",
     "usaid-stories": "tools/rebuilt_strip.py",
+    "usaid-three-sites": "tsr/rebuilt_strip.py",
 }
 
 if __name__ == "__main__":

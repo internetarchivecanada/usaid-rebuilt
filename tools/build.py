@@ -85,6 +85,24 @@ GROUPS = [
                 "The website of the President’s Malaria Initiative, as the Wayback Machine last saved it before the address began answering “temporarily unavailable” on January 31, 2025: 1,532 pages, 1,743 documents and 790 earlier documents.",
                 "",
             ),
+            (
+                "workwithusaid",
+                "WorkwithUSAID.gov, Rebuilt",
+                "USAID’s resource hub for organizations that wanted to partner with it, as the Wayback Machine last saved it before January 20, 2025 (the last capture of any page is from February 3, 2025): 931 pages, with its 614 FAQs and 68 partner profiles, and 207 documents, plus pages saved from its earlier address, workwithusaid.org.",
+                "",
+            ),
+            (
+                "prosperafrica",
+                "ProsperAfrica.gov, Rebuilt",
+                "The website of Prosper Africa, the U.S. Government initiative connecting U.S. and African businesses, as the Wayback Machine saved it before February 1, 2025, when its home page became a notice from USAID: 474 pages and 71 documents.",
+                "",
+            ),
+            (
+                "childreninadversity",
+                "ChildrenInAdversity.gov, Rebuilt",
+                "The website of the U.S. Government’s Advancing Protection and Care for Children in Adversity strategy, as the Wayback Machine saved it before February 1, 2025, when its home page became a notice from USAID: 394 pages and 121 documents from its current edition and its 2014–2021 edition.",
+                "",
+            ),
         ],
     ),
     (
@@ -157,6 +175,9 @@ SEARCH = {
     "usaid-blog": ("USAID Impact blog", "the text of its 2,488 posts, 2010 to 2018", "search/?q={q}", "pagefind"),
     "usaid-stories": ("USAID Stories", "the text of its 59 photo and video stories", "search/?q={q}", "pagefind"),
     "pmi": ("PMI.gov", "the text of its pages and stories and the titles of its documents", "search/?q={q}", "pagefind"),
+    "workwithusaid": ("WorkwithUSAID.gov", "the text of its pages, FAQs and partner profiles", "_archive/search/?q={q}", "pagefind"),
+    "prosperafrica": ("ProsperAfrica.gov", "the text of its pages", "_archive/search/?q={q}", "pagefind"),
+    "childreninadversity": ("ChildrenInAdversity.gov", "the text of its pages, both editions", "_archive/search/?q={q}", "pagefind"),
 }
 # Searches that look inside the files as well; offered as extra links under that rebuild's matches.
 INSIDE = {"dec": "search?in=text&q={q}", "ecd": "search?in=text&q={q}"}
@@ -187,6 +208,9 @@ SHORT = {
     "usaid-blog": ("USAID Impact blog", "Posts by staff and partners, 2010–2018", "2,488 posts"),
     "usaid-stories": ("USAID Stories", "Photo and video stories, 2015–2021", "59 stories"),
     "pmi": ("PMI.gov", "The President’s Malaria Initiative website, with its documents", "1,532 pages"),
+    "workwithusaid": ("WorkwithUSAID.gov", "USAID’s partnering resource hub, with FAQs and partner profiles", "931 pages"),
+    "prosperafrica": ("ProsperAfrica.gov", "The U.S.–Africa trade and investment initiative’s website", "474 pages"),
+    "childreninadversity": ("ChildrenInAdversity.gov", "The children-in-adversity strategy website, both editions", "394 pages"),
 }
 
 CSS = """

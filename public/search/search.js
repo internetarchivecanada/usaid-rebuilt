@@ -56,6 +56,30 @@ const SITES = [
   "pagefind": "/pmi/pagefind/pagefind.js"
  },
  {
+  "key": "workwithusaid",
+  "name": "WorkwithUSAID.gov",
+  "what": "the text of its pages, FAQs and partner profiles",
+  "home": "/workwithusaid/",
+  "own": "/workwithusaid/_archive/search/?q={q}",
+  "pagefind": "/workwithusaid/pagefind/pagefind.js"
+ },
+ {
+  "key": "prosperafrica",
+  "name": "ProsperAfrica.gov",
+  "what": "the text of its pages",
+  "home": "/prosperafrica/",
+  "own": "/prosperafrica/_archive/search/?q={q}",
+  "pagefind": "/prosperafrica/pagefind/pagefind.js"
+ },
+ {
+  "key": "childreninadversity",
+  "name": "ChildrenInAdversity.gov",
+  "what": "the text of its pages, both editions",
+  "home": "/childreninadversity/",
+  "own": "/childreninadversity/_archive/search/?q={q}",
+  "pagefind": "/childreninadversity/pagefind/pagefind.js"
+ },
+ {
   "key": "dec",
   "name": "Document library (Development Experience Clearinghouse)",
   "what": "document titles and document IDs",
