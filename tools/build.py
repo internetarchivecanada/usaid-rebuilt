@@ -324,16 +324,16 @@ form.find input:focus-visible,form.find button:focus-visible{outline:3px solid v
 .none h2{font-size:17px;margin:0 0 4px;color:var(--ink)}
 .none ul{margin:0;padding-left:20px}
 .its{margin-top:10px !important;border-top:1px solid var(--rule) !important}.g{margin:10px 0 0}.g h2{font:700 14px system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--card);margin:0;padding:5px 10px;border-bottom:1px solid var(--rule)}
-ul.its{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:0 20px}
-li.it{display:flex;gap:10px;align-items:center;padding:4px 4px;border-bottom:1px solid var(--rule);font:14px/1.3 system-ui,-apple-system,"Segoe UI",sans-serif}
-li.it a.th{flex:none;line-height:0}li.it img{width:120px;height:63px;object-fit:cover;object-position:left top;border:1px solid var(--rule);border-radius:3px;background:var(--rule)}
-li.it .gl{font:700 11px system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--mut)}li.it a.nm{font-weight:600;font-size:15px}li.it .ds{color:var(--ink)}li.it .sz{color:var(--mut);font-size:13px}
-@media (max-width:760px){ul.its{grid-template-columns:1fr}li.it img{width:104px;height:55px}}.wrap{max-width:1240px}header.bar .wrap{max-width:1240px}
+ul.its{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(495px,1fr));gap:0 30px}
+li.it{display:flex;gap:15px;align-items:center;padding:6px 6px;border-bottom:1px solid var(--rule);font:21px/1.3 system-ui,-apple-system,"Segoe UI",sans-serif}
+li.it a.th{flex:none;line-height:0}li.it img{width:180px;height:95px;object-fit:cover;object-position:left top;border:1px solid var(--rule);border-radius:3px;background:var(--rule)}
+li.it .gl{font:700 16.5px system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--mut)}li.it a.nm{font-weight:600;font-size:22.5px;overflow-wrap:anywhere}li.it .ds{color:var(--ink)}li.it .sz{color:var(--mut);font-size:19.5px}li.it .badge-s{font-size:16px;padding:2px 9px}
+@media (max-width:1090px){ul.its{grid-template-columns:1fr}}@media (max-width:560px){li.it{flex-direction:column;align-items:flex-start;gap:6px;padding:12px 2px}}.wrap{max-width:1240px}header.bar .wrap{max-width:1240px}
 .intro-short{padding:14px 0 0;max-width:900px}
 .intro-short h1{font-size:clamp(26px,3.5vw,32px);margin:0 0 4px}
-.intro-short .lede{font-size:16px;margin:0 0 4px}
+.intro-short .lede{font-size:19px;margin:0 0 4px}
 .tools{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:flex-end;margin:6px 0 4px}
-.tools form.find{flex:1 1 360px;margin:4px 0 0}.tools form.find label{font-size:14px}
+.tools form.find{flex:1 1 360px;margin:4px 0 0}.tools form.find label{font-size:17px}
 .tools .jump{margin:0 0 6px}
 table.sites{width:100%;border-collapse:collapse;margin:8px 0 0;font:15px/1.35 system-ui,-apple-system,"Segoe UI",sans-serif}
 table.sites caption{position:absolute;left:-999px}
@@ -479,7 +479,7 @@ def index():
             label, short, size = SHORT[name]
             b = f' <span class="badge-s">{html.escape(badge)}</span>' if badge else ""
             lis.append(
-                f'<li class="it"><a class="th" href="{LABS}{name}/" tabindex="-1" aria-hidden="true"><img src="{B}covers/{name}.jpg" alt="" width="120" height="63" loading="lazy"></a>'
+                f'<li class="it"><a class="th" href="{LABS}{name}/" tabindex="-1" aria-hidden="true"><img src="{B}covers/{name}.jpg" alt="" width="180" height="95" loading="lazy"></a>'
                 f'<div><div class="gl">{html.escape(gt)}</div><a class="nm" href="{LABS}{name}/" title="{html.escape(title)}">{html.escape(label)}</a>{b}'
                 f'<div class="ds">{html.escape(short)}</div><div class="sz">{html.escape(size)}</div></div></li>'
             )
