@@ -32,6 +32,22 @@ const SITES = [
   "pagefind": "/feedthefuture/pagefind/pagefind.js"
  },
  {
+  "key": "usaid-blog",
+  "name": "USAID Impact blog",
+  "what": "the text of its 2,488 posts, 2010 to 2018",
+  "home": "/usaid-blog/",
+  "own": "/usaid-blog/search/?q={q}",
+  "pagefind": "/usaid-blog/pagefind/pagefind.js"
+ },
+ {
+  "key": "usaid-stories",
+  "name": "USAID Stories",
+  "what": "the text of its 59 photo and video stories",
+  "home": "/usaid-stories/",
+  "own": "/usaid-stories/search/?q={q}",
+  "pagefind": "/usaid-stories/pagefind/pagefind.js"
+ },
+ {
   "key": "pmi",
   "name": "PMI.gov",
   "what": "the text of its pages and stories and the titles of its documents",

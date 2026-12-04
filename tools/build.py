@@ -28,7 +28,7 @@ LABS = "https://wayback-labs.sf.archive.org/"
 A11Y_ISO, A11Y_TEXT = "2026-12-03", "December 3, 2026"
 B = "./"  # relative on index/about; the 404 page switches to SITE so it works at any depth
 MAIL = "mailto:info@archive.org?subject=USAID%2C%20Rebuilt"
-NUMBER = ["zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve"]
+NUMBER = ["zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve", "thirteen", "fourteen", "fifteen", "sixteen", "seventeen", "eighteen", "nineteen", "twenty"]
 
 # Each rebuild's own tile text on the Wayback Labs page (waybacklabs tiles/<name>.menu, November 30, 2026).
 GROUPS = [
@@ -163,7 +163,7 @@ INSIDE = {"dec": "search?in=text&q={q}", "ecd": "search?in=text&q={q}"}
 
 # Rebuilds that are built but not yet live at their address stay off the page, the search and the About list until they
 # answer. Take a name out of this set when its site is deployed.
-PENDING = {"usaid-blog", "usaid-stories"}
+PENDING = set()
 GROUPS = [(gid, gt, gd, [i for i in items if i[0] not in PENDING]) for gid, gt, gd, items in GROUPS]
 _N = sum(len(items) for _, _, _, items in GROUPS)
 DESC = (
@@ -254,9 +254,9 @@ form.find input:focus-visible,form.find button:focus-visible{outline:3px solid v
 .none ul{margin:0;padding-left:20px}
 .its{margin-top:10px !important;border-top:1px solid var(--rule) !important}.g{margin:10px 0 0}.g h2{font:700 14px system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--card);margin:0;padding:5px 10px;border-bottom:1px solid var(--rule)}
 ul.its{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:0 20px}
-li.it{display:flex;gap:10px;align-items:center;padding:5px 4px;border-bottom:1px solid var(--rule);font:15px/1.35 system-ui,-apple-system,"Segoe UI",sans-serif}
+li.it{display:flex;gap:10px;align-items:center;padding:4px 4px;border-bottom:1px solid var(--rule);font:14px/1.3 system-ui,-apple-system,"Segoe UI",sans-serif}
 li.it a.th{flex:none;line-height:0}li.it img{width:120px;height:63px;object-fit:cover;object-position:left top;border:1px solid var(--rule);border-radius:3px;background:var(--rule)}
-li.it .gl{font:700 11px system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--mut)}li.it a.nm{font-weight:600;font-size:16px}li.it .ds{color:var(--ink)}li.it .sz{color:var(--mut);font-size:14px}
+li.it .gl{font:700 11px system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--mut)}li.it a.nm{font-weight:600;font-size:15px}li.it .ds{color:var(--ink)}li.it .sz{color:var(--mut);font-size:13px}
 @media (max-width:760px){ul.its{grid-template-columns:1fr}li.it img{width:104px;height:55px}}.wrap{max-width:1240px}header.bar .wrap{max-width:1240px}
 .intro-short{padding:14px 0 0;max-width:900px}
 .intro-short h1{font-size:clamp(26px,3.5vw,32px);margin:0 0 4px}

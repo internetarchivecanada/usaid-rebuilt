@@ -23,6 +23,10 @@ COPIES = {
     "ecd": "app/rebuilt_strip.py",
     "usaid-dashboards": "app/rebuilt_strip.py",
     "neglecteddiseases": "ndg/rebuilt_strip.py",
+    "feedthefuture": "ftf/rebuilt_strip.py",
+    "pmi": "pmi/rebuilt_strip.py",
+    "usaid-blog": "tools/rebuilt_strip.py",
+    "usaid-stories": "tools/rebuilt_strip.py",
 }
 
 if __name__ == "__main__":
