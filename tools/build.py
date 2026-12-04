@@ -28,7 +28,7 @@ LABS = "https://wayback-labs.sf.archive.org/"
 A11Y_ISO, A11Y_TEXT = "2026-12-03", "December 3, 2026"
 B = "./"  # relative on index/about; the 404 page switches to SITE so it works at any depth
 MAIL = "mailto:info@archive.org?subject=USAID%2C%20Rebuilt"
-NUMBER = ["zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve", "thirteen", "fourteen", "fifteen", "sixteen", "seventeen", "eighteen", "nineteen", "twenty"]
+NUMBER = ["zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve", "thirteen", "fourteen", "fifteen", "sixteen", "seventeen", "eighteen", "nineteen", "twenty", "twenty-one", "twenty-two", "twenty-three", "twenty-four", "twenty-five"]
 
 # Each rebuild's own tile text on the Wayback Labs page (waybacklabs tiles/<name>.menu, November 30, 2026).
 GROUPS = [
@@ -106,6 +106,43 @@ GROUPS = [
         ],
     ),
     (
+        "knowledge",
+        "Learning and knowledge sites",
+        "USAID’s Learning Lab and four of its “Links” sites, where staff and partners shared resources.",
+        [
+            (
+                "usaidlearninglab",
+                "USAID Learning Lab, Rebuilt",
+                "usaidlearninglab.org, USAID’s website for collaborating, learning and adapting, monitoring and evaluation, as the Wayback Machine last saved it before January 20, 2025 (from January 31, 2025 its captures show “401 Authorization Required” and, later, errors): 6,558 pages, with its toolkits, resource library and Lab Notes blog, and 1,631 documents.",
+                "",
+            ),
+            (
+                "edu-links",
+                "EducationLinks, Rebuilt",
+                "edu-links.org, the website USAID created with resources for designing and managing education programs, as the Wayback Machine last saved it before January 20, 2025 (its last working copy of a page is from January 30, 2025): 4,315 pages of resources, learning blogs, events and announcements, and 3,855 documents.",
+                "",
+            ),
+            (
+                "land-links",
+                "LandLinks, Rebuilt",
+                "land-links.org, USAID’s knowledge-sharing website on land tenure and property rights, as the Wayback Machine last saved it before January 20, 2025 (from February 5, 2025 its captures show “This site is locked”): 3,904 pages of country profiles, projects, publications and blog posts, and 2,076 documents.",
+                "",
+            ),
+            (
+                "resiliencelinks",
+                "ResilienceLinks, Rebuilt",
+                "resiliencelinks.org, the website guided by USAID’s Center for Resilience, as the Wayback Machine last saved it before January 20, 2025 (from February 4, 2025 its captures are errors): 1,357 pages of resources, events and training, and 612 documents.",
+                "",
+            ),
+            (
+                "urban-links",
+                "Urban Links, Rebuilt",
+                "urban-links.org, USAID’s website about its work in cities, as the Wayback Machine last saved it before January 20, 2025 (on February 5, 2025 its home page showed “This site is locked”): 2,103 pages of projects, resources, blog posts and news, and 492 documents.",
+                "",
+            ),
+        ],
+    ),
+    (
         "documents",
         "Document libraries",
         "The reports, evaluations and environmental reviews USAID published.",
@@ -178,6 +215,11 @@ SEARCH = {
     "workwithusaid": ("WorkwithUSAID.gov", "the text of its pages, FAQs and partner profiles", "_archive/search/?q={q}", "pagefind"),
     "prosperafrica": ("ProsperAfrica.gov", "the text of its pages", "_archive/search/?q={q}", "pagefind"),
     "childreninadversity": ("ChildrenInAdversity.gov", "the text of its pages, both editions", "_archive/search/?q={q}", "pagefind"),
+    "usaidlearninglab": ("USAID Learning Lab", "the text of its pages", "_archive/search/?q={q}", "pagefind"),
+    "edu-links": ("EducationLinks", "the text of its pages", "_archive/search/?q={q}", "pagefind"),
+    "land-links": ("LandLinks", "the text of its pages", "_archive/search/?q={q}", "pagefind"),
+    "resiliencelinks": ("ResilienceLinks", "the text of its pages", "_archive/search/?q={q}", "pagefind"),
+    "urban-links": ("Urban Links", "the text of its pages", "_archive/search/?q={q}", "pagefind"),
 }
 # Searches that look inside the files as well; offered as extra links under that rebuild's matches.
 INSIDE = {"dec": "search?in=text&q={q}", "ecd": "search?in=text&q={q}"}
@@ -211,6 +253,11 @@ SHORT = {
     "workwithusaid": ("WorkwithUSAID.gov", "USAID’s partnering resource hub, with FAQs and partner profiles", "931 pages"),
     "prosperafrica": ("ProsperAfrica.gov", "The U.S.–Africa trade and investment initiative’s website", "474 pages"),
     "childreninadversity": ("ChildrenInAdversity.gov", "The children-in-adversity strategy website, both editions", "394 pages"),
+    "usaidlearninglab": ("USAID Learning Lab", "Collaborating, learning and adapting; monitoring; evaluation", "6,558 pages"),
+    "edu-links": ("EducationLinks", "Resources for designing and managing education programs", "4,315 pages"),
+    "land-links": ("LandLinks", "Land tenure and property rights: country profiles, projects, publications", "3,904 pages"),
+    "resiliencelinks": ("ResilienceLinks", "Resilience resources, events and training", "1,357 pages"),
+    "urban-links": ("Urban Links", "USAID’s work in cities: projects, resources, news", "2,103 pages"),
 }
 
 CSS = """
@@ -476,6 +523,7 @@ check them.</p>
 they went offline in March 2025.</li>
 <li><b>NeglectedDiseases.gov:</b> the newest copy of each page saved before January 31, 2025.</li>
 <li><b>FeedTheFuture.gov:</b> the newest copy of each page saved before the site stopped serving its own content in January 2025.</li>
+<li><b>USAID Learning Lab, EducationLinks, LandLinks, ResilienceLinks and Urban Links:</b> the newest good copy of each page saved on or before January 19, 2025.</li>
 <li><b>Environmental Compliance Database:</b> reviews from fiscal years 1974 to 2025.</li>
 <li><b>Dollars to Results:</b> fiscal years 2014 to 2023.</li>
 <li><b>Country Roadmaps:</b> fiscal years 2022 to 2025.</li>
@@ -483,7 +531,7 @@ they went offline in March 2025.</li>
 </ul>
 
 <h2>When the numbers were taken</h2>
-<p>The counts on this page come from each rebuild as it was built, between November 27 and November 30, 2026. Some
+<p>The counts on this page come from each rebuild as it was built, between November 27 and December 4, 2026. Some
 rebuilds were still copying files then, so their own pages may show newer counts.</p>
 
 <h2>What is left out</h2>

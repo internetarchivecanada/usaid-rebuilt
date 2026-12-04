@@ -80,6 +80,46 @@ const SITES = [
   "pagefind": "/childreninadversity/pagefind/pagefind.js"
  },
  {
+  "key": "usaidlearninglab",
+  "name": "USAID Learning Lab",
+  "what": "the text of its pages",
+  "home": "/usaidlearninglab/",
+  "own": "/usaidlearninglab/_archive/search/?q={q}",
+  "pagefind": "/usaidlearninglab/pagefind/pagefind.js"
+ },
+ {
+  "key": "edu-links",
+  "name": "EducationLinks",
+  "what": "the text of its pages",
+  "home": "/edu-links/",
+  "own": "/edu-links/_archive/search/?q={q}",
+  "pagefind": "/edu-links/pagefind/pagefind.js"
+ },
+ {
+  "key": "land-links",
+  "name": "LandLinks",
+  "what": "the text of its pages",
+  "home": "/land-links/",
+  "own": "/land-links/_archive/search/?q={q}",
+  "pagefind": "/land-links/pagefind/pagefind.js"
+ },
+ {
+  "key": "resiliencelinks",
+  "name": "ResilienceLinks",
+  "what": "the text of its pages",
+  "home": "/resiliencelinks/",
+  "own": "/resiliencelinks/_archive/search/?q={q}",
+  "pagefind": "/resiliencelinks/pagefind/pagefind.js"
+ },
+ {
+  "key": "urban-links",
+  "name": "Urban Links",
+  "what": "the text of its pages",
+  "home": "/urban-links/",
+  "own": "/urban-links/_archive/search/?q={q}",
+  "pagefind": "/urban-links/pagefind/pagefind.js"
+ },
+ {
   "key": "dec",
   "name": "Document library (Development Experience Clearinghouse)",
   "what": "document titles and document IDs",
