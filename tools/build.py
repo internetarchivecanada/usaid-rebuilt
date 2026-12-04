@@ -480,7 +480,7 @@ def index():
             b = f' <span class="badge-s">{html.escape(badge)}</span>' if badge else ""
             lis.append(
                 f'<li class="it"><a class="th" href="{LABS}{name}/" tabindex="-1" aria-hidden="true"><img src="{B}covers/{name}.jpg" alt="" width="180" height="95" loading="lazy"></a>'
-                f'<div><div class="gl">{html.escape(gt)}</div><a class="nm" href="{LABS}{name}/" title="{html.escape(title)}">{html.escape(label)}</a>{b}'
+                f'<div>{"" if gid == "websites" else f'<div class="gl">{html.escape(gt)}</div>'}<a class="nm" href="{LABS}{name}/" title="{html.escape(title)}">{html.escape(label)}</a>{b}'
                 f'<div class="ds">{html.escape(short)}</div><div class="sz">{html.escape(size)}</div></div></li>'
             )
     body = f"""<div class="intro-short">
