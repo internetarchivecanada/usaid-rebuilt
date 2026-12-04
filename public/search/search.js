@@ -32,6 +32,14 @@ const SITES = [
   "pagefind": "/feedthefuture/pagefind/pagefind.js"
  },
  {
+  "key": "pmi",
+  "name": "PMI.gov",
+  "what": "the text of its pages and stories and the titles of its documents",
+  "home": "/pmi/",
+  "own": "/pmi/search/?q={q}",
+  "pagefind": "/pmi/pagefind/pagefind.js"
+ },
+ {
   "key": "dec",
   "name": "Document library (Development Experience Clearinghouse)",
   "what": "document titles and document IDs",

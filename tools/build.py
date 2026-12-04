@@ -163,7 +163,7 @@ INSIDE = {"dec": "search?in=text&q={q}", "ecd": "search?in=text&q={q}"}
 
 # Rebuilds that are built but not yet live at their address stay off the page, the search and the About list until they
 # answer. Take a name out of this set when its site is deployed.
-PENDING = {"usaid-blog", "usaid-stories", "pmi"}
+PENDING = {"usaid-blog", "usaid-stories"}
 GROUPS = [(gid, gt, gd, [i for i in items if i[0] not in PENDING]) for gid, gt, gd, items in GROUPS]
 _N = sum(len(items) for _, _, _, items in GROUPS)
 DESC = (
