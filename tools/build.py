@@ -28,7 +28,7 @@ LABS = "https://wayback-labs.sf.archive.org/"
 A11Y_ISO, A11Y_TEXT = "2026-12-03", "December 3, 2026"
 B = "./"  # relative on index/about; the 404 page switches to SITE so it works at any depth
 MAIL = "mailto:info@archive.org?subject=USAID%2C%20Rebuilt"
-NUMBER = ["zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve", "thirteen", "fourteen", "fifteen", "sixteen", "seventeen", "eighteen", "nineteen", "twenty", "twenty-one", "twenty-two", "twenty-three", "twenty-four", "twenty-five", "twenty-six", "twenty-seven", "twenty-eight", "twenty-nine", "thirty", "thirty-one", "thirty-two"]
+NUMBER = ["zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve", "thirteen", "fourteen", "fifteen", "sixteen", "seventeen", "eighteen", "nineteen", "twenty", "twenty-one", "twenty-two", "twenty-three", "twenty-four", "twenty-five", "twenty-six", "twenty-seven", "twenty-eight", "twenty-nine", "thirty", "thirty-one", "thirty-two", "thirty-three", "thirty-four", "thirty-five", "thirty-six", "thirty-seven", "thirty-eight", "thirty-nine", "forty"]
 
 # Each rebuild's own tile text on the Wayback Labs page (waybacklabs tiles/<name>.menu, November 30, 2026).
 GROUPS = [
@@ -108,7 +108,7 @@ GROUPS = [
     (
         "knowledge",
         "Learning and knowledge sites",
-        "USAID’s Learning Lab and its “Links” sites, where staff and partners shared resources.",
+        "USAID’s Learning Lab, its “Links” sites and project archive sites, where staff and partners shared resources.",
         [
             (
                 "usaidlearninglab",
@@ -180,6 +180,48 @@ GROUPS = [
                 "marketlinks",
                 "Marketlinks, Rebuilt",
                 "marketlinks.org, USAID’s website on market systems development, as the Wayback Machine last saved it before January 20, 2025 (its last home page copy is from February 15, 2025): 6,138 pages of blog posts, resources, events and a value chain wiki, and 3,125 documents.",
+                "",
+            ),
+            (
+                "advancingnutrition",
+                "USAID Advancing Nutrition, Rebuilt",
+                "advancingnutrition.org, the project archive site of USAID Advancing Nutrition, as the Wayback Machine last saved it (last home page copy May 14, 2025; later captures are errors): 3,982 pages of resources, news and country pages, and 2,073 documents.",
+                "",
+            ),
+            (
+                "allchildrenreading",
+                "All Children Reading, Rebuilt",
+                "allchildrenreading.org, the website of All Children Reading: A Grand Challenge for Development, as the Wayback Machine last saved it (last home page copy October 17, 2025): 896 pages of solutions, guides, research and news, and 149 documents.",
+                "",
+            ),
+            (
+                "fsnnetwork",
+                "FSN Network, Rebuilt",
+                "fsnnetwork.org, the Food Security and Nutrition Network website, as the Wayback Machine last saved it (last home page copy October 10, 2026): 5,966 pages of resources, events, grants and task forces, and 3,757 documents.",
+                "",
+            ),
+            (
+                "healthpolicyplus",
+                "Health Policy Plus, Rebuilt",
+                "healthpolicyplus.com, the website of the Health Policy Plus project, as the Wayback Machine last saved it before the address began showing a casino page in March 2026: 463 pages of publications, models and news, and 785 documents.",
+                "",
+            ),
+            (
+                "k4health",
+                "K4Health, Rebuilt",
+                "k4health.org, the Knowledge for Health website, as the Wayback Machine saved it while it showed K4Health (copies from 2019; from 2024 the address showed unrelated pages): 13,345 pages of toolkits, blog posts and resources, and 1,828 documents.",
+                "",
+            ),
+            (
+                "spring-nutrition",
+                "SPRING, Rebuilt",
+                "spring-nutrition.org, the archive site of the USAID-funded SPRING nutrition project, as the Wayback Machine last saved it before redirects and a 403 error began in October 2026: 3,621 pages of publications, activities and country pages, and 1,333 documents.",
+                "",
+            ),
+            (
+                "usaidgems",
+                "USAID GEMS, Rebuilt",
+                "usaidgems.org, the Global Environmental Management Support Project website, as the Wayback Machine saved it before the address expired in 2024: 163 pages of environmental compliance guidance and sector guidelines, and 751 documents.",
                 "",
             ),
             (
@@ -268,6 +310,14 @@ SEARCH = {
     "land-links": ("LandLinks", "the text of its pages", "_archive/search/?q={q}", "pagefind"),
     "resiliencelinks": ("ResilienceLinks", "the text of its pages", "_archive/search/?q={q}", "pagefind"),
     "urban-links": ("Urban Links", "the text of its pages", "_archive/search/?q={q}", "pagefind"),
+    "advancingnutrition": ("USAID Advancing Nutrition", "the text of its pages", "_archive/search/?q={q}", "pagefind"),
+    "allchildrenreading": ("All Children Reading", "the text of its pages", "_archive/search/?q={q}", "pagefind"),
+    "fsnnetwork": ("FSN Network", "the text of its pages", "_archive/search/?q={q}", "pagefind"),
+    "healthpolicyplus": ("Health Policy Plus", "the text of its pages", "_archive/search/?q={q}", "pagefind"),
+    "k4health": ("K4Health", "the text of its pages", "_archive/search/?q={q}", "pagefind"),
+    "spring-nutrition": ("SPRING", "the text of its pages", "_archive/search/?q={q}", "pagefind"),
+    "usaidgems": ("USAID GEMS", "the text of its pages", "_archive/search/?q={q}", "pagefind"),
+
     "agrilinks": ("Agrilinks", "the text of its pages", "_archive/search/?q={q}", "pagefind"),
     "biodiversitylinks": ("BiodiversityLinks", "the text of its pages", "_archive/search/?q={q}", "pagefind"),
     "climatelinks": ("Climatelinks", "the text of its pages", "_archive/search/?q={q}", "pagefind"),
@@ -315,6 +365,14 @@ SHORT = {
     "land-links": ("LandLinks", "Land tenure and property rights: country profiles, projects, publications", "3,904 pages"),
     "resiliencelinks": ("ResilienceLinks", "Resilience resources, events and training", "1,357 pages"),
     "urban-links": ("Urban Links", "USAID’s work in cities: projects, resources, news", "2,103 pages"),
+    "advancingnutrition": ("USAID Advancing Nutrition", "Nutrition project archive: resources, news, countries", "3,982 pages"),
+    "allchildrenreading": ("All Children Reading", "Reading innovation: solutions, guides and research", "896 pages"),
+    "fsnnetwork": ("FSN Network", "Food security and nutrition resource library and events", "5,966 pages"),
+    "healthpolicyplus": ("Health Policy Plus", "Health policy project publications and news", "463 pages"),
+    "k4health": ("K4Health", "Health knowledge toolkits, blog and resources", "13,345 pages"),
+    "spring-nutrition": ("SPRING", "Nutrition project archive: publications and countries", "3,621 pages"),
+    "usaidgems": ("USAID GEMS", "Environmental compliance guidance and sector guidelines", "163 pages"),
+
     "agrilinks": ("Agrilinks", "Food security and agricultural development community", "9,784 pages"),
     "biodiversitylinks": ("BiodiversityLinks", "Biodiversity conservation library, projects and stories", "5,581 pages"),
     "climatelinks": ("Climatelinks", "Climate and development knowledge portal", "13,001 pages"),

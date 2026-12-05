@@ -176,6 +176,62 @@ const SITES = [
   "pagefind": "/marketlinks/pagefind/pagefind.js"
  },
  {
+  "key": "advancingnutrition",
+  "name": "USAID Advancing Nutrition",
+  "what": "the text of its pages",
+  "home": "/advancingnutrition/",
+  "own": "/advancingnutrition/_archive/search/?q={q}",
+  "pagefind": "/advancingnutrition/pagefind/pagefind.js"
+ },
+ {
+  "key": "allchildrenreading",
+  "name": "All Children Reading",
+  "what": "the text of its pages",
+  "home": "/allchildrenreading/",
+  "own": "/allchildrenreading/_archive/search/?q={q}",
+  "pagefind": "/allchildrenreading/pagefind/pagefind.js"
+ },
+ {
+  "key": "fsnnetwork",
+  "name": "FSN Network",
+  "what": "the text of its pages",
+  "home": "/fsnnetwork/",
+  "own": "/fsnnetwork/_archive/search/?q={q}",
+  "pagefind": "/fsnnetwork/pagefind/pagefind.js"
+ },
+ {
+  "key": "healthpolicyplus",
+  "name": "Health Policy Plus",
+  "what": "the text of its pages",
+  "home": "/healthpolicyplus/",
+  "own": "/healthpolicyplus/_archive/search/?q={q}",
+  "pagefind": "/healthpolicyplus/pagefind/pagefind.js"
+ },
+ {
+  "key": "k4health",
+  "name": "K4Health",
+  "what": "the text of its pages",
+  "home": "/k4health/",
+  "own": "/k4health/_archive/search/?q={q}",
+  "pagefind": "/k4health/pagefind/pagefind.js"
+ },
+ {
+  "key": "spring-nutrition",
+  "name": "SPRING",
+  "what": "the text of its pages",
+  "home": "/spring-nutrition/",
+  "own": "/spring-nutrition/_archive/search/?q={q}",
+  "pagefind": "/spring-nutrition/pagefind/pagefind.js"
+ },
+ {
+  "key": "usaidgems",
+  "name": "USAID GEMS",
+  "what": "the text of its pages",
+  "home": "/usaidgems/",
+  "own": "/usaidgems/_archive/search/?q={q}",
+  "pagefind": "/usaidgems/pagefind/pagefind.js"
+ },
+ {
   "key": "urban-links",
   "name": "Urban Links",
   "what": "the text of its pages",
