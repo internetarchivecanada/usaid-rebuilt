@@ -453,10 +453,10 @@ li.it{display:flex;gap:15px;align-items:center;padding:6px 6px;border-bottom:1px
 li.it a.th{flex:none;line-height:0}li.it img{width:180px;height:95px;object-fit:cover;object-position:left top;border:1px solid var(--rule);border-radius:3px;background:var(--rule)}
 li.it .gl{font:700 16.5px system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--mut)}li.it a.nm{font-weight:600;font-size:22.5px;overflow-wrap:anywhere}li.it .ds{color:var(--ink)}li.it .sz{color:var(--mut);font-size:19.5px}li.it .badge-s{font-size:16px;padding:2px 9px}
 @media (max-width:1090px){ul.its{grid-template-columns:1fr}}@media (max-width:560px){li.it{flex-direction:column;align-items:flex-start;gap:6px;padding:12px 2px}}.wrap{max-width:1240px}header.bar .wrap{max-width:1240px}
-.intro-short{padding:14px 0 0;max-width:900px}
+.intro-short{padding:14px 0 0;max-width:none}
 .intro-short h1{font-size:clamp(26px,3.5vw,32px);margin:0 0 4px}
 .intro-short .lede{font-size:19px;margin:0 0 4px}
-.frame{max-width:900px;margin:18px 0 6px;padding:16px 20px;border:1px solid var(--rule);border-left:4px solid var(--rule);border-radius:4px}
+.frame{max-width:none;margin:18px 0 6px;padding:16px 20px;border:1px solid var(--rule);border-left:4px solid var(--rule);border-radius:4px}
 .frame h2{font-size:20px;margin:0 0 8px}
 .frame p{font-size:17px;margin:0 0 10px}.frame p:last-child{margin-bottom:0}
 .tools{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:flex-end;margin:6px 0 4px}
