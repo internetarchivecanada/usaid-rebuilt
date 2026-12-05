@@ -28,7 +28,7 @@ LABS = "https://wayback-labs.sf.archive.org/"
 A11Y_ISO, A11Y_TEXT = "2026-12-03", "December 3, 2026"
 B = "./"  # relative on index/about; the 404 page switches to SITE so it works at any depth
 MAIL = "mailto:info@archive.org?subject=USAID%2C%20Rebuilt"
-NUMBER = ["zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve", "thirteen", "fourteen", "fifteen", "sixteen", "seventeen", "eighteen", "nineteen", "twenty", "twenty-one", "twenty-two", "twenty-three", "twenty-four", "twenty-five", "twenty-six", "twenty-seven", "twenty-eight", "twenty-nine", "thirty", "thirty-one", "thirty-two", "thirty-three", "thirty-four", "thirty-five", "thirty-six", "thirty-seven", "thirty-eight", "thirty-nine", "forty"]
+NUMBER = ["zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve", "thirteen", "fourteen", "fifteen", "sixteen", "seventeen", "eighteen", "nineteen", "twenty", "twenty-one", "twenty-two", "twenty-three", "twenty-four", "twenty-five", "twenty-six", "twenty-seven", "twenty-eight", "twenty-nine", "thirty", "thirty-one", "thirty-two", "thirty-three", "thirty-four", "thirty-five", "thirty-six", "thirty-seven", "thirty-eight", "thirty-nine", "forty", "forty-one", "forty-two", "forty-three", "forty-four", "forty-five", "forty-six", "forty-seven", "forty-eight", "forty-nine", "fifty"]
 
 # Each rebuild's own tile text on the Wayback Labs page (waybacklabs tiles/<name>.menu, November 30, 2026).
 GROUPS = [
@@ -233,6 +233,91 @@ GROUPS = [
         ],
     ),
     (
+        "hosts",
+        "Mission and program sites on usaid.gov",
+        "Websites that USAID ran on its own usaid.gov subaddresses: country missions and program sites.",
+        [
+            (
+                "albania",
+                "USAID/Albania, Rebuilt",
+                "albania.usaid.gov, the website of the USAID mission in Albania, in Albanian and English, as the Wayback Machine last saved it (last home page copy July 27, 2013; later home page copies are redirects): 2,474 pages.",
+                "",
+            ),
+            (
+                "ukraine",
+                "USAID/Ukraine, Rebuilt",
+                "ukraine.usaid.gov, the website of the USAID mission in Ukraine, in Ukrainian and English, as the Wayback Machine last saved it (last home page copy August 14, 2013; later home page copies are redirects): 13,555 pages.",
+                "",
+            ),
+            (
+                "georgia",
+                "USAID/Georgia, Rebuilt",
+                "georgia.usaid.gov, the website of the USAID mission in Georgia, in Georgian and English, as the Wayback Machine last saved it (last home page copy August 7, 2013; later home page copies are redirects): 7,025 pages.",
+                "",
+            ),
+            (
+                "moldova",
+                "USAID/Moldova, Rebuilt",
+                "moldova.usaid.gov, the website of the USAID mission in Moldova, as the Wayback Machine last saved it (last home page copy August 24, 2013; later home page copies are redirects): 13,282 pages.",
+                "",
+            ),
+            (
+                "kenya",
+                "USAID/Kenya, Rebuilt",
+                "kenya.usaid.gov, the website of the USAID mission in Kenya, with program and project pages, as the Wayback Machine last saved it (last home page copy July 28, 2013; later home page copies are redirects): 9,543 pages.",
+                "",
+            ),
+            (
+                "sa",
+                "USAID/Southern Africa, Rebuilt",
+                "sa.usaid.gov, the website of the USAID missions in Southern Africa and South Africa, as the Wayback Machine last saved it (last home page copy July 25, 2013; later home page copies are redirects): 46,136 pages.",
+                "",
+            ),
+            (
+                "haiti",
+                "USAID/Haiti, Rebuilt",
+                "haiti.usaid.gov, the website of the USAID mission in Haiti, with many reports as PDF files, as the Wayback Machine last saved it (last home page copy August 27, 2013; later home page copies are redirects): 6,280 pages.",
+                "",
+            ),
+            (
+                "philippines",
+                "USAID/Philippines, Rebuilt",
+                "philippines.usaid.gov, the website of the USAID mission in the Philippines, as the Wayback Machine last saved it (last home page copy September 21, 2013; later home page copies are redirects): 4,511 pages.",
+                "",
+            ),
+            (
+                "afghanistan",
+                "USAID/Afghanistan, Rebuilt",
+                "afghanistan.usaid.gov, the website of the USAID mission in Afghanistan, as the Wayback Machine last saved it (copies from 2013; later home page copies are redirects): 3,383 pages.",
+                "",
+            ),
+            (
+                "belarus",
+                "USAID/Belarus, Rebuilt",
+                "belarus.usaid.gov, the website of the USAID mission in Belarus, as the Wayback Machine last saved it (last home page copy August 31, 2013; later home page copies are redirects): 24,849 pages.",
+                "",
+            ),
+            (
+                "partnerships",
+                "USAID Global Partnerships, Rebuilt",
+                "partnerships.usaid.gov, USAID’s Global Partnerships website, a database of partnerships, as the Wayback Machine last saved it (last home page copy May 18, 2021): 6,098 pages.",
+                "",
+            ),
+            (
+                "aidsfree",
+                "AIDSFree, Rebuilt",
+                "aidsfree.usaid.gov, the AIDSFree project website, with HIV resources and guidance, as the Wayback Machine last saved it (last home page copy December 16, 2019): 4,725 pages.",
+                "",
+            ),
+            (
+                "procurement",
+                "USAID Procurement, Rebuilt",
+                "procurement.usaid.gov, USAID’s procurement website, with announcements and discussion forums, as the Wayback Machine last saved it (last home page copy June 30, 2023): 7,276 pages.",
+                "",
+            ),
+        ],
+    ),
+    (
         "documents",
         "Document libraries",
         "The reports, evaluations and environmental reviews USAID published.",
@@ -313,6 +398,19 @@ SEARCH = {
     "advancingnutrition": ("USAID Advancing Nutrition", "the text of its pages", "_archive/search/?q={q}", "pagefind"),
     "allchildrenreading": ("All Children Reading", "the text of its pages", "_archive/search/?q={q}", "pagefind"),
     "fsnnetwork": ("FSN Network", "the text of its pages", "_archive/search/?q={q}", "pagefind"),
+    "albania": ("USAID/Albania", "the text of its pages", "_archive/search/?q={q}", "pagefind"),
+    "ukraine": ("USAID/Ukraine", "the text of its pages", "_archive/search/?q={q}", "pagefind"),
+    "georgia": ("USAID/Georgia", "the text of its pages", "_archive/search/?q={q}", "pagefind"),
+    "moldova": ("USAID/Moldova", "the text of its pages", "_archive/search/?q={q}", "pagefind"),
+    "kenya": ("USAID/Kenya", "the text of its pages", "_archive/search/?q={q}", "pagefind"),
+    "sa": ("USAID/Southern Africa", "the text of its pages", "_archive/search/?q={q}", "pagefind"),
+    "haiti": ("USAID/Haiti", "the text of its pages", "_archive/search/?q={q}", "pagefind"),
+    "philippines": ("USAID/Philippines", "the text of its pages", "_archive/search/?q={q}", "pagefind"),
+    "afghanistan": ("USAID/Afghanistan", "the text of its pages", "_archive/search/?q={q}", "pagefind"),
+    "belarus": ("USAID/Belarus", "the text of its pages", "_archive/search/?q={q}", "pagefind"),
+    "partnerships": ("USAID Global Partnerships", "the text of its pages", "_archive/search/?q={q}", "pagefind"),
+    "aidsfree": ("AIDSFree", "the text of its pages", "_archive/search/?q={q}", "pagefind"),
+    "procurement": ("USAID Procurement", "the text of its pages", "_archive/search/?q={q}", "pagefind"),
     "healthpolicyplus": ("Health Policy Plus", "the text of its pages", "_archive/search/?q={q}", "pagefind"),
     "k4health": ("K4Health", "the text of its pages", "_archive/search/?q={q}", "pagefind"),
     "spring-nutrition": ("SPRING", "the text of its pages", "_archive/search/?q={q}", "pagefind"),
@@ -337,8 +435,8 @@ PENDING = set()
 GROUPS = [(gid, gt, gd, [i for i in items if i[0] not in PENDING]) for gid, gt, gd, items in GROUPS]
 _N = sum(len(items) for _, _, _, items in GROUPS)
 DESC = (
-    f"{NUMBER[_N].capitalize()} of USAID’s websites, document libraries and data dashboards, taken offline or retired "
-    "between 2023 and 2025, rebuilt from the pages and files the Wayback Machine saved."
+    f"{NUMBER[_N].capitalize()} of USAID’s websites, document libraries and data dashboards, no longer online as they were "
+    "(most taken offline or retired between 2023 and 2025, some replaced years earlier), rebuilt from the pages and files the Wayback Machine saved."
 )
 
 # One line and one size figure per rebuild, for the compact list on the front page (numbers as in GROUPS above).
@@ -368,6 +466,19 @@ SHORT = {
     "advancingnutrition": ("USAID Advancing Nutrition", "Nutrition project archive: resources, news, countries", "3,982 pages"),
     "allchildrenreading": ("All Children Reading", "Reading innovation: solutions, guides and research", "896 pages"),
     "fsnnetwork": ("FSN Network", "Food security and nutrition resource library and events", "5,966 pages"),
+    "albania": ("USAID/Albania", "The USAID mission’s website, in Albanian and English", "2,474 pages"),
+    "ukraine": ("USAID/Ukraine", "The USAID mission’s website, in Ukrainian and English", "13,555 pages"),
+    "georgia": ("USAID/Georgia", "The USAID mission’s website, in Georgian and English", "7,025 pages"),
+    "moldova": ("USAID/Moldova", "The USAID mission’s website", "13,282 pages"),
+    "kenya": ("USAID/Kenya", "The USAID mission’s website, with program and project pages", "9,543 pages"),
+    "sa": ("USAID/Southern Africa", "The USAID missions’ website for Southern Africa and South Africa", "46,136 pages"),
+    "haiti": ("USAID/Haiti", "The USAID mission’s website, with many reports", "6,280 pages"),
+    "philippines": ("USAID/Philippines", "The USAID mission’s website", "4,511 pages"),
+    "afghanistan": ("USAID/Afghanistan", "The USAID mission’s website", "3,383 pages"),
+    "belarus": ("USAID/Belarus", "The USAID mission’s website", "24,849 pages"),
+    "partnerships": ("USAID Global Partnerships", "The partnerships database website", "6,098 pages"),
+    "aidsfree": ("AIDSFree", "HIV resources and guidance from the AIDSFree project", "4,725 pages"),
+    "procurement": ("USAID Procurement", "Procurement announcements and discussion forums", "7,276 pages"),
     "healthpolicyplus": ("Health Policy Plus", "Health policy project publications and news", "463 pages"),
     "k4health": ("K4Health", "Health knowledge toolkits, blog and resources", "13,345 pages"),
     "spring-nutrition": ("SPRING", "Nutrition project archive: publications and countries", "3,621 pages"),

@@ -240,6 +240,110 @@ const SITES = [
   "pagefind": "/urban-links/pagefind/pagefind.js"
  },
  {
+  "key": "albania",
+  "name": "USAID/Albania",
+  "what": "the text of its pages",
+  "home": "/albania/",
+  "own": "/albania/_archive/search/?q={q}",
+  "pagefind": "/albania/pagefind/pagefind.js"
+ },
+ {
+  "key": "ukraine",
+  "name": "USAID/Ukraine",
+  "what": "the text of its pages",
+  "home": "/ukraine/",
+  "own": "/ukraine/_archive/search/?q={q}",
+  "pagefind": "/ukraine/pagefind/pagefind.js"
+ },
+ {
+  "key": "georgia",
+  "name": "USAID/Georgia",
+  "what": "the text of its pages",
+  "home": "/georgia/",
+  "own": "/georgia/_archive/search/?q={q}",
+  "pagefind": "/georgia/pagefind/pagefind.js"
+ },
+ {
+  "key": "moldova",
+  "name": "USAID/Moldova",
+  "what": "the text of its pages",
+  "home": "/moldova/",
+  "own": "/moldova/_archive/search/?q={q}",
+  "pagefind": "/moldova/pagefind/pagefind.js"
+ },
+ {
+  "key": "kenya",
+  "name": "USAID/Kenya",
+  "what": "the text of its pages",
+  "home": "/kenya/",
+  "own": "/kenya/_archive/search/?q={q}",
+  "pagefind": "/kenya/pagefind/pagefind.js"
+ },
+ {
+  "key": "sa",
+  "name": "USAID/Southern Africa",
+  "what": "the text of its pages",
+  "home": "/sa/",
+  "own": "/sa/_archive/search/?q={q}",
+  "pagefind": "/sa/pagefind/pagefind.js"
+ },
+ {
+  "key": "haiti",
+  "name": "USAID/Haiti",
+  "what": "the text of its pages",
+  "home": "/haiti/",
+  "own": "/haiti/_archive/search/?q={q}",
+  "pagefind": "/haiti/pagefind/pagefind.js"
+ },
+ {
+  "key": "philippines",
+  "name": "USAID/Philippines",
+  "what": "the text of its pages",
+  "home": "/philippines/",
+  "own": "/philippines/_archive/search/?q={q}",
+  "pagefind": "/philippines/pagefind/pagefind.js"
+ },
+ {
+  "key": "afghanistan",
+  "name": "USAID/Afghanistan",
+  "what": "the text of its pages",
+  "home": "/afghanistan/",
+  "own": "/afghanistan/_archive/search/?q={q}",
+  "pagefind": "/afghanistan/pagefind/pagefind.js"
+ },
+ {
+  "key": "belarus",
+  "name": "USAID/Belarus",
+  "what": "the text of its pages",
+  "home": "/belarus/",
+  "own": "/belarus/_archive/search/?q={q}",
+  "pagefind": "/belarus/pagefind/pagefind.js"
+ },
+ {
+  "key": "partnerships",
+  "name": "USAID Global Partnerships",
+  "what": "the text of its pages",
+  "home": "/partnerships/",
+  "own": "/partnerships/_archive/search/?q={q}",
+  "pagefind": "/partnerships/pagefind/pagefind.js"
+ },
+ {
+  "key": "aidsfree",
+  "name": "AIDSFree",
+  "what": "the text of its pages",
+  "home": "/aidsfree/",
+  "own": "/aidsfree/_archive/search/?q={q}",
+  "pagefind": "/aidsfree/pagefind/pagefind.js"
+ },
+ {
+  "key": "procurement",
+  "name": "USAID Procurement",
+  "what": "the text of its pages",
+  "home": "/procurement/",
+  "own": "/procurement/_archive/search/?q={q}",
+  "pagefind": "/procurement/pagefind/pagefind.js"
+ },
+ {
   "key": "dec",
   "name": "Document library (Development Experience Clearinghouse)",
   "what": "document titles and document IDs",
