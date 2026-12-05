@@ -28,7 +28,7 @@ LABS = "https://wayback-labs.sf.archive.org/"
 A11Y_ISO, A11Y_TEXT = "2026-12-03", "December 3, 2026"
 B = "./"  # relative on index/about; the 404 page switches to SITE so it works at any depth
 MAIL = "mailto:info@archive.org?subject=USAID%2C%20Rebuilt"
-NUMBER = ["zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve", "thirteen", "fourteen", "fifteen", "sixteen", "seventeen", "eighteen", "nineteen", "twenty", "twenty-one", "twenty-two", "twenty-three", "twenty-four", "twenty-five"]
+NUMBER = ["zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve", "thirteen", "fourteen", "fifteen", "sixteen", "seventeen", "eighteen", "nineteen", "twenty", "twenty-one", "twenty-two", "twenty-three", "twenty-four", "twenty-five", "twenty-six", "twenty-seven", "twenty-eight", "twenty-nine", "thirty", "thirty-one", "thirty-two"]
 
 # Each rebuild's own tile text on the Wayback Labs page (waybacklabs tiles/<name>.menu, November 30, 2026).
 GROUPS = [
@@ -108,7 +108,7 @@ GROUPS = [
     (
         "knowledge",
         "Learning and knowledge sites",
-        "USAID’s Learning Lab and four of its “Links” sites, where staff and partners shared resources.",
+        "USAID’s Learning Lab and its “Links” sites, where staff and partners shared resources.",
         [
             (
                 "usaidlearninglab",
@@ -132,6 +132,54 @@ GROUPS = [
                 "resiliencelinks",
                 "ResilienceLinks, Rebuilt",
                 "resiliencelinks.org, the website guided by USAID’s Center for Resilience, as the Wayback Machine last saved it before January 20, 2025 (from February 4, 2025 its captures are errors): 1,357 pages of resources, events and training, and 612 documents.",
+                "",
+            ),
+            (
+                "agrilinks",
+                "Agrilinks, Rebuilt",
+                "agrilinks.org, USAID’s online community for food security and agricultural development practitioners, as the Wayback Machine last saved it before January 20, 2025 (from February 6, 2025 its home page captures are redirects or errors): 9,784 pages of blog posts, events and activities, and 4,437 documents.",
+                "",
+            ),
+            (
+                "biodiversitylinks",
+                "BiodiversityLinks, Rebuilt",
+                "biodiversitylinks.org, USAID’s website for biodiversity conservation programming, as the Wayback Machine last saved it before January 20, 2025 (its later captures are errors or forwards): 5,581 pages of library items, projects and stories, and 6,893 documents.",
+                "",
+            ),
+            (
+                "climatelinks",
+                "Climatelinks, Rebuilt",
+                "climatelinks.org, USAID’s knowledge portal for climate and development practitioners, as the Wayback Machine last saved it before January 20, 2025 (its last home page copy is from February 3, 2025): 13,001 pages of blog posts, resources, events and projects, and 2,386 documents.",
+                "",
+            ),
+            (
+                "drglinks",
+                "DRGLinks, Rebuilt",
+                "drglinks.org, USAID’s website on democracy, human rights and governance, as the Wayback Machine last saved it before January 20, 2025 (no home page capture after February 7, 2025): 844 pages of resources, articles, events and training, and 108 documents.",
+                "",
+            ),
+            (
+                "genderlinks",
+                "GenderLinks, Rebuilt",
+                "genderlinks.org, the website developed for USAID’s Office of Gender Development, as the Wayback Machine last saved it before January 20, 2025 (its last working copy is from May 13, 2025): 395 pages of resources, updates and events, and 14 documents.",
+                "",
+            ),
+            (
+                "globalwaters",
+                "Globalwaters.org, Rebuilt",
+                "globalwaters.org, USAID’s water, sanitation and hygiene knowledge portal, as the Wayback Machine last saved it before January 20, 2025 (its captures from February 5, 2025 are mostly errors): 7,997 pages of resources, stories, events and country pages, and 1,615 documents.",
+                "",
+            ),
+            (
+                "healthmarketlinks",
+                "HealthMarketLinks, Rebuilt",
+                "healthmarketlinks.org, the USAID-hosted site for learning on health market development, as the Wayback Machine saved it before April 2025, when the address began showing another organisation’s website: 221 pages of highlights, resources and project pages, and 120 documents.",
+                "",
+            ),
+            (
+                "marketlinks",
+                "Marketlinks, Rebuilt",
+                "marketlinks.org, USAID’s website on market systems development, as the Wayback Machine last saved it before January 20, 2025 (its last home page copy is from February 15, 2025): 6,138 pages of blog posts, resources, events and a value chain wiki, and 3,125 documents.",
                 "",
             ),
             (
@@ -220,6 +268,15 @@ SEARCH = {
     "land-links": ("LandLinks", "the text of its pages", "_archive/search/?q={q}", "pagefind"),
     "resiliencelinks": ("ResilienceLinks", "the text of its pages", "_archive/search/?q={q}", "pagefind"),
     "urban-links": ("Urban Links", "the text of its pages", "_archive/search/?q={q}", "pagefind"),
+    "agrilinks": ("Agrilinks", "the text of its pages", "_archive/search/?q={q}", "pagefind"),
+    "biodiversitylinks": ("BiodiversityLinks", "the text of its pages", "_archive/search/?q={q}", "pagefind"),
+    "climatelinks": ("Climatelinks", "the text of its pages", "_archive/search/?q={q}", "pagefind"),
+    "drglinks": ("DRGLinks", "the text of its pages", "_archive/search/?q={q}", "pagefind"),
+    "genderlinks": ("GenderLinks", "the text of its pages", "_archive/search/?q={q}", "pagefind"),
+    "globalwaters": ("Globalwaters.org", "the text of its pages", "_archive/search/?q={q}", "pagefind"),
+    "healthmarketlinks": ("HealthMarketLinks", "the text of its pages", "_archive/search/?q={q}", "pagefind"),
+    "marketlinks": ("Marketlinks", "the text of its pages", "_archive/search/?q={q}", "pagefind"),
+
 }
 # Searches that look inside the files as well; offered as extra links under that rebuild's matches.
 INSIDE = {"dec": "search?in=text&q={q}", "ecd": "search?in=text&q={q}"}
@@ -258,6 +315,15 @@ SHORT = {
     "land-links": ("LandLinks", "Land tenure and property rights: country profiles, projects, publications", "3,904 pages"),
     "resiliencelinks": ("ResilienceLinks", "Resilience resources, events and training", "1,357 pages"),
     "urban-links": ("Urban Links", "USAID’s work in cities: projects, resources, news", "2,103 pages"),
+    "agrilinks": ("Agrilinks", "Food security and agricultural development community", "9,784 pages"),
+    "biodiversitylinks": ("BiodiversityLinks", "Biodiversity conservation library, projects and stories", "5,581 pages"),
+    "climatelinks": ("Climatelinks", "Climate and development knowledge portal", "13,001 pages"),
+    "drglinks": ("DRGLinks", "Democracy, human rights and governance", "844 pages"),
+    "genderlinks": ("GenderLinks", "Gender equality resources, updates and events", "395 pages"),
+    "globalwaters": ("Globalwaters.org", "Water, sanitation and hygiene knowledge portal", "7,997 pages"),
+    "healthmarketlinks": ("HealthMarketLinks", "Health market development learning", "221 pages"),
+    "marketlinks": ("Marketlinks", "Market systems development blog, library and events", "6,138 pages"),
+
 }
 
 CSS = """
@@ -523,7 +589,7 @@ check them.</p>
 they went offline in March 2025.</li>
 <li><b>NeglectedDiseases.gov:</b> the newest copy of each page saved before January 31, 2025.</li>
 <li><b>FeedTheFuture.gov:</b> the newest copy of each page saved before the site stopped serving its own content in January 2025.</li>
-<li><b>USAID Learning Lab, EducationLinks, LandLinks, ResilienceLinks and Urban Links:</b> the newest good copy of each page saved on or before January 19, 2025.</li>
+<li><b>USAID Learning Lab and the other “Links” sites (Agrilinks, BiodiversityLinks, Climatelinks, DRGLinks, EducationLinks, GenderLinks, Globalwaters.org, HealthMarketLinks, LandLinks, Marketlinks, ResilienceLinks, Urban Links):</b> the newest good copy of each page saved on or before January 19, 2025.</li>
 <li><b>Environmental Compliance Database:</b> reviews from fiscal years 1974 to 2025.</li>
 <li><b>Dollars to Results:</b> fiscal years 2014 to 2023.</li>
 <li><b>Country Roadmaps:</b> fiscal years 2022 to 2025.</li>

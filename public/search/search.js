@@ -112,6 +112,70 @@ const SITES = [
   "pagefind": "/resiliencelinks/pagefind/pagefind.js"
  },
  {
+  "key": "agrilinks",
+  "name": "Agrilinks",
+  "what": "the text of its pages",
+  "home": "/agrilinks/",
+  "own": "/agrilinks/_archive/search/?q={q}",
+  "pagefind": "/agrilinks/pagefind/pagefind.js"
+ },
+ {
+  "key": "biodiversitylinks",
+  "name": "BiodiversityLinks",
+  "what": "the text of its pages",
+  "home": "/biodiversitylinks/",
+  "own": "/biodiversitylinks/_archive/search/?q={q}",
+  "pagefind": "/biodiversitylinks/pagefind/pagefind.js"
+ },
+ {
+  "key": "climatelinks",
+  "name": "Climatelinks",
+  "what": "the text of its pages",
+  "home": "/climatelinks/",
+  "own": "/climatelinks/_archive/search/?q={q}",
+  "pagefind": "/climatelinks/pagefind/pagefind.js"
+ },
+ {
+  "key": "drglinks",
+  "name": "DRGLinks",
+  "what": "the text of its pages",
+  "home": "/drglinks/",
+  "own": "/drglinks/_archive/search/?q={q}",
+  "pagefind": "/drglinks/pagefind/pagefind.js"
+ },
+ {
+  "key": "genderlinks",
+  "name": "GenderLinks",
+  "what": "the text of its pages",
+  "home": "/genderlinks/",
+  "own": "/genderlinks/_archive/search/?q={q}",
+  "pagefind": "/genderlinks/pagefind/pagefind.js"
+ },
+ {
+  "key": "globalwaters",
+  "name": "Globalwaters.org",
+  "what": "the text of its pages",
+  "home": "/globalwaters/",
+  "own": "/globalwaters/_archive/search/?q={q}",
+  "pagefind": "/globalwaters/pagefind/pagefind.js"
+ },
+ {
+  "key": "healthmarketlinks",
+  "name": "HealthMarketLinks",
+  "what": "the text of its pages",
+  "home": "/healthmarketlinks/",
+  "own": "/healthmarketlinks/_archive/search/?q={q}",
+  "pagefind": "/healthmarketlinks/pagefind/pagefind.js"
+ },
+ {
+  "key": "marketlinks",
+  "name": "Marketlinks",
+  "what": "the text of its pages",
+  "home": "/marketlinks/",
+  "own": "/marketlinks/_archive/search/?q={q}",
+  "pagefind": "/marketlinks/pagefind/pagefind.js"
+ },
+ {
   "key": "urban-links",
   "name": "Urban Links",
   "what": "the text of its pages",
