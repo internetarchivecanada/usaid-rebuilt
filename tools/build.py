@@ -456,6 +456,9 @@ li.it .gl{font:700 16.5px system-ui,sans-serif;letter-spacing:.06em;text-transfo
 .intro-short{padding:14px 0 0;max-width:900px}
 .intro-short h1{font-size:clamp(26px,3.5vw,32px);margin:0 0 4px}
 .intro-short .lede{font-size:19px;margin:0 0 4px}
+.frame{max-width:900px;margin:18px 0 6px;padding:16px 20px;border:1px solid var(--rule);border-left:4px solid var(--rule);border-radius:4px}
+.frame h2{font-size:20px;margin:0 0 8px}
+.frame p{font-size:17px;margin:0 0 10px}.frame p:last-child{margin-bottom:0}
 .tools{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:flex-end;margin:6px 0 4px}
 .tools form.find{flex:1 1 360px;margin:4px 0 0}.tools form.find label{font-size:17px}
 .tools .jump{margin:0 0 6px}
@@ -612,6 +615,12 @@ def index():
 <p class="lede">{html.escape(DESC)} <a href="{B}about.html">About these rebuilds</a>.</p>
 <div class="tools">{find_form("search/", "")}</div>
 </div>
+<section class="frame" aria-labelledby="frame-h">
+<h2 id="frame-h">The public record, and the USAID Files</h2>
+<p>As of December 5, 2026, the home page of usaid.gov is titled “USAID Files.” It offers two downloadable batches of internal USAID documents, Batch 1 (248 files, a 1.1 GB ZIP) and Batch 2 (211 files, a 67 MB ZIP), published, the page says, in the interest of transparency and accountability. Many of the listed titles concern the agency’s work on information integrity and resilience.</p>
+<p>Those files are one selection of documents. The public record of USAID’s work is much larger: decades of websites, evaluations, environmental reviews, open data, project sites, blogs and stories, produced on behalf of the American people by the agency and by the partners, contractors, researchers and communities who carried out its work. That record belongs to the public, and the public can only use it if it can still be found, read, searched and cited.</p>
+<p>These rebuilds put that record back within reach. Each one shows a site as the Wayback Machine saved it, with the capture dates stated on the page, so that anyone can see what USAID and its partners told the public and when. They sit alongside the USAID Files rather than in place of them.</p>
+</section>
 <ul class="its" aria-label="The rebuilt sites">{"".join(lis)}</ul>"""
     return page(TITLE, body, DESC, "home", "")
 
