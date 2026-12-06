@@ -344,6 +344,110 @@ const SITES = [
   "pagefind": "/procurement/pagefind/pagefind.js"
  },
  {
+  "key": "senegal",
+  "name": "USAID/Senegal",
+  "what": "the text of its pages",
+  "home": "/senegal/",
+  "own": "/senegal/_archive/search/?q={q}",
+  "pagefind": "/senegal/pagefind/pagefind.js"
+ },
+ {
+  "key": "centralasia",
+  "name": "USAID/Central Asia",
+  "what": "the text of its pages",
+  "home": "/centralasia/",
+  "own": "/centralasia/_archive/search/?q={q}",
+  "pagefind": "/centralasia/pagefind/pagefind.js"
+ },
+ {
+  "key": "russia",
+  "name": "USAID/Russia",
+  "what": "the text of its pages",
+  "home": "/russia/",
+  "own": "/russia/_archive/search/?q={q}",
+  "pagefind": "/russia/pagefind/pagefind.js"
+ },
+ {
+  "key": "indonesia",
+  "name": "USAID/Indonesia",
+  "what": "the text of its pages",
+  "home": "/indonesia/",
+  "own": "/indonesia/_archive/search/?q={q}",
+  "pagefind": "/indonesia/pagefind/pagefind.js"
+ },
+ {
+  "key": "romania",
+  "name": "USAID/Romania",
+  "what": "the text of its pages",
+  "home": "/romania/",
+  "own": "/romania/_archive/search/?q={q}",
+  "pagefind": "/romania/pagefind/pagefind.js"
+ },
+ {
+  "key": "brazil",
+  "name": "USAID/Brazil",
+  "what": "the text of its pages",
+  "home": "/brazil/",
+  "own": "/brazil/_archive/search/?q={q}",
+  "pagefind": "/brazil/pagefind/pagefind.js"
+ },
+ {
+  "key": "timor-leste",
+  "name": "USAID/Timor-Leste",
+  "what": "the text of its pages",
+  "home": "/timor-leste/",
+  "own": "/timor-leste/_archive/search/?q={q}",
+  "pagefind": "/timor-leste/pagefind/pagefind.js"
+ },
+ {
+  "key": "bulgaria",
+  "name": "USAID/Bulgaria",
+  "what": "the text of its pages",
+  "home": "/bulgaria/",
+  "own": "/bulgaria/_archive/search/?q={q}",
+  "pagefind": "/bulgaria/pagefind/pagefind.js"
+ },
+ {
+  "key": "colombia",
+  "name": "USAID/Colombia",
+  "what": "the text of its pages",
+  "home": "/colombia/",
+  "own": "/colombia/_archive/search/?q={q}",
+  "pagefind": "/colombia/pagefind/pagefind.js"
+ },
+ {
+  "key": "armenia",
+  "name": "USAID/Armenia",
+  "what": "the text of its pages",
+  "home": "/armenia/",
+  "own": "/armenia/_archive/search/?q={q}",
+  "pagefind": "/armenia/pagefind/pagefind.js"
+ },
+ {
+  "key": "vietnam",
+  "name": "USAID/Vietnam",
+  "what": "the text of its pages",
+  "home": "/vietnam/",
+  "own": "/vietnam/_archive/search/?q={q}",
+  "pagefind": "/vietnam/pagefind/pagefind.js"
+ },
+ {
+  "key": "eastafrica",
+  "name": "USAID/East Africa",
+  "what": "the text of its pages",
+  "home": "/eastafrica/",
+  "own": "/eastafrica/_archive/search/?q={q}",
+  "pagefind": "/eastafrica/pagefind/pagefind.js"
+ },
+ {
+  "key": "macedonia",
+  "name": "USAID/Macedonia",
+  "what": "the text of its pages",
+  "home": "/macedonia/",
+  "own": "/macedonia/_archive/search/?q={q}",
+  "pagefind": "/macedonia/pagefind/pagefind.js"
+ },
+ {
   "key": "dec",
   "name": "Document library (Development Experience Clearinghouse)",
   "what": "document titles and document IDs",
