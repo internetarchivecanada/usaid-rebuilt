@@ -131,6 +131,19 @@ def send_mail(to, subject, body):
         return False
 
 
+def send_ntfy(topic_file, title, body):
+    """Push a notification through ntfy.sh. The topic (a long random string) is read from a file on the studio."""
+    try:
+        topic = open(topic_file).read().strip()
+        req = urllib.request.Request(f"https://ntfy.sh/{topic}", data=body.encode(),
+                                     headers={"Title": title, "User-Agent": UA, "Priority": "high", "Tags": "warning"})
+        urllib.request.urlopen(req, timeout=30).read()
+        return True
+    except Exception as e:
+        print("could not send ntfy:", e, file=sys.stderr)
+        return False
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--base", default="https://wayback-labs.sf.archive.org")
@@ -138,8 +151,12 @@ def main():
     ap.add_argument("--baseline", required=True)
     ap.add_argument("--pause", type=float, default=0.3)
     ap.add_argument("--mail-to", help="send a message here when any site is flagged")
+    ap.add_argument("--ntfy-file", help="file holding the ntfy.sh topic; push there when any site is flagged")
     ap.add_argument("--test-mail", action="store_true", help="send one test message to --mail-to and stop")
     a = ap.parse_args()
+    if a.test_mail and a.ntfy_file:
+        sys.exit(0 if send_ntfy(a.ntfy_file, "USAID, Rebuilt monitor: test",
+                                "Test of the nightly monitor's alert. If you see this, alerts reach you.") else 1)
     if a.test_mail:
         ok = send_mail(a.mail_to, "USAID, Rebuilt monitor: test message",
                        "This is a test of the nightly monitor's alert. If you can read it, alerts reach you.")
@@ -161,6 +178,9 @@ def main():
         os.makedirs(os.path.dirname(os.path.abspath(a.baseline)), exist_ok=True)
         json.dump({r["site"]: {k: r.get(k) for k in ("front", "about", "links", "bytes")} for r in rows}, open(a.baseline, "w"))
     print(f"{len(rows)} sites, {len(flagged)} flagged")
+    if flagged and a.ntfy_file:
+        send_ntfy(a.ntfy_file, f"USAID, Rebuilt: {len(flagged)} of {len(rows)} sites flagged",
+                  "\n".join(f"{r['site']}: " + "; ".join(r["flags"]) for r in flagged)[:3500])
     if flagged and a.mail_to:
         lines = [f"{r['site']}: " + "; ".join(r["flags"]) for r in flagged]
         send_mail(a.mail_to, f"USAID, Rebuilt: {len(flagged)} of {len(rows)} sites flagged",
