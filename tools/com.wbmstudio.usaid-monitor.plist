@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+  <key>Label</key><string>com.wbmstudio.usaid-monitor</string>
+  <key>UserName</key><string>mark</string>
+  <key>ProgramArguments</key><array>
+    <string>/opt/homebrew/bin/python3</string>
+    <string>/Users/mark/tmp/usaid-monitor/tools/monitor.py</string>
+    <string>--base</string><string>https://wayback-labs.sf.archive.org</string>
+    <string>--out</string><string>/Users/mark/tmp/usaid-monitor/latest.json</string>
+    <string>--baseline</string><string>/Users/mark/tmp/usaid-monitor/baseline.json</string>
+  </array>
+  <key>EnvironmentVariables</key><dict>
+    <key>HOME</key><string>/Users/mark</string>
+    <key>PATH</key><string>/opt/homebrew/bin:/usr/bin:/bin</string>
+  </dict>
+  <key>StartCalendarInterval</key><dict><key>Hour</key><integer>3</integer><key>Minute</key><integer>15</integer></dict>
+  <key>StandardOutPath</key><string>/Users/mark/logs/usaid-monitor.log</string>
+  <key>StandardErrorPath</key><string>/Users/mark/logs/usaid-monitor.log</string>
+</dict></plist>

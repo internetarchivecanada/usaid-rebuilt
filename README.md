@@ -20,3 +20,13 @@ After editing: `python3 tools/build.py`, commit, push, then on the studio `sudo 
   rebuilds and what each one searches is `SEARCH` in `tools/build.py`.
 - Adding a rebuild: add it to `GROUPS` and `SEARCH` in `tools/build.py` and to `GROUPS` in `shared/rebuilt_strip.py`,
   give its app a `/search.json`, then build, sync and deploy.
+
+
+## Nightly monitor and measurement scripts
+
+- `tools/monitor.py` checks all 63 sites every night at 03:15 on the studio (`com.wbmstudio.usaid-monitor`, plist in
+  `tools/`): front page, up to three of its own links, About page, the bar, and front-page size and link count against the
+  last clean night. Results: `~/tmp/usaid-monitor/latest.json`, log `~/logs/usaid-monitor.log`; exit status 1 when a site is
+  flagged. The baseline moves only after a night with no flags.
+- `tools/wb_play.py`, `tools/wb_play2.py`: play back Wayback captures of each address (`MODE=dec` or `MODE=explorer`).
+- `tools/report2.sql`, `tools/total2.sql`: per-site and deduplicated numbers in the `usaid_rebuilt` database.
