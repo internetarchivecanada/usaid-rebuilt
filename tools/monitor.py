@@ -25,6 +25,7 @@ import argparse
 import html.parser
 import json
 import os
+import subprocess
 import sys
 import time
 import urllib.error
@@ -119,13 +120,30 @@ def compare(r, old):
     return r
 
 
+def send_mail(to, subject, body):
+    """Hand a plain message to the local sendmail. Returns True when sendmail accepted it."""
+    msg = f"To: {to}\nFrom: usaid-monitor@wbm-studio170.local\nSubject: {subject}\n\n{body}\n"
+    try:
+        subprocess.run(["/usr/sbin/sendmail", "-t", "-i"], input=msg.encode(), check=True, timeout=60)
+        return True
+    except Exception as e:
+        print("could not send mail:", e, file=sys.stderr)
+        return False
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--base", default="https://wayback-labs.sf.archive.org")
     ap.add_argument("--out", required=True)
     ap.add_argument("--baseline", required=True)
     ap.add_argument("--pause", type=float, default=0.3)
+    ap.add_argument("--mail-to", help="send a message here when any site is flagged")
+    ap.add_argument("--test-mail", action="store_true", help="send one test message to --mail-to and stop")
     a = ap.parse_args()
+    if a.test_mail:
+        ok = send_mail(a.mail_to, "USAID, Rebuilt monitor: test message",
+                       "This is a test of the nightly monitor's alert. If you can read it, alerts reach you.")
+        sys.exit(0 if ok else 1)
     try:
         baseline = json.load(open(a.baseline))
     except Exception:
@@ -143,6 +161,10 @@ def main():
         os.makedirs(os.path.dirname(os.path.abspath(a.baseline)), exist_ok=True)
         json.dump({r["site"]: {k: r.get(k) for k in ("front", "about", "links", "bytes")} for r in rows}, open(a.baseline, "w"))
     print(f"{len(rows)} sites, {len(flagged)} flagged")
+    if flagged and a.mail_to:
+        lines = [f"{r['site']}: " + "; ".join(r["flags"]) for r in flagged]
+        send_mail(a.mail_to, f"USAID, Rebuilt: {len(flagged)} of {len(rows)} sites flagged",
+                  "The nightly check found:\n\n" + "\n".join(lines) + f"\n\nFull report: {os.path.abspath(a.out)} on the studio.")
     sys.exit(1 if flagged else 0)
 
 

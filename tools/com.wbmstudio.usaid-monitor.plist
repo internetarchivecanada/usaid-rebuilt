@@ -9,6 +9,7 @@
     <string>--base</string><string>https://wayback-labs.sf.archive.org</string>
     <string>--out</string><string>/Users/mark/tmp/usaid-monitor/latest.json</string>
     <string>--baseline</string><string>/Users/mark/tmp/usaid-monitor/baseline.json</string>
+    <string>--mail-to</string><string>mark@archive.org</string>
   </array>
   <key>EnvironmentVariables</key><dict>
     <key>HOME</key><string>/Users/mark</string>
