@@ -904,6 +904,9 @@ asks each rebuild for its matches. The rebuilds themselves were made from the
 Wayback Machine’s list of saved addresses for each site: we copied each saved page and file, checked that it was
 complete, and built the site from those copies.</p>
 
+<h2>Built on web archives</h2>
+<p>This site was built from web archives available through the Wayback Machine. Much of the archived material from U.S. government websites was collected as part of the <a href="https://eotarchive.org/">End of Term Web Archive</a>, a collaboration that has preserved federal government websites at the end of presidential administrations. The project&rsquo;s current partners are Archive Team, the Common Crawl Foundation, the Environmental Data &amp; Governance Initiative (EDGI), infoDOCKET / Gary Price, the Internet Archive, the Library Innovation Lab at Harvard Law School, Stanford University Libraries, the University of North Texas Libraries and Webrecorder. Earlier partners were the California Digital Library, George Washington University Libraries, the Library of Congress, the U.S. Government Publishing Office and the U.S. National Archives and Records Administration. Learn more at <a href="https://eotarchive.org/">eotarchive.org</a>.</p>
+
 <h2>Web archives</h2>
 <p>Web archives are welcome to capture this site. If your crawler has trouble capturing it, contact
 <a href="mailto:info@archive.org">info@archive.org</a>.</p>
