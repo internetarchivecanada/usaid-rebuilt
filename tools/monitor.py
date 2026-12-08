@@ -25,7 +25,6 @@ import argparse
 import html.parser
 import json
 import os
-import subprocess
 import sys
 import time
 import urllib.error
@@ -120,17 +119,6 @@ def compare(r, old):
     return r
 
 
-def send_mail(to, subject, body):
-    """Hand a plain message to the local sendmail. Returns True when sendmail accepted it."""
-    msg = f"To: {to}\nFrom: usaid-monitor@wbm-studio170.local\nSubject: {subject}\n\n{body}\n"
-    try:
-        subprocess.run(["/usr/sbin/sendmail", "-t", "-i"], input=msg.encode(), check=True, timeout=60)
-        return True
-    except Exception as e:
-        print("could not send mail:", e, file=sys.stderr)
-        return False
-
-
 def send_ntfy(topic_file, title, body):
     """Push a notification through ntfy.sh. The topic (a long random string) is read from a file on the studio."""
     try:
@@ -150,17 +138,12 @@ def main():
     ap.add_argument("--out", required=True)
     ap.add_argument("--baseline", required=True)
     ap.add_argument("--pause", type=float, default=0.3)
-    ap.add_argument("--mail-to", help="send a message here when any site is flagged")
     ap.add_argument("--ntfy-file", help="file holding the ntfy.sh topic; push there when any site is flagged")
-    ap.add_argument("--test-mail", action="store_true", help="send one test message to --mail-to and stop")
+    ap.add_argument("--test-ntfy", action="store_true", help="send one test push to the --ntfy-file topic and stop")
     a = ap.parse_args()
-    if a.test_mail and a.ntfy_file:
+    if a.test_ntfy:
         sys.exit(0 if send_ntfy(a.ntfy_file, "USAID, Rebuilt monitor: test",
                                 "Test of the nightly monitor's alert. If you see this, alerts reach you.") else 1)
-    if a.test_mail:
-        ok = send_mail(a.mail_to, "USAID, Rebuilt monitor: test message",
-                       "This is a test of the nightly monitor's alert. If you can read it, alerts reach you.")
-        sys.exit(0 if ok else 1)
     try:
         baseline = json.load(open(a.baseline))
     except Exception:
@@ -181,10 +164,6 @@ def main():
     if flagged and a.ntfy_file:
         send_ntfy(a.ntfy_file, f"USAID, Rebuilt: {len(flagged)} of {len(rows)} sites flagged",
                   "\n".join(f"{r['site']}: " + "; ".join(r["flags"]) for r in flagged)[:3500])
-    if flagged and a.mail_to:
-        lines = [f"{r['site']}: " + "; ".join(r["flags"]) for r in flagged]
-        send_mail(a.mail_to, f"USAID, Rebuilt: {len(flagged)} of {len(rows)} sites flagged",
-                  "The nightly check found:\n\n" + "\n".join(lines) + f"\n\nFull report: {os.path.abspath(a.out)} on the studio.")
     sys.exit(1 if flagged else 0)
 
 

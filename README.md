@@ -24,7 +24,7 @@ After editing: `python3 tools/build.py`, commit, push, then on the studio `sudo 
 
 ## Nightly monitor and measurement scripts
 
-- `tools/monitor.py` checks all 63 sites every night at 03:15 on the studio (`com.wbmstudio.usaid-monitor`, plist in
+- `tools/monitor.py` (alerts by ntfy push) checks all 63 sites every night at 03:15 on the studio (`com.wbmstudio.usaid-monitor`, plist in
   `tools/`): front page, up to three of its own links, About page, the bar, and front-page size and link count against the
   last clean night. Results: `~/tmp/usaid-monitor/latest.json`, log `~/logs/usaid-monitor.log`; exit status 1 when a site is
   flagged. The baseline moves only after a night with no flags.
