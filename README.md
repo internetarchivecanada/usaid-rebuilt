@@ -13,8 +13,8 @@ After editing: `python3 tools/build.py`, commit, push, then on the studio `sudo 
 
 - `shared/rebuilt_strip.py` is the "USAID, Rebuilt" bar shown at the top of every page of every rebuild (a link back
   here, a menu of all rebuilds, a link to the search). Each rebuild's repo carries an identical copy. Change it here,
-  run `python3 tools/sync_strip.py` (or `... check`), then commit and deploy each repo it changed. usaid-www runs the
-  usaid-archives app and has no copy of its own.
+  run `python3 tools/sync_strip.py` (or `... check`), then commit and deploy each repo it changed. usaid-www keeps
+  an untracked copy on the studio (see the note at the top of `tools/sync_strip.py`).
 - `public/search/` is the search across all rebuilds. `tools/search.js` asks each rebuild's `/search.json?q=` for its
   count and first five matches (NeglectedDiseases, a static site, is asked through its Pagefind index). The list of
   rebuilds and what each one searches is `SEARCH` in `tools/build.py`.

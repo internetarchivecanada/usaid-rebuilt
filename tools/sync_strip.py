@@ -4,7 +4,9 @@
     python3 tools/sync_strip.py check    # only say which copies differ
 
 The sibling repos are expected next to this one (../dec, ../ecd, ...). After a copy, commit and deploy each repo
-that changed. usaid-www runs the usaid-archives app, so it has no copy of its own.
+that changed. usaid-www has an untracked copy in /opt/services/usaid-www/app/ on the studio (its repo does not carry the
+app): copy the file there by hand and restart com.wbmstudio.usaid-www. The static sites (the usaid-three-sites ones, usaid-blog,
+usaid-stories) need a rebuild after the copy; the pmi, feedthefuture and neglecteddiseases builds read the copy on the studio.
 """
 
 import os
