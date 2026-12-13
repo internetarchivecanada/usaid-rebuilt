@@ -26,6 +26,12 @@ DESC = ""   # set after GROUPS, once the number of rebuilds is known
 LABS = "https://wayback-labs.sf.archive.org/"
 # Unique PDF addresses of the 63 sites (usaid-63-sites-counts.csv, 2026-12-08); the PDF search covers these.
 PDF_TOTAL = "414,420"
+# Counted in the Explorer database on 2026-12-13: PDFs of the rebuilt sites whose text is in the full-text index, and how many
+# of those the live-web check (Dec 6-7, 2026) found gone / could not settle.
+PDF_SEARCHABLE = "406,717"
+PDF_GONE = "309,287"
+PDF_UNSURE = "93,331"
+PDF_COUNT_DATE = "December 13, 2026"
 # Date of the last passing accessibility check (security-accessibility-checks.md); update after each re-run.
 A11Y_ISO, A11Y_TEXT = "2026-12-03", "December 3, 2026"
 B = "./"  # relative on index/about; the 404 page switches to SITE so it works at any depth
@@ -648,6 +654,7 @@ h2{font-size:26px;margin:0 0 4px}
 form.find{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 6px;max-width:760px}
 form.find label{flex:1 0 100%;font:600 15px system-ui,-apple-system,"Segoe UI",sans-serif}
 form.find input{flex:1;min-width:200px;font:17px system-ui,-apple-system,"Segoe UI",sans-serif;padding:10px 12px;border:1px solid var(--mut);border-radius:6px;background:var(--card);color:var(--ink)}
+.scopenote{font:14px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--mut);margin:8px 0 0}
 form.find .scope{flex:0 0 auto;align-self:center;font-weight:600}
 form.find select{flex:1 1 280px;font:16px system-ui,-apple-system,"Segoe UI",sans-serif;padding:10px 12px;border:1px solid var(--mut);border-radius:6px;background:var(--card);color:var(--ink);max-width:100%}
 form.find button{font:600 16px system-ui,-apple-system,"Segoe UI",sans-serif;padding:10px 18px;border:0;border-radius:6px;background:var(--bar);color:#fff;cursor:pointer}
@@ -766,7 +773,9 @@ def find_form(action, extra):
         f'<input id="q" name="q" type="search" autocomplete="off" placeholder="For example: Kenya malaria"{extra}><button>Search</button>'
         f'<label class="scope" for="scope">Look in</label>'
         f'<select id="scope" name="scope"><option value="">Pages, documents and PDFs on the rebuilt sites</option>'
-        f'<option value="pdf">Only inside the text of the {PDF_TOTAL} PDFs</option></select></form>'
+        f'<option value="pdf">Only inside the text of the {PDF_SEARCHABLE} PDFs</option></select></form>'
+        f'<p class="scopenote">Full-text search reaches inside {PDF_SEARCHABLE} unique PDFs of the {PDF_TOTAL} these sites hold or list (counted {PDF_COUNT_DATE}). '
+        f'{PDF_GONE} of them are no longer on the live web, and {PDF_UNSURE} could not be checked, mostly because the site refused the check (checked December 6–7, 2026).</p>'
         f'<script>(function(){{var f=document.getElementById("find"),s=document.getElementById("scope"),q=document.getElementById("q"),'
         f'u={json.dumps(inside)};function go(){{var w=q.value.trim();if(w)location.href=u+encodeURIComponent(w)}}'
         f'f.addEventListener("submit",function(e){{if(s.value==="pdf"){{e.preventDefault();go()}}}});'

@@ -56,6 +56,7 @@ h2{font-size:26px;margin:0 0 4px}
 form.find{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 6px;max-width:760px}
 form.find label{flex:1 0 100%;font:600 15px system-ui,-apple-system,"Segoe UI",sans-serif}
 form.find input{flex:1;min-width:200px;font:17px system-ui,-apple-system,"Segoe UI",sans-serif;padding:10px 12px;border:1px solid var(--mut);border-radius:6px;background:var(--card);color:var(--ink)}
+.scopenote{font:14px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--mut);margin:8px 0 0}
 form.find .scope{flex:0 0 auto;align-self:center;font-weight:600}
 form.find select{flex:1 1 280px;font:16px system-ui,-apple-system,"Segoe UI",sans-serif;padding:10px 12px;border:1px solid var(--mut);border-radius:6px;background:var(--card);color:var(--ink);max-width:100%}
 form.find button{font:600 16px system-ui,-apple-system,"Segoe UI",sans-serif;padding:10px 18px;border:0;border-radius:6px;background:var(--bar);color:#fff;cursor:pointer}
@@ -117,7 +118,7 @@ footer p{margin:0 0 4px}
 <div class="intro-short">
 <h1>USAID, Rebuilt</h1>
 <p class="lede">Sixty-three of USAID’s websites, document libraries and data dashboards, no longer online as they were (most taken offline or retired between 2023 and 2025, some replaced years earlier), rebuilt from the pages and files the Wayback Machine saved. <a href="./about.html">About these rebuilds</a>.</p>
-<div class="tools"><form class="find" id="find" action="search/" role="search"><label for="q">Search all sixty-three rebuilt sites at once</label><input id="q" name="q" type="search" autocomplete="off" placeholder="For example: Kenya malaria"><button>Search</button><label class="scope" for="scope">Look in</label><select id="scope" name="scope"><option value="">Pages, documents and PDFs on the rebuilt sites</option><option value="pdf">Only inside the text of the 414,420 PDFs</option></select></form><script>(function(){var f=document.getElementById("find"),s=document.getElementById("scope"),q=document.getElementById("q"),u="https://wayback-labs.sf.archive.org/usaid/inside?set=rebuilt&q=";function go(){var w=q.value.trim();if(w)location.href=u+encodeURIComponent(w)}f.addEventListener("submit",function(e){if(s.value==="pdf"){e.preventDefault();go()}});var p=new URLSearchParams(location.search);if(p.get("scope")==="pdf"){s.value="pdf";if(p.get("q"))go()}})();</script></div>
+<div class="tools"><form class="find" id="find" action="search/" role="search"><label for="q">Search all sixty-three rebuilt sites at once</label><input id="q" name="q" type="search" autocomplete="off" placeholder="For example: Kenya malaria"><button>Search</button><label class="scope" for="scope">Look in</label><select id="scope" name="scope"><option value="">Pages, documents and PDFs on the rebuilt sites</option><option value="pdf">Only inside the text of the 406,717 PDFs</option></select></form><p class="scopenote">Full-text search reaches inside 406,717 unique PDFs of the 414,420 these sites hold or list (counted December 13, 2026). 309,287 of them are no longer on the live web, and 93,331 could not be checked, mostly because the site refused the check (checked December 6–7, 2026).</p><script>(function(){var f=document.getElementById("find"),s=document.getElementById("scope"),q=document.getElementById("q"),u="https://wayback-labs.sf.archive.org/usaid/inside?set=rebuilt&q=";function go(){var w=q.value.trim();if(w)location.href=u+encodeURIComponent(w)}f.addEventListener("submit",function(e){if(s.value==="pdf"){e.preventDefault();go()}});var p=new URLSearchParams(location.search);if(p.get("scope")==="pdf"){s.value="pdf";if(p.get("q"))go()}})();</script></div>
 </div>
 <section class="frame" aria-labelledby="frame-h">
 <h2 id="frame-h">The public record, and the USAID Files</h2>
@@ -132,7 +133,7 @@ footer p{margin:0 0 4px}
 <p>Every page and file comes from the <a href="https://web.archive.org/">Wayback Machine</a> at the <a href="https://archive.org/">Internet Archive</a>.</p>
 <p>See also: <a href="https://wayback-labs.sf.archive.org/">other Wayback Machine Labs experiments</a>.</p>
 <p>Feedback? <a href="mailto:info@archive.org?subject=USAID%2C%20Rebuilt">Email us</a></p>
-<p>Last updated <time datetime="2026-12-12T18:19-08:00">December 12, 2026, 6:19 PM PST</time></p>
+<p>Last updated <time datetime="2026-12-13T11:15-08:00">December 13, 2026, 11:15 AM PST</time></p>
 <!-- explorer-checks:note -->
 <p class="explorer-checks-note" style="font-size:clamp(0.8333rem, 0.875em, 1rem);margin:1em 0 0">
   Meets WCAG 2.2 Level AA accessibility (and WCAG 2.1 AA and 2.0 AA), checked
