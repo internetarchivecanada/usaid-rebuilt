@@ -56,8 +56,10 @@ h2{font-size:26px;margin:0 0 4px}
 form.find{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 6px;max-width:760px}
 form.find label{flex:1 0 100%;font:600 15px system-ui,-apple-system,"Segoe UI",sans-serif}
 form.find input{flex:1;min-width:200px;font:17px system-ui,-apple-system,"Segoe UI",sans-serif;padding:10px 12px;border:1px solid var(--mut);border-radius:6px;background:var(--card);color:var(--ink)}
+form.find .scope{flex:0 0 auto;align-self:center;font-weight:600}
+form.find select{flex:1 1 280px;font:16px system-ui,-apple-system,"Segoe UI",sans-serif;padding:10px 12px;border:1px solid var(--mut);border-radius:6px;background:var(--card);color:var(--ink);max-width:100%}
 form.find button{font:600 16px system-ui,-apple-system,"Segoe UI",sans-serif;padding:10px 18px;border:0;border-radius:6px;background:var(--bar);color:#fff;cursor:pointer}
-form.find input:focus-visible,form.find button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+form.find input:focus-visible,form.find select:focus-visible,form.find button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
 .status{font:15px system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--mut);margin:14px 0 0;min-height:1.5em}
 .hit{border-top:1px solid var(--rule);margin-top:22px;padding-top:18px;max-width:860px}
 .hit h2{font-size:22px;margin:0 0 2px}
@@ -170,6 +172,9 @@ asks each rebuild for its matches. The rebuilds themselves were made from the
 Wayback Machine’s list of saved addresses for each site: we copied each saved page and file, checked that it was
 complete, and built the site from those copies.</p>
 
+<h2>Built on web archives</h2>
+<p>This site was built from web archives available through the Wayback Machine. Much of the archived material from U.S. government websites was collected as part of the <a href="https://eotarchive.org/">End of Term Web Archive</a>, a collaboration that has preserved federal government websites at the end of presidential administrations. The project&rsquo;s current partners are Archive Team, the Common Crawl Foundation, the Environmental Data &amp; Governance Initiative (EDGI), infoDOCKET / Gary Price, the Internet Archive, the Library Innovation Lab at Harvard Law School, Stanford University Libraries, the University of North Texas Libraries and Webrecorder. Earlier partners were the California Digital Library, George Washington University Libraries, the Library of Congress, the U.S. Government Publishing Office and the U.S. National Archives and Records Administration. Learn more at <a href="https://eotarchive.org/">eotarchive.org</a>.</p>
+
 <h2>Web archives</h2>
 <p>Web archives are welcome to capture this site. If your crawler has trouble capturing it, contact
 <a href="mailto:info@archive.org">info@archive.org</a>.</p>
@@ -188,7 +193,7 @@ the code.</p>
 <p>Every page and file comes from the <a href="https://web.archive.org/">Wayback Machine</a> at the <a href="https://archive.org/">Internet Archive</a>.</p>
 <p>See also: <a href="https://wayback-labs.sf.archive.org/">other Wayback Machine Labs experiments</a>.</p>
 <p>Feedback? <a href="mailto:info@archive.org?subject=USAID%2C%20Rebuilt">Email us</a></p>
-<p>Last updated <time datetime="2026-12-06T12:15-08:00">December 6, 2026, 12:15 PM PST</time></p>
+<p>Last updated <time datetime="2026-12-12T18:19-08:00">December 12, 2026, 6:19 PM PST</time></p>
 <!-- explorer-checks:note -->
 <p class="explorer-checks-note" style="font-size:clamp(0.8333rem, 0.875em, 1rem);margin:1em 0 0">
   Meets WCAG 2.2 Level AA accessibility (and WCAG 2.1 AA and 2.0 AA), checked
