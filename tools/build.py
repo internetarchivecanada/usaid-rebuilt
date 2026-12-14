@@ -28,9 +28,9 @@ LABS = "https://wayback-labs.sf.archive.org/"
 PDF_TOTAL = "414,420"
 # Counted in the Explorer database on 2026-12-13: PDFs of the rebuilt sites whose text is in the full-text index, and how many
 # of those the live-web check (Dec 6-7, 2026) found gone / could not settle.
-PDF_SEARCHABLE = "406,717"
-PDF_GONE = "309,287"
-PDF_UNSURE = "93,331"
+PDF_SEARCHABLE = "410,951"
+PDF_GONE = "310,654"
+PDF_UNSURE = "96,109"
 PDF_COUNT_DATE = "December 13, 2026"
 # Date of the last passing accessibility check (security-accessibility-checks.md); update after each re-run.
 A11Y_ISO, A11Y_TEXT = "2026-12-03", "December 3, 2026"
@@ -774,8 +774,8 @@ def find_form(action, extra):
         f'<label class="scope" for="scope">Look in</label>'
         f'<select id="scope" name="scope"><option value="">Pages, documents and PDFs on the rebuilt sites</option>'
         f'<option value="pdf">Only inside the text of the {PDF_SEARCHABLE} PDFs</option></select></form>'
-        f'<p class="scopenote">Full-text search reaches inside {PDF_SEARCHABLE} unique PDFs of the {PDF_TOTAL} these sites hold or list (counted {PDF_COUNT_DATE}). '
-        f'{PDF_GONE} of them are no longer on the live web, and {PDF_UNSURE} could not be checked, mostly because the site refused the check (checked December 6–7, 2026).</p>'
+        f'<p class="scopenote"><strong>Full-text search reaches inside {PDF_SEARCHABLE} unique PDFs of the {PDF_TOTAL} these sites hold or list (counted {PDF_COUNT_DATE}). '
+        f'{PDF_GONE} of them are no longer on the live web</strong>, and {PDF_UNSURE} could not be checked, mostly because the site refused the check (checked December 6–7, 2026).</p>'
         f'<script>(function(){{var f=document.getElementById("find"),s=document.getElementById("scope"),q=document.getElementById("q"),'
         f'u={json.dumps(inside)};function go(){{var w=q.value.trim();if(w)location.href=u+encodeURIComponent(w)}}'
         f'f.addEventListener("submit",function(e){{if(s.value==="pdf"){{e.preventDefault();go()}}}});'
