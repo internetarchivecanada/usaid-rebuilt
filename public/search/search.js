@@ -515,7 +515,36 @@ const SITES = [
   var input = document.getElementById("q");
   var status = document.getElementById("status");
   var out = document.getElementById("results");
-  var TIMEOUT = 25000;
+  var TIMEOUT = 30000;
+  // Each static index loads its own worker and files. Asking all of them at once left a visitor's browser unable to
+  // finish most of them in time, so only a few are asked at once.
+  var AT_ONCE = 6;
+  var waiting = [], busy = 0;
+
+  function next() {
+    while (busy < AT_ONCE && waiting.length) {
+      busy += 1;
+      waiting.shift()();
+    }
+  }
+  // Runs task(signal) when a place is free. Its time limit starts then, not while it waits its turn. A static search
+  // index gives no sign when it hangs, so the limit is kept here.
+  function queued(task) {
+    return new Promise(function (yes, no) {
+      waiting.push(function () {
+        var ctl = new AbortController(), timer;
+        var limit = new Promise(function (_, late) {
+          timer = setTimeout(function () { ctl.abort(); late(new Error("timeout")); }, TIMEOUT);
+        });
+        Promise.race([task(ctl.signal), limit]).then(yes, no).then(function () {
+          clearTimeout(timer);
+          busy -= 1;
+          next();
+        });
+      });
+      next();
+    });
+  }
 
   function el(tag, attrs, kids) {
     var n = document.createElement(tag);
@@ -549,8 +578,9 @@ const SITES = [
         return res.json();
       });
   }
-  function askPagefind(site, q) {
-    return import(site.pagefind).then(function (pf) {
+  function askPagefind(site, q, attempt) {
+    // A browser remembers a module that failed to load, so a second try asks under a new address.
+    return import(site.pagefind + (attempt ? "?retry=" + attempt : "")).then(function (pf) {
       return pf.search(q).then(function (s) {
         var hits = (s && s.results) || [];
         return Promise.all(hits.slice(0, 5).map(function (h) { return h.data(); })).then(function (top) {
@@ -590,8 +620,6 @@ const SITES = [
     status.textContent = "Searching " + SITES.length + " rebuilt sites…";
     var slots = SITES.map(function () { var d = el("div"); out.appendChild(d); return d; });
     var empty = [], failed = [], found = 0, done = 0;
-    var ctl = new AbortController();
-    var timer = setTimeout(function () { ctl.abort(); }, TIMEOUT);
 
     function finish() {
       done += 1;
@@ -599,7 +627,6 @@ const SITES = [
         status.textContent = "Searching… " + done + " of " + SITES.length + " rebuilt sites have answered.";
         return;
       }
-      clearTimeout(timer);
       status.textContent = found
         ? "Matches in " + found + " of " + SITES.length + " rebuilt sites. Each shows its first five."
         : "No matches in any of the " + SITES.length + " rebuilt sites.";
@@ -619,11 +646,17 @@ const SITES = [
       });
     }
 
+    function ask(site, attempt) {
+      return queued(function (signal) {
+        return site.pagefind ? askPagefind(site, q, attempt) : askJson(site, q, signal);
+      }).catch(function (e) {
+        if (attempt) throw e;
+        return ask(site, 1);
+      });
+    }
+
     SITES.forEach(function (site, i) {
-      var ask = site.pagefind ? askPagefind(site, q) : askJson(site, q, ctl.signal);
-      // A static search index gives no sign when it hangs, so it gets the same time limit by hand.
-      var limit = new Promise(function (_, no) { setTimeout(function () { no(new Error("timeout")); }, TIMEOUT); });
-      Promise.race([ask, limit]).then(function (r) {
+      ask(site, 0).then(function (r) {
         if (r && Array.isArray(r.results)) {
           r.results = r.results.filter(function (x) { return x && sitePath(x.url); });
         }

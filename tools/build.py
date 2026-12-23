@@ -673,12 +673,7 @@ form.find input:focus-visible,form.find select:focus-visible,form.find button:fo
 .none{border-top:1px solid var(--rule);margin-top:26px;padding-top:16px;max-width:860px;font:15px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--mut)}
 .none h2{font-size:17px;margin:0 0 4px;color:var(--ink)}
 .none ul{margin:0;padding-left:20px}
-.its{margin-top:10px !important;border-top:1px solid var(--rule) !important}.g{margin:10px 0 0}.g h2{font:700 14px system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--card);margin:0;padding:5px 10px;border-bottom:1px solid var(--rule)}
-ul.its{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(495px,1fr));gap:0 30px}
-li.it{display:flex;gap:15px;align-items:center;padding:6px 6px;border-bottom:1px solid var(--rule);font:21px/1.3 system-ui,-apple-system,"Segoe UI",sans-serif}
-li.it a.th{flex:none;line-height:0}li.it img{width:180px;height:95px;object-fit:cover;object-position:left top;border:1px solid var(--rule);border-radius:3px;background:var(--rule)}
-li.it .gl{font:700 16.5px system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--mut)}li.it a.nm{font-weight:600;font-size:22.5px;overflow-wrap:anywhere}li.it .ds{color:var(--ink)}li.it .sz{color:var(--mut);font-size:19.5px}li.it .badge-s{font-size:16px;padding:2px 9px}
-@media (max-width:1090px){ul.its{grid-template-columns:1fr}}@media (max-width:560px){li.it{flex-direction:column;align-items:flex-start;gap:6px;padding:12px 2px}}.wrap{max-width:1240px}header.bar .wrap{max-width:1240px}
+.wrap{max-width:1240px}header.bar .wrap{max-width:1240px}
 .intro-short{padding:14px 0 0;max-width:none}
 .intro-short h1{font-size:clamp(26px,3.5vw,32px);margin:0 0 4px}
 .intro-short .lede{font-size:19px;margin:0 0 4px}
@@ -701,6 +696,28 @@ table.sites td{vertical-align:middle}table.sites td:first-child{width:46%}table.
 table.sites tr:hover td{background:var(--card)}
 .badge-s{display:inline-block;margin-left:6px;background:var(--badge);color:var(--badgeink);font:600 11px system-ui,sans-serif;padding:1px 7px;border-radius:9px;vertical-align:1px}
 @media (max-width:760px){table.sites thead{display:none}table.sites,table.sites tbody,table.sites tr,table.sites td,table.sites th{display:block}table.sites tr{padding:8px 0;border-bottom:1px solid var(--rule)}table.sites td,table.sites th{border:0;padding:1px 10px}table.sites td:first-child{white-space:normal}table.sites tr.grp td{border-top:0;margin-top:10px}}
+.browse{margin:18px 0 0;font:15px/1.4 system-ui,-apple-system,"Segoe UI",sans-serif}
+.browse h2{font-size:22px;margin:0 0 10px}
+.pick{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:0 0 10px}
+.pick b{flex:0 0 100%;font-size:13px;letter-spacing:.05em;text-transform:uppercase;color:var(--mut)}
+.pick button{font:15px system-ui,-apple-system,"Segoe UI",sans-serif;padding:5px 11px;border:1px solid var(--mut);border-radius:16px;background:var(--card);color:var(--ink);cursor:pointer;min-height:32px}
+.pick button[aria-pressed="true"]{background:var(--bar);border-color:var(--bar);color:#fff;font-weight:600}
+.filter{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;margin:16px 0 0}
+.filter label{font-weight:600}
+.filter input{flex:0 1 340px;font:16px system-ui,sans-serif;padding:8px 10px;border:1px solid var(--mut);border-radius:6px;background:var(--card);color:var(--ink)}
+.filter p{margin:0;color:var(--mut)}
+.browse button:focus-visible,.browse input:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+ul.grid{grid-template-columns:repeat(auto-fill,minmax(285px,1fr));gap:10px;margin:14px 0 0}
+li.it{position:relative;display:flex;gap:11px;align-items:flex-start;padding:10px;background:var(--card);border:1px solid var(--rule);border-radius:6px;font:14px/1.35 system-ui,-apple-system,"Segoe UI",sans-serif}
+li.it[hidden]{display:none}
+li.it:hover{border-color:var(--acc)}
+li.it img{flex:none;width:76px;height:48px;object-fit:cover;object-position:left top;border:1px solid var(--rule);border-radius:3px;background:var(--rule)}
+li.it a{font-weight:600;font-size:16px;overflow-wrap:anywhere}
+li.it a::after{content:"";position:absolute;inset:0}
+li.it .ds{color:var(--ink);margin-top:2px}li.it .sz{color:var(--mut);margin-top:2px}
+.badge-s{font-size:12px}
+@media (max-width:600px){.tools form.find{flex:1 1 100%;min-width:0}form.find input{min-width:0}form.find select{flex:1 1 100%;min-width:0}
+.intro-short .lede{font-size:16px}.pick{flex-wrap:nowrap;overflow-x:auto;padding:3px}.pick b{flex:0 0 auto}.pick button{flex:none}.filter input{flex:1 1 100%}}
 footer{border-top:1px solid var(--rule);margin-top:44px;padding:18px 0 36px;color:var(--mut);font:14px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
 footer p{margin:0 0 4px}
 """
@@ -837,29 +854,82 @@ def search_js():
     return "const SITES = " + json.dumps(sites_for_search(), ensure_ascii=False, indent=1) + ";\n" + src
 
 
+# Front-page "browse by topic": which rebuilds belong to each. A rebuild may be in several.
+TOPICS = [
+    ("health", "Health", "neglecteddiseases pmi healthmarketlinks advancingnutrition healthpolicyplus k4health spring-nutrition aidsfree"),
+    ("food", "Food and farming", "feedthefuture agrilinks fsnnetwork advancingnutrition spring-nutrition"),
+    ("education", "Education", "edu-links allchildrenreading"),
+    ("environment", "Climate and environment", "climatelinks biodiversitylinks usaidgems ecd"),
+    ("water", "Water", "globalwaters"),
+    ("democracy", "Democracy and governance", "drglinks"),
+    ("economy", "Economy and trade", "marketlinks prosperafrica"),
+    ("gender", "Gender and children", "genderlinks childreninadversity"),
+    ("land", "Land, cities and resilience", "land-links urban-links resiliencelinks"),
+    ("partners", "Partnering and procurement", "workwithusaid partnerships procurement"),
+    ("evaluation", "Evaluations and data", "dec usaidlearninglab usaid-ddl usaid-results usaid-roadmaps usaid-idea"),
+]
+# Countries and regions with a mission website among the rebuilds (the rebuild's key, the name shown).
+PLACES = [
+    ("afghanistan", "Afghanistan"), ("albania", "Albania"), ("armenia", "Armenia"), ("belarus", "Belarus"),
+    ("brazil", "Brazil"), ("bulgaria", "Bulgaria"), ("centralasia", "Central Asia"), ("colombia", "Colombia"),
+    ("eastafrica", "East Africa"), ("georgia", "Georgia"), ("haiti", "Haiti"), ("indonesia", "Indonesia"),
+    ("kenya", "Kenya"), ("macedonia", "Macedonia"), ("moldova", "Moldova"), ("philippines", "Philippines"),
+    ("romania", "Romania"), ("russia", "Russia"), ("senegal", "Senegal"), ("sa", "Southern Africa"),
+    ("timor-leste", "Timor-Leste"), ("ukraine", "Ukraine"), ("vietnam", "Vietnam"),
+]
+
+FILTER_JS = """<script>(function(){
+var box=document.getElementById("browse"),f=document.getElementById("filter"),n=document.getElementById("shown"),
+more=document.getElementById("more"),cards=[].slice.call(document.querySelectorAll("li.it")),
+buttons=[].slice.call(box.querySelectorAll("button[data-pick]")),picked=null;
+function show(){var w=f.value.trim().toLowerCase().split(/\\s+/),keys=picked?picked.getAttribute("data-pick").split(" "):null,c=0;
+cards.forEach(function(li){var t=li.textContent.toLowerCase(),ok=(!keys||keys.indexOf(li.getAttribute("data-key"))>-1)&&w.every(function(x){return t.indexOf(x)>-1});
+li.hidden=!ok;if(ok)c++});
+n.textContent="Showing "+c+" of "+cards.length+" rebuilt sites";
+var term=picked?picked.textContent:f.value.trim();more.hidden=!term;
+if(term){more.firstChild.href="search/?q="+encodeURIComponent(term);more.firstChild.textContent="Search inside all sites for \u201c"+term+"\u201d"}}
+buttons.forEach(function(b){b.addEventListener("click",function(){var on=picked!==b;
+buttons.forEach(function(x){x.setAttribute("aria-pressed","false")});picked=on?b:null;if(on)b.setAttribute("aria-pressed","true");show()})});
+f.addEventListener("input",show);box.hidden=false;show()})();</script>"""
+
+
 def index():
-    lis = []
+    cards = []
     for gid, gt, gd, items in GROUPS:
         for name, title, desc, badge in items:
             label, short, size = SHORT[name]
             b = f' <span class="badge-s">{html.escape(badge)}</span>' if badge else ""
-            lis.append(
-                f'<li class="it"><a class="th" href="{LABS}{name}/" tabindex="-1" aria-hidden="true"><img src="{B}covers/{name}.jpg" alt="" width="180" height="95" loading="lazy"></a>'
-                f'<div>{"" if gid == "websites" else f'<div class="gl">{html.escape(gt)}</div>'}<a class="nm" href="{LABS}{name}/" title="{html.escape(title)}">{html.escape(label)}</a>{b}'
+            cards.append(
+                f'<li class="it" data-key="{name}"><img src="{B}covers/small/{name}.jpg" alt="" width="76" height="48" loading="lazy">'
+                f'<div><a href="{LABS}{name}/" title="{html.escape(title)}">{html.escape(label)}</a>{b}'
                 f'<div class="ds">{html.escape(short)}</div><div class="sz">{html.escape(size)}</div></div></li>'
             )
+
+    def chips(heading, rows):
+        return f'<div class="pick" role="group" aria-label="{heading}"><b>{heading}</b>' + "".join(
+            f'<button type="button" aria-pressed="false" data-pick="{keys}">{html.escape(label)}</button>' for label, keys in rows
+        ) + "</div>"
+
     body = f"""<div class="intro-short">
 <h1>{html.escape(TITLE)}</h1>
 <p class="lede">{html.escape(DESC)} <a href="{B}about.html">About these rebuilds</a>.</p>
 <div class="tools">{find_form("search/", "")}</div>
 </div>
-<section class="frame" aria-labelledby="frame-h">
+<div class="browse" id="browse" hidden>
+<h2>Browse by topic or country</h2>
+{chips("Topic", [(label, keys) for _, label, keys in TOPICS])}
+{chips("Country or region", [(label, key) for key, label in PLACES])}
+<div class="filter"><label for="filter">Filter the sites</label><input id="filter" type="search" autocomplete="off" placeholder="For example: nutrition">
+<p id="shown" role="status"></p><p id="more" hidden><a href="search/">Search inside all sites</a></p></div>
+</div>
+<ul class="grid" aria-label="The rebuilt sites">{"".join(cards)}</ul>
+<section class="frame" aria-labelledby="frame-h" style="margin-top:32px">
 <h2 id="frame-h">The public record, and the USAID Files</h2>
 <p>As of December 5, 2026, the home page of usaid.gov is titled “USAID Files.” It offers two downloadable batches of internal USAID documents, Batch 1 (248 files, a 1.1 GB ZIP) and Batch 2 (211 files, a 67 MB ZIP), published, the page says, in the interest of transparency and accountability. Many of the listed titles concern the agency’s work on information integrity and resilience.</p>
 <p>Those files are one selection of documents. The public record of USAID’s work is much larger: decades of websites, evaluations, environmental reviews, open data, project sites, blogs and stories, produced on behalf of the American people by the agency and by the partners, contractors, researchers and communities who carried out its work. That record belongs to the public, and the public can only use it if it can still be found, read, searched and cited.</p>
 <p>These rebuilds put that record back within reach. Each one shows a site as the Wayback Machine saved it, with the capture dates stated on the page, so that anyone can see what USAID and its partners told the public and when. They sit alongside the USAID Files rather than in place of them.</p>
 </section>
-<ul class="its" aria-label="The rebuilt sites">{"".join(lis)}</ul>"""
+{FILTER_JS}"""
     return page(TITLE, body, DESC, "home", "")
 
 

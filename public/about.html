@@ -75,12 +75,7 @@ form.find input:focus-visible,form.find select:focus-visible,form.find button:fo
 .none{border-top:1px solid var(--rule);margin-top:26px;padding-top:16px;max-width:860px;font:15px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--mut)}
 .none h2{font-size:17px;margin:0 0 4px;color:var(--ink)}
 .none ul{margin:0;padding-left:20px}
-.its{margin-top:10px !important;border-top:1px solid var(--rule) !important}.g{margin:10px 0 0}.g h2{font:700 14px system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--card);margin:0;padding:5px 10px;border-bottom:1px solid var(--rule)}
-ul.its{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(495px,1fr));gap:0 30px}
-li.it{display:flex;gap:15px;align-items:center;padding:6px 6px;border-bottom:1px solid var(--rule);font:21px/1.3 system-ui,-apple-system,"Segoe UI",sans-serif}
-li.it a.th{flex:none;line-height:0}li.it img{width:180px;height:95px;object-fit:cover;object-position:left top;border:1px solid var(--rule);border-radius:3px;background:var(--rule)}
-li.it .gl{font:700 16.5px system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--mut)}li.it a.nm{font-weight:600;font-size:22.5px;overflow-wrap:anywhere}li.it .ds{color:var(--ink)}li.it .sz{color:var(--mut);font-size:19.5px}li.it .badge-s{font-size:16px;padding:2px 9px}
-@media (max-width:1090px){ul.its{grid-template-columns:1fr}}@media (max-width:560px){li.it{flex-direction:column;align-items:flex-start;gap:6px;padding:12px 2px}}.wrap{max-width:1240px}header.bar .wrap{max-width:1240px}
+.wrap{max-width:1240px}header.bar .wrap{max-width:1240px}
 .intro-short{padding:14px 0 0;max-width:none}
 .intro-short h1{font-size:clamp(26px,3.5vw,32px);margin:0 0 4px}
 .intro-short .lede{font-size:19px;margin:0 0 4px}
@@ -103,6 +98,28 @@ table.sites td{vertical-align:middle}table.sites td:first-child{width:46%}table.
 table.sites tr:hover td{background:var(--card)}
 .badge-s{display:inline-block;margin-left:6px;background:var(--badge);color:var(--badgeink);font:600 11px system-ui,sans-serif;padding:1px 7px;border-radius:9px;vertical-align:1px}
 @media (max-width:760px){table.sites thead{display:none}table.sites,table.sites tbody,table.sites tr,table.sites td,table.sites th{display:block}table.sites tr{padding:8px 0;border-bottom:1px solid var(--rule)}table.sites td,table.sites th{border:0;padding:1px 10px}table.sites td:first-child{white-space:normal}table.sites tr.grp td{border-top:0;margin-top:10px}}
+.browse{margin:18px 0 0;font:15px/1.4 system-ui,-apple-system,"Segoe UI",sans-serif}
+.browse h2{font-size:22px;margin:0 0 10px}
+.pick{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:0 0 10px}
+.pick b{flex:0 0 100%;font-size:13px;letter-spacing:.05em;text-transform:uppercase;color:var(--mut)}
+.pick button{font:15px system-ui,-apple-system,"Segoe UI",sans-serif;padding:5px 11px;border:1px solid var(--mut);border-radius:16px;background:var(--card);color:var(--ink);cursor:pointer;min-height:32px}
+.pick button[aria-pressed="true"]{background:var(--bar);border-color:var(--bar);color:#fff;font-weight:600}
+.filter{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;margin:16px 0 0}
+.filter label{font-weight:600}
+.filter input{flex:0 1 340px;font:16px system-ui,sans-serif;padding:8px 10px;border:1px solid var(--mut);border-radius:6px;background:var(--card);color:var(--ink)}
+.filter p{margin:0;color:var(--mut)}
+.browse button:focus-visible,.browse input:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+ul.grid{grid-template-columns:repeat(auto-fill,minmax(285px,1fr));gap:10px;margin:14px 0 0}
+li.it{position:relative;display:flex;gap:11px;align-items:flex-start;padding:10px;background:var(--card);border:1px solid var(--rule);border-radius:6px;font:14px/1.35 system-ui,-apple-system,"Segoe UI",sans-serif}
+li.it[hidden]{display:none}
+li.it:hover{border-color:var(--acc)}
+li.it img{flex:none;width:76px;height:48px;object-fit:cover;object-position:left top;border:1px solid var(--rule);border-radius:3px;background:var(--rule)}
+li.it a{font-weight:600;font-size:16px;overflow-wrap:anywhere}
+li.it a::after{content:"";position:absolute;inset:0}
+li.it .ds{color:var(--ink);margin-top:2px}li.it .sz{color:var(--mut);margin-top:2px}
+.badge-s{font-size:12px}
+@media (max-width:600px){.tools form.find{flex:1 1 100%;min-width:0}form.find input{min-width:0}form.find select{flex:1 1 100%;min-width:0}
+.intro-short .lede{font-size:16px}.pick{flex-wrap:nowrap;overflow-x:auto;padding:3px}.pick b{flex:0 0 auto}.pick button{flex:none}.filter input{flex:1 1 100%}}
 footer{border-top:1px solid var(--rule);margin-top:44px;padding:18px 0 36px;color:var(--mut);font:14px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
 footer p{margin:0 0 4px}
 </style>
@@ -194,7 +211,7 @@ the code.</p>
 <p>Every page and file comes from the <a href="https://web.archive.org/">Wayback Machine</a> at the <a href="https://archive.org/">Internet Archive</a>.</p>
 <p>See also: <a href="https://wayback-labs.sf.archive.org/">other Wayback Machine Labs experiments</a>.</p>
 <p>Feedback? <a href="mailto:info@archive.org?subject=USAID%2C%20Rebuilt">Email us</a></p>
-<p>Last updated <time datetime="2026-12-13T19:22-08:00">December 13, 2026, 7:22 PM PST</time></p>
+<p>Last updated <time datetime="2026-12-23T11:53-08:00">December 23, 2026, 11:53 AM PST</time></p>
 <!-- explorer-checks:note -->
 <p class="explorer-checks-note" style="font-size:clamp(0.8333rem, 0.875em, 1rem);margin:1em 0 0">
   Meets WCAG 2.2 Level AA accessibility (and WCAG 2.1 AA and 2.0 AA), checked
