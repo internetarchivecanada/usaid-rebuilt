@@ -24,15 +24,15 @@ SITE = "https://wayback-labs.sf.archive.org/usaid-rebuilt/"
 TITLE = "USAID, Rebuilt"
 DESC = ""   # set after GROUPS, once the number of rebuilds is known
 LABS = "https://wayback-labs.sf.archive.org/"
-# Unique PDF addresses of the 63 sites (usaid-63-sites-counts.csv, 2026-12-08); the PDF search covers these.
-# Egypt, El Salvador and Nepal were added after that count: their PDFs are not in these figures.
-PDF_TOTAL = "414,420"
+# Unique PDF addresses of the 66 sites: usaid-63-sites-counts.csv (2026-12-08) gave 414,420; Egypt, El Salvador and Nepal
+# added 300 on 2026-12-24 (their hostnames no longer resolve, so all 300 count as gone).
+PDF_TOTAL = "414,720"
 # Counted in the Explorer database on 2026-12-13: PDFs of the rebuilt sites whose text is in the full-text index, and how many
 # of those the live-web check (Dec 6-7, 2026) found gone / could not settle.
-PDF_SEARCHABLE = "410,951"
-PDF_GONE = "310,654"
+PDF_SEARCHABLE = "411,247"
+PDF_GONE = "310,950"
 PDF_UNSURE = "96,109"
-PDF_COUNT_DATE = "December 13, 2026"
+PDF_COUNT_DATE = "December 24, 2026"
 # Date of the last passing accessibility check (security-accessibility-checks.md); update after each re-run.
 A11Y_ISO, A11Y_TEXT = "2026-12-03", "December 3, 2026"
 B = "./"  # relative on index/about; the 404 page switches to SITE so it works at any depth
@@ -816,8 +816,8 @@ def find_form(action, extra):
         f'<label class="scope" for="scope">Look in</label>'
         f'<select id="scope" name="scope"><option value="">Pages, documents and PDFs on the rebuilt sites</option>'
         f'<option value="pdf">Only inside the text of the {PDF_SEARCHABLE} PDFs</option></select></form>'
-        f'<p class="scopenote"><strong>Full-text search reaches inside {PDF_SEARCHABLE} unique PDFs of the {PDF_TOTAL} that 63 of these sites hold or list (counted {PDF_COUNT_DATE}). '
-        f'{PDF_GONE} of them are no longer on the live web</strong>, and {PDF_UNSURE} could not be checked, mostly because the site refused the check (checked December 6–7, 2026).</p>'
+        f'<p class="scopenote"><strong>Full-text search reaches inside {PDF_SEARCHABLE} unique PDFs of the {PDF_TOTAL} that 66 of these sites hold or list (counted {PDF_COUNT_DATE}). '
+        f'{PDF_GONE} of them are no longer on the live web</strong>, and {PDF_UNSURE} could not be checked, mostly because the site refused the check (checked December 6–7, 2026; Egypt, El Salvador and Nepal December 24).</p>'
         f'<script>(function(){{var f=document.getElementById("find"),s=document.getElementById("scope"),q=document.getElementById("q"),'
         f'u={json.dumps(inside)};function go(){{var w=q.value.trim();if(w)location.href=u+encodeURIComponent(w)}}'
         f'f.addEventListener("submit",function(e){{if(s.value==="pdf"){{e.preventDefault();go()}}}});'
