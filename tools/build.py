@@ -25,6 +25,7 @@ TITLE = "USAID, Rebuilt"
 DESC = ""   # set after GROUPS, once the number of rebuilds is known
 LABS = "https://wayback-labs.sf.archive.org/"
 # Unique PDF addresses of the 63 sites (usaid-63-sites-counts.csv, 2026-12-08); the PDF search covers these.
+# Egypt, El Salvador and Nepal were added after that count: their PDFs are not in these figures.
 PDF_TOTAL = "414,420"
 # Counted in the Explorer database on 2026-12-13: PDFs of the rebuilt sites whose text is in the full-text index, and how many
 # of those the live-web check (Dec 6-7, 2026) found gone / could not settle.
@@ -36,7 +37,7 @@ PDF_COUNT_DATE = "December 13, 2026"
 A11Y_ISO, A11Y_TEXT = "2026-12-03", "December 3, 2026"
 B = "./"  # relative on index/about; the 404 page switches to SITE so it works at any depth
 MAIL = "mailto:info@archive.org?subject=USAID%2C%20Rebuilt"
-NUMBER = ["zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve", "thirteen", "fourteen", "fifteen", "sixteen", "seventeen", "eighteen", "nineteen", "twenty", "twenty-one", "twenty-two", "twenty-three", "twenty-four", "twenty-five", "twenty-six", "twenty-seven", "twenty-eight", "twenty-nine", "thirty", "thirty-one", "thirty-two", "thirty-three", "thirty-four", "thirty-five", "thirty-six", "thirty-seven", "thirty-eight", "thirty-nine", "forty", "forty-one", "forty-two", "forty-three", "forty-four", "forty-five", "forty-six", "forty-seven", "forty-eight", "forty-nine", "fifty", "fifty-one", "fifty-two", "fifty-three", "fifty-four", "fifty-five", "fifty-six", "fifty-seven", "fifty-eight", "fifty-nine", "sixty", "sixty-one", "sixty-two", "sixty-three"]
+NUMBER = ["zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve", "thirteen", "fourteen", "fifteen", "sixteen", "seventeen", "eighteen", "nineteen", "twenty", "twenty-one", "twenty-two", "twenty-three", "twenty-four", "twenty-five", "twenty-six", "twenty-seven", "twenty-eight", "twenty-nine", "thirty", "thirty-one", "thirty-two", "thirty-three", "thirty-four", "thirty-five", "thirty-six", "thirty-seven", "thirty-eight", "thirty-nine", "forty", "forty-one", "forty-two", "forty-three", "forty-four", "forty-five", "forty-six", "forty-seven", "forty-eight", "forty-nine", "fifty", "fifty-one", "fifty-two", "fifty-three", "fifty-four", "fifty-five", "fifty-six", "fifty-seven", "fifty-eight", "fifty-nine", "sixty", "sixty-one", "sixty-two", "sixty-three", "sixty-four", "sixty-five", "sixty-six"]
 
 # Each rebuild's own tile text on the Wayback Labs page (waybacklabs tiles/<name>.menu, November 30, 2026).
 GROUPS = [
@@ -401,6 +402,24 @@ GROUPS = [
                 "macedonia.usaid.gov, the website of the USAID mission in Macedonia, with many reports as PDF files, as the Wayback Machine last saved it (from October 6, 2013 the Wayback Machine holds, at its home page, only a maintenance notice from USAID): 1,007 pages.",
                 "",
             ),
+            (
+                "egypt",
+                "USAID/Egypt, Rebuilt",
+                "egypt.usaid.gov, the website of the USAID mission in Egypt, as the Wayback Machine saved it in 2011–2013 (its captures from October 26, 2013 show the address forwarding to usaid.gov): 224 pages and 75 documents.",
+                "",
+            ),
+            (
+                "elsalvador",
+                "USAID/El Salvador, Rebuilt",
+                "elsalvador.usaid.gov, the website of the USAID mission in El Salvador, in Spanish and English, as the Wayback Machine saved it up to July 2013 (its captures from March 30, 2014 show the address forwarding to usaid.gov): 3,139 pages and 113 documents.",
+                "",
+            ),
+            (
+                "nepal",
+                "USAID/Nepal, Rebuilt",
+                "nepal.usaid.gov, the website of the USAID mission in Nepal, as the Wayback Machine saved it up to December 2012 (its captures from February 13, 2013 show the address forwarding to usaid.gov): 753 pages and 245 documents.",
+                "",
+            ),
         ],
     ),
     (
@@ -510,6 +529,9 @@ SEARCH = {
     "vietnam": ("USAID/Vietnam", "the text of its pages", "_archive/search/?q={q}", "pagefind"),
     "eastafrica": ("USAID/East Africa", "the text of its pages", "_archive/search/?q={q}", "pagefind"),
     "macedonia": ("USAID/Macedonia", "the text of its pages", "_archive/search/?q={q}", "pagefind"),
+    "egypt": ("USAID/Egypt", "the text of its pages", "_archive/search/?q={q}", "pagefind"),
+    "elsalvador": ("USAID/El Salvador", "the text of its pages", "_archive/search/?q={q}", "pagefind"),
+    "nepal": ("USAID/Nepal", "the text of its pages", "_archive/search/?q={q}", "pagefind"),
     "healthpolicyplus": ("Health Policy Plus", "the text of its pages", "_archive/search/?q={q}", "pagefind"),
     "k4health": ("K4Health", "the text of its pages", "_archive/search/?q={q}", "pagefind"),
     "spring-nutrition": ("SPRING", "the text of its pages", "_archive/search/?q={q}", "pagefind"),
@@ -591,6 +613,9 @@ SHORT = {
     "vietnam": ("USAID/Vietnam", "The USAID mission’s website", "1,666 pages"),
     "eastafrica": ("USAID/East Africa", "The USAID mission’s website with reports as PDF files", "842 pages"),
     "macedonia": ("USAID/Macedonia", "The USAID mission’s website with many reports as PDF files", "1,007 pages"),
+    "egypt": ("USAID/Egypt", "The USAID mission’s website", "224 pages"),
+    "elsalvador": ("USAID/El Salvador", "The USAID mission’s website in Spanish and English", "3,139 pages"),
+    "nepal": ("USAID/Nepal", "The USAID mission’s website", "753 pages"),
     "healthpolicyplus": ("Health Policy Plus", "Health policy project publications and news", "463 pages"),
     "k4health": ("K4Health", "Health knowledge toolkits, blog and resources", "13,345 pages"),
     "spring-nutrition": ("SPRING", "Nutrition project archive: publications and countries", "3,621 pages"),
@@ -791,7 +816,7 @@ def find_form(action, extra):
         f'<label class="scope" for="scope">Look in</label>'
         f'<select id="scope" name="scope"><option value="">Pages, documents and PDFs on the rebuilt sites</option>'
         f'<option value="pdf">Only inside the text of the {PDF_SEARCHABLE} PDFs</option></select></form>'
-        f'<p class="scopenote"><strong>Full-text search reaches inside {PDF_SEARCHABLE} unique PDFs of the {PDF_TOTAL} these sites hold or list (counted {PDF_COUNT_DATE}). '
+        f'<p class="scopenote"><strong>Full-text search reaches inside {PDF_SEARCHABLE} unique PDFs of the {PDF_TOTAL} that 63 of these sites hold or list (counted {PDF_COUNT_DATE}). '
         f'{PDF_GONE} of them are no longer on the live web</strong>, and {PDF_UNSURE} could not be checked, mostly because the site refused the check (checked December 6–7, 2026).</p>'
         f'<script>(function(){{var f=document.getElementById("find"),s=document.getElementById("scope"),q=document.getElementById("q"),'
         f'u={json.dumps(inside)};function go(){{var w=q.value.trim();if(w)location.href=u+encodeURIComponent(w)}}'
@@ -872,8 +897,8 @@ TOPICS = [
 PLACES = [
     ("afghanistan", "Afghanistan"), ("albania", "Albania"), ("armenia", "Armenia"), ("belarus", "Belarus"),
     ("brazil", "Brazil"), ("bulgaria", "Bulgaria"), ("centralasia", "Central Asia"), ("colombia", "Colombia"),
-    ("eastafrica", "East Africa"), ("georgia", "Georgia"), ("haiti", "Haiti"), ("indonesia", "Indonesia"),
-    ("kenya", "Kenya"), ("macedonia", "Macedonia"), ("moldova", "Moldova"), ("philippines", "Philippines"),
+    ("eastafrica", "East Africa"), ("egypt", "Egypt"), ("elsalvador", "El Salvador"), ("georgia", "Georgia"), ("haiti", "Haiti"), ("indonesia", "Indonesia"),
+    ("kenya", "Kenya"), ("macedonia", "Macedonia"), ("moldova", "Moldova"), ("nepal", "Nepal"), ("philippines", "Philippines"),
     ("romania", "Romania"), ("russia", "Russia"), ("senegal", "Senegal"), ("sa", "Southern Africa"),
     ("timor-leste", "Timor-Leste"), ("ukraine", "Ukraine"), ("vietnam", "Vietnam"),
 ]

@@ -448,6 +448,30 @@ const SITES = [
   "pagefind": "/macedonia/pagefind/pagefind.js"
  },
  {
+  "key": "egypt",
+  "name": "USAID/Egypt",
+  "what": "the text of its pages",
+  "home": "/egypt/",
+  "own": "/egypt/_archive/search/?q={q}",
+  "pagefind": "/egypt/pagefind/pagefind.js"
+ },
+ {
+  "key": "elsalvador",
+  "name": "USAID/El Salvador",
+  "what": "the text of its pages",
+  "home": "/elsalvador/",
+  "own": "/elsalvador/_archive/search/?q={q}",
+  "pagefind": "/elsalvador/pagefind/pagefind.js"
+ },
+ {
+  "key": "nepal",
+  "name": "USAID/Nepal",
+  "what": "the text of its pages",
+  "home": "/nepal/",
+  "own": "/nepal/_archive/search/?q={q}",
+  "pagefind": "/nepal/pagefind/pagefind.js"
+ },
+ {
   "key": "dec",
   "name": "Document library (Development Experience Clearinghouse)",
   "what": "document titles and document IDs",
