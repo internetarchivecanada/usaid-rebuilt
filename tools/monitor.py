@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Nightly health check of all 63 USAID rebuilds.
+"""Nightly health check of every USAID rebuild.
 
 For every site in shared/rebuilt_strip.py it fetches, from the public address:
-  1. the front page      /<site>/            must answer 200 and carry the bar with the 63-site menu (it lists "Senegal"),
+  1. the front page      /<site>/            must answer 200 and carry the bar with the site menu (it lists "Senegal"),
   2. its own links       up to 3 internal links found on the front page (one per distinct first path part),
                          each must answer 200,
   3. the About page      /<site>/about/      must answer 200 (a few sites have none; the baseline remembers that).
@@ -10,7 +10,7 @@ It also measures the front page: bytes and number of internal links.
 
 A site is flagged when, compared with the stored baseline (the last run that had no flags):
   - the front page, a followed link or the About page changed from 200 to anything else,
-  - the bar is missing, or is an older one without the 63-site menu,
+  - the bar is missing, or is an older one without the site menu,
   - the front page lost more than 40% of its internal links or bytes.
 
 Output: a JSON report (--out), one line per site on stdout, and exit status 1 when any site is flagged.
@@ -19,7 +19,7 @@ The baseline (--baseline) is rewritten only by a run with no flags, so a bad nig
     python3 tools/monitor.py --base https://wayback-labs.sf.archive.org --out /tmp/monitor.json \
         --baseline ~/tmp/usaid-monitor/baseline.json
 
-Needs only the Python standard library. Checks are one at a time with a short pause, about 63 x 6 requests.
+Needs only the Python standard library. Checks are one at a time with a short pause, up to 6 requests a site.
 """
 import argparse
 import html.parser
