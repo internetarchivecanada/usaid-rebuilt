@@ -24,15 +24,15 @@ SITE = "https://wayback-labs.sf.archive.org/usaid-rebuilt/"
 TITLE = "USAID, Rebuilt"
 DESC = ""   # set after GROUPS, once the number of rebuilds is known
 LABS = "https://wayback-labs.sf.archive.org/"
-# Unique PDF addresses of the 66 sites: usaid-63-sites-counts.csv (2026-12-08) gave 414,420; Egypt, El Salvador and Nepal
-# added 300 on 2026-12-24 (their hostnames no longer resolve, so all 300 count as gone).
-PDF_TOTAL = "414,720"
-# Counted in the Explorer database on 2026-12-13: PDFs of the rebuilt sites whose text is in the full-text index, and how many
-# of those the live-web check (Dec 6-7, 2026) found gone / could not settle.
-PDF_SEARCHABLE = "411,247"
-PDF_GONE = "310,950"
-PDF_UNSURE = "96,109"
-PDF_COUNT_DATE = "December 24, 2026"
+# Counted in the Explorer database on 2026-12-25 (table pdf_live: unique PDF addresses the sites hold or list; those with a
+# pdf_text row are searchable). PDF_SITES is how many rebuilt sites the count covers: recount before changing it.
+PDF_SITES = "86"
+PDF_TOTAL = "422,985"
+# Gone and unsure are of the searchable ones. Live-web check: Dec 6-7; Egypt, El Salvador, Nepal Dec 24; the 20 newest of the 86 Dec 25.
+PDF_SEARCHABLE = "417,946"
+PDF_GONE = "312,313"
+PDF_UNSURE = "99,053"
+PDF_COUNT_DATE = "December 25, 2026"
 # Date of the last passing accessibility check (security-accessibility-checks.md); update after each re-run.
 A11Y_ISO, A11Y_TEXT = "2026-12-03", "December 3, 2026"
 B = "./"  # relative on index/about; the 404 page switches to SITE so it works at any depth
@@ -975,8 +975,8 @@ def find_form(action, extra):
     return (
         f'<form class="find" id="find" action="{action}" role="search"><label for="q">Search all {n_sites()} rebuilt sites at once</label>'
         f'<input id="q" name="q" type="search" autocomplete="off" placeholder="For example: Kenya malaria"{extra}><span class="tipwrap"><button aria-describedby="pdf-tip">Search</button>'
-        f'<span class="tip" role="tooltip" id="pdf-tip">Full-text search reaches inside {PDF_SEARCHABLE} unique PDFs of the {PDF_TOTAL} that 66 of these sites hold or list (counted {PDF_COUNT_DATE}). '
-        f'{PDF_GONE} of them are no longer on the live web, and {PDF_UNSURE} could not be checked, mostly because the site refused the check (checked December 6–7, 2026; Egypt, El Salvador and Nepal December 24).</span></span>'
+        f'<span class="tip" role="tooltip" id="pdf-tip">Full-text search reaches inside {PDF_SEARCHABLE} unique PDFs of the {PDF_TOTAL} that {PDF_SITES} of these sites hold or list (counted {PDF_COUNT_DATE}). '
+        f'{PDF_GONE} of them are no longer on the live web, and {PDF_UNSURE} could not be checked, mostly because the site refused the check (checked December 6–7, 2026; Egypt, El Salvador and Nepal December 24; PDFs added with the 20 newest sites December 25).</span></span>'
         f'<label class="scope" for="scope">Look in</label>'
         f'<select id="scope" name="scope"><option value="">Pages, documents and PDFs on the rebuilt sites</option>'
         f'<option value="pdf">Only inside the text of the {PDF_SEARCHABLE} PDFs</option></select></form>'
