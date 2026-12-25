@@ -26,12 +26,12 @@ DESC = ""   # set after GROUPS, once the number of rebuilds is known
 LABS = "https://wayback-labs.sf.archive.org/"
 # Counted in the Explorer database on 2026-12-25 (table pdf_live: unique PDF addresses the sites hold or list; those with a
 # pdf_text row are searchable). PDF_SITES is how many rebuilt sites the count covers: recount before changing it.
-PDF_SITES = "106"
-PDF_TOTAL = "425,631"
-# Gone and unsure are of the searchable ones. Live-web check: Dec 6-7; Egypt, El Salvador, Nepal Dec 24; the 40 newest of the 106 Dec 25.
-PDF_SEARCHABLE = "420,336"
-PDF_GONE = "313,435"
-PDF_UNSURE = "99,538"
+PDF_SITES = "136"
+PDF_TOTAL = "426,561"
+# Gone and unsure are of the searchable ones. Live-web check: Dec 6-7; Egypt, El Salvador, Nepal Dec 24; the 70 newest of the 136 Dec 25.
+PDF_SEARCHABLE = "421,029"
+PDF_GONE = "313,462"
+PDF_UNSURE = "99,780"
 PDF_COUNT_DATE = "December 25, 2026"
 # Date of the last passing accessibility check (security-accessibility-checks.md); update after each re-run.
 A11Y_ISO, A11Y_TEXT = "2026-12-03", "December 3, 2026"
@@ -1376,7 +1376,7 @@ def find_form(action, extra):
         f'<form class="find" id="find" action="{action}" role="search"><label for="q">Search all {n_sites()} rebuilt sites at once</label>'
         f'<input id="q" name="q" type="search" autocomplete="off" placeholder="For example: Kenya malaria"{extra}><span class="tipwrap"><button aria-describedby="pdf-tip">Search</button>'
         f'<span class="tip" role="tooltip" id="pdf-tip">Full-text search reaches inside {PDF_SEARCHABLE} unique PDFs of the {PDF_TOTAL} that {PDF_SITES} of these sites hold or list (counted {PDF_COUNT_DATE}). '
-        f'{PDF_GONE} of them are no longer on the live web, and {PDF_UNSURE} could not be checked, mostly because the site refused the check (checked December 6–7, 2026; Egypt, El Salvador and Nepal December 24; PDFs added with the 40 newest sites December 25).</span></span>'
+        f'{PDF_GONE} of them are no longer on the live web, and {PDF_UNSURE} could not be checked, mostly because the site refused the check (checked December 6–7, 2026; Egypt, El Salvador and Nepal December 24; PDFs added with the 70 newest sites December 25).</span></span>'
         f'<label class="scope" for="scope">Look in</label>'
         f'<select id="scope" name="scope"><option value="">Pages, documents and PDFs on the rebuilt sites</option>'
         f'<option value="pdf">Only inside the text of the {PDF_SEARCHABLE} PDFs</option></select></form>'
