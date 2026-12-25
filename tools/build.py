@@ -37,7 +37,7 @@ PDF_COUNT_DATE = "December 25, 2026"
 A11Y_ISO, A11Y_TEXT = "2026-12-03", "December 3, 2026"
 B = "./"  # relative on index/about; the 404 page switches to SITE so it works at any depth
 MAIL = "mailto:info@archive.org?subject=USAID%2C%20Rebuilt"
-NUMBER = ["zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve", "thirteen", "fourteen", "fifteen", "sixteen", "seventeen", "eighteen", "nineteen", "twenty", "twenty-one", "twenty-two", "twenty-three", "twenty-four", "twenty-five", "twenty-six", "twenty-seven", "twenty-eight", "twenty-nine", "thirty", "thirty-one", "thirty-two", "thirty-three", "thirty-four", "thirty-five", "thirty-six", "thirty-seven", "thirty-eight", "thirty-nine", "forty", "forty-one", "forty-two", "forty-three", "forty-four", "forty-five", "forty-six", "forty-seven", "forty-eight", "forty-nine", "fifty", "fifty-one", "fifty-two", "fifty-three", "fifty-four", "fifty-five", "fifty-six", "fifty-seven", "fifty-eight", "fifty-nine", "sixty", "sixty-one", "sixty-two", "sixty-three", "sixty-four", "sixty-five", "sixty-six", "sixty-seven", "sixty-eight", "sixty-nine", "seventy", "seventy-one", "seventy-two", "seventy-three", "seventy-four", "seventy-five", "seventy-six", "seventy-seven", "seventy-eight", "seventy-nine", "eighty", "eighty-one", "eighty-two", "eighty-three", "eighty-four", "eighty-five", "eighty-six"]
+NUMBER = ["zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve", "thirteen", "fourteen", "fifteen", "sixteen", "seventeen", "eighteen", "nineteen", "twenty", "twenty-one", "twenty-two", "twenty-three", "twenty-four", "twenty-five", "twenty-six", "twenty-seven", "twenty-eight", "twenty-nine", "thirty", "thirty-one", "thirty-two", "thirty-three", "thirty-four", "thirty-five", "thirty-six", "thirty-seven", "thirty-eight", "thirty-nine", "forty", "forty-one", "forty-two", "forty-three", "forty-four", "forty-five", "forty-six", "forty-seven", "forty-eight", "forty-nine", "fifty", "fifty-one", "fifty-two", "fifty-three", "fifty-four", "fifty-five", "fifty-six", "fifty-seven", "fifty-eight", "fifty-nine", "sixty", "sixty-one", "sixty-two", "sixty-three", "sixty-four", "sixty-five", "sixty-six", "sixty-seven", "sixty-eight", "sixty-nine", "seventy", "seventy-one", "seventy-two", "seventy-three", "seventy-four", "seventy-five", "seventy-six", "seventy-seven", "seventy-eight", "seventy-nine", "eighty", "eighty-one", "eighty-two", "eighty-three", "eighty-four", "eighty-five", "eighty-six", "eighty-seven", "eighty-eight", "eighty-nine", "ninety", "ninety-one", "ninety-two", "ninety-three", "ninety-four", "ninety-five", "ninety-six", "ninety-seven", "ninety-eight", "ninety-nine", "one hundred", "one hundred one", "one hundred two", "one hundred three", "one hundred four", "one hundred five", "one hundred six"]
 
 # Each rebuild's own tile text on the Wayback Labs page (waybacklabs tiles/<name>.menu, November 30, 2026).
 GROUPS = [
@@ -347,6 +347,54 @@ GROUPS = [
                 "rtachesn.org, the website of the Research Technical Assistance Center, from copies captured before January 1, 2026 (the home page copy of January 6, 2026 is a betting page): 409 pages.",
                 "",
             ),
+            (
+                "satradehub",
+                "Southern Africa Trade Hub, Rebuilt",
+                "satradehub.org, the website of the Southern Africa Trade Hub, from copies captured before January 1, 2022 (copies of the home page from April 2022 are an empty page and then another site): 1,414 pages.",
+                "",
+            ),
+            (
+                "policyproject",
+                "The POLICY Project, Rebuilt",
+                "policyproject.com, the website of the POLICY Project, from copies captured before January 1, 2025 (the home page copy of February 7, 2026 is an expired-registration notice): 1,120 pages.",
+                "",
+            ),
+            (
+                "eatradehub",
+                "East Africa Trade and Investment Hub, Rebuilt",
+                "eatradehub.org, the website of the USAID East Africa Trade and Investment Hub, from copies captured before June 1, 2023 (the home page copy of June 13, 2023 is an online loans page): 1,732 pages.",
+                "",
+            ),
+            (
+                "ehproject",
+                "Environmental Health Project, Rebuilt",
+                "ehproject.org, the website of Environmental Health at USAID, from copies captured before November 1, 2022 (from December 2022 the home page copies are of another site, a health blog): 349 pages.",
+                "",
+            ),
+            (
+                "usaidlandtenure",
+                "Land Tenure and Property Rights Portal, Rebuilt",
+                "usaidlandtenure.net, USAID’s Land Tenure and Property Rights Portal, from copies captured before January 1, 2017 (copies from 2019 on are placeholder and betting pages): 941 pages.",
+                "",
+            ),
+            (
+                "actntdswest",
+                "Act to End NTDs | West, Rebuilt",
+                "actntdswest.org, the website of USAID’s Act to End Neglected Tropical Diseases | West program, from copies captured before January 1, 2026 (the home page copy of August 18, 2026 is an online casino page): 221 pages.",
+                "",
+            ),
+            (
+                "c-changeprogram",
+                "C-Change, Rebuilt",
+                "c-changeprogram.org, the website of the C-Change (Communication for Change) program, from copies captured before January 1, 2020 (the home page copy of January 19, 2022 carries inserted cryptocurrency trading links): 462 pages.",
+                "",
+            ),
+            (
+                "qaproject",
+                "Quality Assurance Project, Rebuilt",
+                "qaproject.org, the website of the Quality Assurance Project, from copies captured before January 1, 2016 (the home page copy of March 21, 2016 is a page in Japanese about nightclub jobs): 326 pages.",
+                "",
+            ),
         ],
     ),
     (
@@ -511,6 +559,78 @@ GROUPS = [
                 "",
             ),
             (
+                "mongolia",
+                "USAID/Mongolia, Rebuilt",
+                "mongolia.usaid.gov, the website of the USAID mission in Mongolia, as the Wayback Machine saved it up to 2013, from copies captured before January 1, 2014: 218 pages.",
+                "",
+            ),
+            (
+                "nicaragua",
+                "USAID/Nicaragua, Rebuilt",
+                "nicaragua.usaid.gov, the website of the USAID mission in Nicaragua, as the Wayback Machine saved it up to 2013, from copies captured before January 1, 2014: 222 pages.",
+                "",
+            ),
+            (
+                "iraq",
+                "USAID/Iraq, Rebuilt",
+                "iraq.usaid.gov, the website of the USAID mission in Iraq, as the Wayback Machine saved it up to 2013, from copies captured before January 1, 2014: 380 pages.",
+                "",
+            ),
+            (
+                "paraguay",
+                "USAID/Paraguay, Rebuilt",
+                "paraguay.usaid.gov, the website of the USAID mission in Paraguay, as the Wayback Machine saved it up to 2013, from copies captured before January 1, 2014: 616 pages.",
+                "",
+            ),
+            (
+                "ecuador",
+                "USAID/Ecuador, Rebuilt",
+                "ecuador.usaid.gov, the website of the USAID mission in Ecuador, as the Wayback Machine saved it up to 2013, from copies captured before January 1, 2014: 484 pages.",
+                "",
+            ),
+            (
+                "nigeria",
+                "USAID/Nigeria, Rebuilt",
+                "nigeria.usaid.gov, the website of the USAID mission in Nigeria, as the Wayback Machine saved it up to 2013, from copies captured before January 1, 2014: 351 pages.",
+                "",
+            ),
+            (
+                "serbia",
+                "USAID/Serbia and Montenegro, Rebuilt",
+                "serbia.usaid.gov, the website of the USAID mission in Serbia and Montenegro, from copies captured before January 1, 2014: 994 pages.",
+                "",
+            ),
+            (
+                "cambodia",
+                "USAID/Cambodia, Rebuilt",
+                "cambodia.usaid.gov, the website of the USAID mission in Cambodia, as the Wayback Machine saved it up to 2013, from copies captured before January 1, 2014: 280 pages.",
+                "",
+            ),
+            (
+                "liberia",
+                "USAID/Liberia, Rebuilt",
+                "liberia.usaid.gov, the website of the USAID mission in Liberia, as the Wayback Machine saved it up to 2013, from copies captured before January 1, 2014: 320 pages.",
+                "",
+            ),
+            (
+                "azerbaijan",
+                "USAID/Azerbaijan, Rebuilt",
+                "azerbaijan.usaid.gov, the website of the USAID mission in Azerbaijan, as the Wayback Machine saved it up to 2013, from copies captured before January 1, 2014: 172 pages.",
+                "",
+            ),
+            (
+                "jordan",
+                "USAID/Jordan, Rebuilt",
+                "jordan.usaid.gov, the website of the USAID mission in Jordan, as the Wayback Machine saved it up to 2012, from copies captured before January 1, 2014: 592 pages.",
+                "",
+            ),
+            (
+                "jamaica",
+                "USAID/Jamaica, Rebuilt",
+                "jamaica.usaid.gov, the website of the USAID mission in Jamaica, as the Wayback Machine saved it up to 2010, from copies captured before January 1, 2014: 236 pages.",
+                "",
+            ),
+            (
                 "frontiers",
                 "Frontiers in Development, Rebuilt",
                 "frontiers.usaid.gov, USAID’s Frontiers in Development website, from copies captured before September 1, 2012 (later copies at this address include many main USAID website pages): 69 pages.",
@@ -672,6 +792,26 @@ SEARCH = {
     "postabortioncare": ("Postabortion Care", "the text of its pages", "_archive/search/?q={q}", "pagefind"),
     "africairs": ("Africa Indoor Residual Spraying", "the text of its pages", "_archive/search/?q={q}", "pagefind"),
     "rtachesn": ("Research Technical Assistance Center", "the text of its pages", "_archive/search/?q={q}", "pagefind"),
+    "mongolia": ("USAID/Mongolia", "the text of its pages", "_archive/search/?q={q}", "pagefind"),
+    "nicaragua": ("USAID/Nicaragua", "the text of its pages", "_archive/search/?q={q}", "pagefind"),
+    "iraq": ("USAID/Iraq", "the text of its pages", "_archive/search/?q={q}", "pagefind"),
+    "paraguay": ("USAID/Paraguay", "the text of its pages", "_archive/search/?q={q}", "pagefind"),
+    "ecuador": ("USAID/Ecuador", "the text of its pages", "_archive/search/?q={q}", "pagefind"),
+    "nigeria": ("USAID/Nigeria", "the text of its pages", "_archive/search/?q={q}", "pagefind"),
+    "serbia": ("USAID/Serbia and Montenegro", "the text of its pages", "_archive/search/?q={q}", "pagefind"),
+    "cambodia": ("USAID/Cambodia", "the text of its pages", "_archive/search/?q={q}", "pagefind"),
+    "liberia": ("USAID/Liberia", "the text of its pages", "_archive/search/?q={q}", "pagefind"),
+    "azerbaijan": ("USAID/Azerbaijan", "the text of its pages", "_archive/search/?q={q}", "pagefind"),
+    "jordan": ("USAID/Jordan", "the text of its pages", "_archive/search/?q={q}", "pagefind"),
+    "jamaica": ("USAID/Jamaica", "the text of its pages", "_archive/search/?q={q}", "pagefind"),
+    "satradehub": ("Southern Africa Trade Hub", "the text of its pages", "_archive/search/?q={q}", "pagefind"),
+    "policyproject": ("The POLICY Project", "the text of its pages", "_archive/search/?q={q}", "pagefind"),
+    "eatradehub": ("East Africa Trade and Investment Hub", "the text of its pages", "_archive/search/?q={q}", "pagefind"),
+    "ehproject": ("Environmental Health Project", "the text of its pages", "_archive/search/?q={q}", "pagefind"),
+    "usaidlandtenure": ("Land Tenure and Property Rights Portal", "the text of its pages", "_archive/search/?q={q}", "pagefind"),
+    "actntdswest": ("Act to End NTDs | West", "the text of its pages", "_archive/search/?q={q}", "pagefind"),
+    "c-changeprogram": ("C-Change", "the text of its pages", "_archive/search/?q={q}", "pagefind"),
+    "qaproject": ("Quality Assurance Project", "the text of its pages", "_archive/search/?q={q}", "pagefind"),
     "healthpolicyplus": ("Health Policy Plus", "the text of its pages", "_archive/search/?q={q}", "pagefind"),
     "k4health": ("K4Health", "the text of its pages", "_archive/search/?q={q}", "pagefind"),
     "spring-nutrition": ("SPRING", "the text of its pages", "_archive/search/?q={q}", "pagefind"),
@@ -776,6 +916,26 @@ SHORT = {
     "postabortioncare": ("Postabortion Care", "Resource website on postabortion care", "120 pages"),
     "africairs": ("Africa Indoor Residual Spraying", "Malaria vector control project", "304 pages"),
     "rtachesn": ("Research Technical Assistance Center", "Research support for USAID", "409 pages"),
+    "mongolia": ("USAID/Mongolia", "The USAID mission’s website", "218 pages"),
+    "nicaragua": ("USAID/Nicaragua", "The USAID mission’s website", "222 pages"),
+    "iraq": ("USAID/Iraq", "The USAID mission’s website", "380 pages"),
+    "paraguay": ("USAID/Paraguay", "The USAID mission’s website", "616 pages"),
+    "ecuador": ("USAID/Ecuador", "The USAID mission’s website", "484 pages"),
+    "nigeria": ("USAID/Nigeria", "The USAID mission’s website", "351 pages"),
+    "serbia": ("USAID/Serbia and Montenegro", "The USAID mission’s website", "994 pages"),
+    "cambodia": ("USAID/Cambodia", "The USAID mission’s website", "280 pages"),
+    "liberia": ("USAID/Liberia", "The USAID mission’s website", "320 pages"),
+    "azerbaijan": ("USAID/Azerbaijan", "The USAID mission’s website", "172 pages"),
+    "jordan": ("USAID/Jordan", "The USAID mission’s website", "592 pages"),
+    "jamaica": ("USAID/Jamaica", "The USAID mission’s website", "236 pages"),
+    "satradehub": ("Southern Africa Trade Hub", "USAID trade and investment hub", "1,414 pages"),
+    "policyproject": ("The POLICY Project", "Population, HIV and health policy", "1,120 pages"),
+    "eatradehub": ("East Africa Trade and Investment Hub", "USAID trade and investment hub", "1,732 pages"),
+    "ehproject": ("Environmental Health Project", "Environmental Health at USAID", "349 pages"),
+    "usaidlandtenure": ("Land Tenure and Property Rights Portal", "Land tenure and property rights", "941 pages"),
+    "actntdswest": ("Act to End NTDs | West", "Neglected tropical diseases program", "221 pages"),
+    "c-changeprogram": ("C-Change", "Communication for behavior change", "462 pages"),
+    "qaproject": ("Quality Assurance Project", "Health care quality", "326 pages"),
     "healthpolicyplus": ("Health Policy Plus", "Health policy project publications and news", "463 pages"),
     "k4health": ("K4Health", "Health knowledge toolkits, blog and resources", "13,345 pages"),
     "spring-nutrition": ("SPRING", "Nutrition project archive: publications and countries", "3,621 pages"),
@@ -1047,26 +1207,21 @@ def search_js():
 
 # Front-page "browse by topic": which rebuilds belong to each. A rebuild may be in several.
 TOPICS = [
-    ("health", "Health", "neglecteddiseases pmi healthmarketlinks advancingnutrition healthpolicyplus k4health spring-nutrition aidsfree mcsprogram advancingpartners hciproject e2aproject phrplus postabortioncare africairs"),
+    ("health", "Health", "neglecteddiseases pmi healthmarketlinks advancingnutrition healthpolicyplus k4health spring-nutrition aidsfree mcsprogram advancingpartners hciproject e2aproject phrplus postabortioncare africairs policyproject ehproject actntdswest c-changeprogram qaproject"),
     ("food", "Food and farming", "feedthefuture agrilinks fsnnetwork advancingnutrition spring-nutrition nutritioninnovationlab"),
     ("education", "Education", "edu-links allchildrenreading"),
     ("environment", "Climate and environment", "climatelinks biodiversitylinks usaidgems ecd rmportal frameweb encapafrica leafasia usaidrdw"),
     ("water", "Water", "globalwaters"),
     ("democracy", "Democracy and governance", "drglinks"),
-    ("economy", "Economy and trade", "marketlinks prosperafrica egateg microlinks"),
+    ("economy", "Economy and trade", "marketlinks prosperafrica egateg microlinks satradehub eatradehub"),
     ("gender", "Gender and children", "genderlinks childreninadversity igwg"),
-    ("land", "Land, cities and resilience", "land-links urban-links resiliencelinks"),
+    ("land", "Land, cities and resilience", "land-links urban-links resiliencelinks usaidlandtenure"),
     ("partners", "Partnering and procurement", "workwithusaid partnerships procurement"),
     ("evaluation", "Evaluations and data", "dec usaidlearninglab usaid-ddl usaid-results usaid-roadmaps usaid-idea rtachesn"),
 ]
 # Countries and regions with a mission website among the rebuilds (the rebuild's key, the name shown).
 PLACES = [
-    ("afghanistan", "Afghanistan"), ("albania", "Albania"), ("armenia", "Armenia"), ("belarus", "Belarus"),
-    ("brazil", "Brazil"), ("bulgaria", "Bulgaria"), ("centralasia", "Central Asia"), ("colombia", "Colombia"),
-    ("eastafrica", "East Africa"), ("egypt", "Egypt"), ("elsalvador", "El Salvador"), ("ethiopia", "Ethiopia"), ("georgia", "Georgia"), ("haiti", "Haiti"), ("indonesia", "Indonesia"),
-    ("kenya", "Kenya"), ("macedonia", "Macedonia"), ("moldova", "Moldova"), ("nepal", "Nepal"), ("philippines", "Philippines"),
-    ("romania", "Romania"), ("russia", "Russia"), ("senegal", "Senegal"), ("sa", "Southern Africa"),
-    ("timor-leste", "Timor-Leste"), ("ukraine", "Ukraine"), ("vietnam", "Vietnam"),
+    ("afghanistan", "Afghanistan"), ("albania", "Albania"), ("armenia", "Armenia"), ("azerbaijan", "Azerbaijan"), ("belarus", "Belarus"), ("brazil", "Brazil"), ("bulgaria", "Bulgaria"), ("cambodia", "Cambodia"), ("centralasia", "Central Asia"), ("colombia", "Colombia"), ("eastafrica", "East Africa"), ("ecuador", "Ecuador"), ("egypt", "Egypt"), ("elsalvador", "El Salvador"), ("ethiopia", "Ethiopia"), ("georgia", "Georgia"), ("haiti", "Haiti"), ("indonesia", "Indonesia"), ("iraq", "Iraq"), ("jamaica", "Jamaica"), ("jordan", "Jordan"), ("kenya", "Kenya"), ("liberia", "Liberia"), ("macedonia", "Macedonia"), ("moldova", "Moldova"), ("mongolia", "Mongolia"), ("nepal", "Nepal"), ("nicaragua", "Nicaragua"), ("nigeria", "Nigeria"), ("paraguay", "Paraguay"), ("philippines", "Philippines"), ("romania", "Romania"), ("russia", "Russia"), ("senegal", "Senegal"), ("serbia", "Serbia and Montenegro"), ("sa", "Southern Africa"), ("timor-leste", "Timor-Leste"), ("ukraine", "Ukraine"), ("vietnam", "Vietnam"),
 ]
 
 FILTER_JS = """<script>(function(){

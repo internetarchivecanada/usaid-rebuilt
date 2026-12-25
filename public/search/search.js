@@ -384,6 +384,70 @@ const SITES = [
   "pagefind": "/rtachesn/pagefind/pagefind.js"
  },
  {
+  "key": "satradehub",
+  "name": "Southern Africa Trade Hub",
+  "what": "the text of its pages",
+  "home": "/satradehub/",
+  "own": "/satradehub/_archive/search/?q={q}",
+  "pagefind": "/satradehub/pagefind/pagefind.js"
+ },
+ {
+  "key": "policyproject",
+  "name": "The POLICY Project",
+  "what": "the text of its pages",
+  "home": "/policyproject/",
+  "own": "/policyproject/_archive/search/?q={q}",
+  "pagefind": "/policyproject/pagefind/pagefind.js"
+ },
+ {
+  "key": "eatradehub",
+  "name": "East Africa Trade and Investment Hub",
+  "what": "the text of its pages",
+  "home": "/eatradehub/",
+  "own": "/eatradehub/_archive/search/?q={q}",
+  "pagefind": "/eatradehub/pagefind/pagefind.js"
+ },
+ {
+  "key": "ehproject",
+  "name": "Environmental Health Project",
+  "what": "the text of its pages",
+  "home": "/ehproject/",
+  "own": "/ehproject/_archive/search/?q={q}",
+  "pagefind": "/ehproject/pagefind/pagefind.js"
+ },
+ {
+  "key": "usaidlandtenure",
+  "name": "Land Tenure and Property Rights Portal",
+  "what": "the text of its pages",
+  "home": "/usaidlandtenure/",
+  "own": "/usaidlandtenure/_archive/search/?q={q}",
+  "pagefind": "/usaidlandtenure/pagefind/pagefind.js"
+ },
+ {
+  "key": "actntdswest",
+  "name": "Act to End NTDs | West",
+  "what": "the text of its pages",
+  "home": "/actntdswest/",
+  "own": "/actntdswest/_archive/search/?q={q}",
+  "pagefind": "/actntdswest/pagefind/pagefind.js"
+ },
+ {
+  "key": "c-changeprogram",
+  "name": "C-Change",
+  "what": "the text of its pages",
+  "home": "/c-changeprogram/",
+  "own": "/c-changeprogram/_archive/search/?q={q}",
+  "pagefind": "/c-changeprogram/pagefind/pagefind.js"
+ },
+ {
+  "key": "qaproject",
+  "name": "Quality Assurance Project",
+  "what": "the text of its pages",
+  "home": "/qaproject/",
+  "own": "/qaproject/_archive/search/?q={q}",
+  "pagefind": "/qaproject/pagefind/pagefind.js"
+ },
+ {
   "key": "albania",
   "name": "USAID/Albania",
   "what": "the text of its pages",
@@ -590,6 +654,102 @@ const SITES = [
   "home": "/ethiopia/",
   "own": "/ethiopia/_archive/search/?q={q}",
   "pagefind": "/ethiopia/pagefind/pagefind.js"
+ },
+ {
+  "key": "mongolia",
+  "name": "USAID/Mongolia",
+  "what": "the text of its pages",
+  "home": "/mongolia/",
+  "own": "/mongolia/_archive/search/?q={q}",
+  "pagefind": "/mongolia/pagefind/pagefind.js"
+ },
+ {
+  "key": "nicaragua",
+  "name": "USAID/Nicaragua",
+  "what": "the text of its pages",
+  "home": "/nicaragua/",
+  "own": "/nicaragua/_archive/search/?q={q}",
+  "pagefind": "/nicaragua/pagefind/pagefind.js"
+ },
+ {
+  "key": "iraq",
+  "name": "USAID/Iraq",
+  "what": "the text of its pages",
+  "home": "/iraq/",
+  "own": "/iraq/_archive/search/?q={q}",
+  "pagefind": "/iraq/pagefind/pagefind.js"
+ },
+ {
+  "key": "paraguay",
+  "name": "USAID/Paraguay",
+  "what": "the text of its pages",
+  "home": "/paraguay/",
+  "own": "/paraguay/_archive/search/?q={q}",
+  "pagefind": "/paraguay/pagefind/pagefind.js"
+ },
+ {
+  "key": "ecuador",
+  "name": "USAID/Ecuador",
+  "what": "the text of its pages",
+  "home": "/ecuador/",
+  "own": "/ecuador/_archive/search/?q={q}",
+  "pagefind": "/ecuador/pagefind/pagefind.js"
+ },
+ {
+  "key": "nigeria",
+  "name": "USAID/Nigeria",
+  "what": "the text of its pages",
+  "home": "/nigeria/",
+  "own": "/nigeria/_archive/search/?q={q}",
+  "pagefind": "/nigeria/pagefind/pagefind.js"
+ },
+ {
+  "key": "serbia",
+  "name": "USAID/Serbia and Montenegro",
+  "what": "the text of its pages",
+  "home": "/serbia/",
+  "own": "/serbia/_archive/search/?q={q}",
+  "pagefind": "/serbia/pagefind/pagefind.js"
+ },
+ {
+  "key": "cambodia",
+  "name": "USAID/Cambodia",
+  "what": "the text of its pages",
+  "home": "/cambodia/",
+  "own": "/cambodia/_archive/search/?q={q}",
+  "pagefind": "/cambodia/pagefind/pagefind.js"
+ },
+ {
+  "key": "liberia",
+  "name": "USAID/Liberia",
+  "what": "the text of its pages",
+  "home": "/liberia/",
+  "own": "/liberia/_archive/search/?q={q}",
+  "pagefind": "/liberia/pagefind/pagefind.js"
+ },
+ {
+  "key": "azerbaijan",
+  "name": "USAID/Azerbaijan",
+  "what": "the text of its pages",
+  "home": "/azerbaijan/",
+  "own": "/azerbaijan/_archive/search/?q={q}",
+  "pagefind": "/azerbaijan/pagefind/pagefind.js"
+ },
+ {
+  "key": "jordan",
+  "name": "USAID/Jordan",
+  "what": "the text of its pages",
+  "home": "/jordan/",
+  "own": "/jordan/_archive/search/?q={q}",
+  "pagefind": "/jordan/pagefind/pagefind.js"
+ },
+ {
+  "key": "jamaica",
+  "name": "USAID/Jamaica",
+  "what": "the text of its pages",
+  "home": "/jamaica/",
+  "own": "/jamaica/_archive/search/?q={q}",
+  "pagefind": "/jamaica/pagefind/pagefind.js"
  },
  {
   "key": "frontiers",
