@@ -37,7 +37,7 @@ PDF_COUNT_DATE = "December 24, 2026"
 A11Y_ISO, A11Y_TEXT = "2026-12-03", "December 3, 2026"
 B = "./"  # relative on index/about; the 404 page switches to SITE so it works at any depth
 MAIL = "mailto:info@archive.org?subject=USAID%2C%20Rebuilt"
-NUMBER = ["zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve", "thirteen", "fourteen", "fifteen", "sixteen", "seventeen", "eighteen", "nineteen", "twenty", "twenty-one", "twenty-two", "twenty-three", "twenty-four", "twenty-five", "twenty-six", "twenty-seven", "twenty-eight", "twenty-nine", "thirty", "thirty-one", "thirty-two", "thirty-three", "thirty-four", "thirty-five", "thirty-six", "thirty-seven", "thirty-eight", "thirty-nine", "forty", "forty-one", "forty-two", "forty-three", "forty-four", "forty-five", "forty-six", "forty-seven", "forty-eight", "forty-nine", "fifty", "fifty-one", "fifty-two", "fifty-three", "fifty-four", "fifty-five", "fifty-six", "fifty-seven", "fifty-eight", "fifty-nine", "sixty", "sixty-one", "sixty-two", "sixty-three", "sixty-four", "sixty-five", "sixty-six", "sixty-seven", "sixty-eight", "sixty-nine", "seventy", "seventy-one", "seventy-two", "seventy-three", "seventy-four", "seventy-five", "seventy-six"]
+NUMBER = ["zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve", "thirteen", "fourteen", "fifteen", "sixteen", "seventeen", "eighteen", "nineteen", "twenty", "twenty-one", "twenty-two", "twenty-three", "twenty-four", "twenty-five", "twenty-six", "twenty-seven", "twenty-eight", "twenty-nine", "thirty", "thirty-one", "thirty-two", "thirty-three", "thirty-four", "thirty-five", "thirty-six", "thirty-seven", "thirty-eight", "thirty-nine", "forty", "forty-one", "forty-two", "forty-three", "forty-four", "forty-five", "forty-six", "forty-seven", "forty-eight", "forty-nine", "fifty", "fifty-one", "fifty-two", "fifty-three", "fifty-four", "fifty-five", "fifty-six", "fifty-seven", "fifty-eight", "fifty-nine", "sixty", "sixty-one", "sixty-two", "sixty-three", "sixty-four", "sixty-five", "sixty-six", "sixty-seven", "sixty-eight", "sixty-nine", "seventy", "seventy-one", "seventy-two", "seventy-three", "seventy-four", "seventy-five", "seventy-six", "seventy-seven", "seventy-eight", "seventy-nine", "eighty", "eighty-one", "eighty-two", "eighty-three", "eighty-four", "eighty-five", "eighty-six"]
 
 # Each rebuild's own tile text on the Wayback Labs page (waybacklabs tiles/<name>.menu, November 30, 2026).
 GROUPS = [
@@ -110,6 +110,12 @@ GROUPS = [
                 "childreninadversity",
                 "ChildrenInAdversity.gov, Rebuilt",
                 "The website of the U.S. Government’s Advancing Protection and Care for Children in Adversity strategy, as the Wayback Machine saved it before February 1, 2025, when its home page became a notice from USAID: 394 pages and 121 documents from its current edition and its 2014–2021 edition.",
+                "",
+            ),
+            (
+                "transition",
+                "USAID’s previous website, Rebuilt",
+                "transition.usaid.gov, USAID’s archive of its previous website, with its policy, program, press and country pages, from copies captured before January 20, 2025: 3,267 pages.",
                 "",
             ),
         ],
@@ -293,6 +299,54 @@ GROUPS = [
                 "egateg.usaid.gov, the economic growth resource website of USAID, as the Wayback Machine saved it in 2012–2015: 2,381 pages.",
                 "",
             ),
+            (
+                "microlinks",
+                "microLINKS, Rebuilt",
+                "microlinks.org, microLINKS, USAID’s knowledge-sharing website on microenterprise development, from copies captured before January 1, 2022 (the home page copy of January 4, 2022 is a gambling blog): 4,074 pages.",
+                "",
+            ),
+            (
+                "e2aproject",
+                "E2A: Evidence to Action, Rebuilt",
+                "e2aproject.org, the website of the Evidence to Action project, from copies captured before March 1, 2025 (the home page copy of March 3, 2025 is a betting page): 709 pages.",
+                "",
+            ),
+            (
+                "leafasia",
+                "USAID LEAF, Rebuilt",
+                "leafasia.org, the website of USAID’s Lowering Emissions in Asia’s Forests program, from copies captured before August 1, 2022 (the home page copy of September 1, 2022 is a betting page): 886 pages.",
+                "",
+            ),
+            (
+                "usaidrdw",
+                "USAID Wildlife Asia, Rebuilt",
+                "usaidrdw.org, the website of USAID Wildlife Asia on reducing demand for wildlife, from copies captured before May 1, 2026 (the home page copy of May 1, 2026 is a betting page): 656 pages.",
+                "",
+            ),
+            (
+                "phrplus",
+                "PHRplus, Rebuilt",
+                "phrplus.org, the website of the Partners for Health Reformplus project, from copies captured before January 1, 2017 (copies from 2017 include an inserted payday loan link): 208 pages.",
+                "",
+            ),
+            (
+                "postabortioncare",
+                "Postabortion Care, Rebuilt",
+                "postabortioncare.org, a resource website on postabortion care, from copies captured before November 1, 2025 (when checked on December 24, 2026 the address forwarded to a betting portal): 120 pages.",
+                "",
+            ),
+            (
+                "africairs",
+                "Africa Indoor Residual Spraying, Rebuilt",
+                "africairs.net, the website of the President’s Malaria Initiative’s Africa Indoor Residual Spraying project, from copies captured before January 1, 2025 (the home page copy of March 4, 2025 is a betting page): 304 pages.",
+                "",
+            ),
+            (
+                "rtachesn",
+                "Research Technical Assistance Center, Rebuilt",
+                "rtachesn.org, the website of the Research Technical Assistance Center, from copies captured before January 1, 2026 (the home page copy of January 6, 2026 is a betting page): 409 pages.",
+                "",
+            ),
         ],
     ),
     (
@@ -457,6 +511,12 @@ GROUPS = [
                 "",
             ),
             (
+                "frontiers",
+                "Frontiers in Development, Rebuilt",
+                "frontiers.usaid.gov, USAID’s Frontiers in Development website, from copies captured before September 1, 2012 (later copies at this address include many main USAID website pages): 69 pages.",
+                "",
+            ),
+            (
                 "macedonia",
                 "USAID/Macedonia, Rebuilt",
                 "macedonia.usaid.gov, the website of the USAID mission in Macedonia, with many reports as PDF files, as the Wayback Machine last saved it (its home page captures from October 20, 2013 on are forwards to other addresses, the first to usaid.gov): 1,007 pages.",
@@ -602,6 +662,16 @@ SEARCH = {
     "frameweb": ("FRAMEweb", "the text of its pages", "_archive/search/?q={q}", "pagefind"),
     "egateg": ("USAID Economic Growth", "the text of its pages", "_archive/search/?q={q}", "pagefind"),
     "ethiopia": ("USAID/Ethiopia", "the text of its pages", "_archive/search/?q={q}", "pagefind"),
+    "transition": ("USAID’s previous website", "the text of its pages", "_archive/search/?q={q}", "pagefind"),
+    "frontiers": ("Frontiers in Development", "the text of its pages", "_archive/search/?q={q}", "pagefind"),
+    "microlinks": ("microLINKS", "the text of its pages", "_archive/search/?q={q}", "pagefind"),
+    "e2aproject": ("E2A: Evidence to Action", "the text of its pages", "_archive/search/?q={q}", "pagefind"),
+    "leafasia": ("USAID LEAF", "the text of its pages", "_archive/search/?q={q}", "pagefind"),
+    "usaidrdw": ("USAID Wildlife Asia", "the text of its pages", "_archive/search/?q={q}", "pagefind"),
+    "phrplus": ("PHRplus", "the text of its pages", "_archive/search/?q={q}", "pagefind"),
+    "postabortioncare": ("Postabortion Care", "the text of its pages", "_archive/search/?q={q}", "pagefind"),
+    "africairs": ("Africa Indoor Residual Spraying", "the text of its pages", "_archive/search/?q={q}", "pagefind"),
+    "rtachesn": ("Research Technical Assistance Center", "the text of its pages", "_archive/search/?q={q}", "pagefind"),
     "healthpolicyplus": ("Health Policy Plus", "the text of its pages", "_archive/search/?q={q}", "pagefind"),
     "k4health": ("K4Health", "the text of its pages", "_archive/search/?q={q}", "pagefind"),
     "spring-nutrition": ("SPRING", "the text of its pages", "_archive/search/?q={q}", "pagefind"),
@@ -696,6 +766,16 @@ SHORT = {
     "frameweb": ("FRAMEweb", "Natural resource management network", "1,839 pages"),
     "egateg": ("USAID Economic Growth", "Economic growth and trade resource website", "2,381 pages"),
     "ethiopia": ("USAID/Ethiopia", "The USAID mission’s website", "554 pages"),
+    "transition": ("USAID’s previous website", "USAID’s archive of its old website", "3,267 pages"),
+    "frontiers": ("Frontiers in Development", "A USAID publication and event site", "69 pages"),
+    "microlinks": ("microLINKS", "Microenterprise development knowledge site", "4,074 pages"),
+    "e2aproject": ("E2A: Evidence to Action", "Family planning and reproductive health project", "709 pages"),
+    "leafasia": ("USAID LEAF", "Forest emissions program in Asia", "886 pages"),
+    "usaidrdw": ("USAID Wildlife Asia", "Reducing demand for wildlife", "656 pages"),
+    "phrplus": ("PHRplus", "Health sector reform project", "208 pages"),
+    "postabortioncare": ("Postabortion Care", "Resource website on postabortion care", "120 pages"),
+    "africairs": ("Africa Indoor Residual Spraying", "Malaria vector control project", "304 pages"),
+    "rtachesn": ("Research Technical Assistance Center", "Research support for USAID", "409 pages"),
     "healthpolicyplus": ("Health Policy Plus", "Health policy project publications and news", "463 pages"),
     "k4health": ("K4Health", "Health knowledge toolkits, blog and resources", "13,345 pages"),
     "spring-nutrition": ("SPRING", "Nutrition project archive: publications and countries", "3,621 pages"),
@@ -961,17 +1041,17 @@ def search_js():
 
 # Front-page "browse by topic": which rebuilds belong to each. A rebuild may be in several.
 TOPICS = [
-    ("health", "Health", "neglecteddiseases pmi healthmarketlinks advancingnutrition healthpolicyplus k4health spring-nutrition aidsfree mcsprogram advancingpartners hciproject"),
+    ("health", "Health", "neglecteddiseases pmi healthmarketlinks advancingnutrition healthpolicyplus k4health spring-nutrition aidsfree mcsprogram advancingpartners hciproject e2aproject phrplus postabortioncare africairs"),
     ("food", "Food and farming", "feedthefuture agrilinks fsnnetwork advancingnutrition spring-nutrition nutritioninnovationlab"),
     ("education", "Education", "edu-links allchildrenreading"),
-    ("environment", "Climate and environment", "climatelinks biodiversitylinks usaidgems ecd rmportal frameweb encapafrica"),
+    ("environment", "Climate and environment", "climatelinks biodiversitylinks usaidgems ecd rmportal frameweb encapafrica leafasia usaidrdw"),
     ("water", "Water", "globalwaters"),
     ("democracy", "Democracy and governance", "drglinks"),
-    ("economy", "Economy and trade", "marketlinks prosperafrica egateg"),
+    ("economy", "Economy and trade", "marketlinks prosperafrica egateg microlinks"),
     ("gender", "Gender and children", "genderlinks childreninadversity igwg"),
     ("land", "Land, cities and resilience", "land-links urban-links resiliencelinks"),
     ("partners", "Partnering and procurement", "workwithusaid partnerships procurement"),
-    ("evaluation", "Evaluations and data", "dec usaidlearninglab usaid-ddl usaid-results usaid-roadmaps usaid-idea"),
+    ("evaluation", "Evaluations and data", "dec usaidlearninglab usaid-ddl usaid-results usaid-roadmaps usaid-idea rtachesn"),
 ]
 # Countries and regions with a mission website among the rebuilds (the rebuild's key, the name shown).
 PLACES = [

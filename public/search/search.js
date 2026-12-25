@@ -80,6 +80,14 @@ const SITES = [
   "pagefind": "/childreninadversity/pagefind/pagefind.js"
  },
  {
+  "key": "transition",
+  "name": "USAID’s previous website",
+  "what": "the text of its pages",
+  "home": "/transition/",
+  "own": "/transition/_archive/search/?q={q}",
+  "pagefind": "/transition/pagefind/pagefind.js"
+ },
+ {
   "key": "usaidlearninglab",
   "name": "USAID Learning Lab",
   "what": "the text of its pages",
@@ -312,6 +320,70 @@ const SITES = [
   "pagefind": "/egateg/pagefind/pagefind.js"
  },
  {
+  "key": "microlinks",
+  "name": "microLINKS",
+  "what": "the text of its pages",
+  "home": "/microlinks/",
+  "own": "/microlinks/_archive/search/?q={q}",
+  "pagefind": "/microlinks/pagefind/pagefind.js"
+ },
+ {
+  "key": "e2aproject",
+  "name": "E2A: Evidence to Action",
+  "what": "the text of its pages",
+  "home": "/e2aproject/",
+  "own": "/e2aproject/_archive/search/?q={q}",
+  "pagefind": "/e2aproject/pagefind/pagefind.js"
+ },
+ {
+  "key": "leafasia",
+  "name": "USAID LEAF",
+  "what": "the text of its pages",
+  "home": "/leafasia/",
+  "own": "/leafasia/_archive/search/?q={q}",
+  "pagefind": "/leafasia/pagefind/pagefind.js"
+ },
+ {
+  "key": "usaidrdw",
+  "name": "USAID Wildlife Asia",
+  "what": "the text of its pages",
+  "home": "/usaidrdw/",
+  "own": "/usaidrdw/_archive/search/?q={q}",
+  "pagefind": "/usaidrdw/pagefind/pagefind.js"
+ },
+ {
+  "key": "phrplus",
+  "name": "PHRplus",
+  "what": "the text of its pages",
+  "home": "/phrplus/",
+  "own": "/phrplus/_archive/search/?q={q}",
+  "pagefind": "/phrplus/pagefind/pagefind.js"
+ },
+ {
+  "key": "postabortioncare",
+  "name": "Postabortion Care",
+  "what": "the text of its pages",
+  "home": "/postabortioncare/",
+  "own": "/postabortioncare/_archive/search/?q={q}",
+  "pagefind": "/postabortioncare/pagefind/pagefind.js"
+ },
+ {
+  "key": "africairs",
+  "name": "Africa Indoor Residual Spraying",
+  "what": "the text of its pages",
+  "home": "/africairs/",
+  "own": "/africairs/_archive/search/?q={q}",
+  "pagefind": "/africairs/pagefind/pagefind.js"
+ },
+ {
+  "key": "rtachesn",
+  "name": "Research Technical Assistance Center",
+  "what": "the text of its pages",
+  "home": "/rtachesn/",
+  "own": "/rtachesn/_archive/search/?q={q}",
+  "pagefind": "/rtachesn/pagefind/pagefind.js"
+ },
+ {
   "key": "albania",
   "name": "USAID/Albania",
   "what": "the text of its pages",
@@ -518,6 +590,14 @@ const SITES = [
   "home": "/ethiopia/",
   "own": "/ethiopia/_archive/search/?q={q}",
   "pagefind": "/ethiopia/pagefind/pagefind.js"
+ },
+ {
+  "key": "frontiers",
+  "name": "Frontiers in Development",
+  "what": "the text of its pages",
+  "home": "/frontiers/",
+  "own": "/frontiers/_archive/search/?q={q}",
+  "pagefind": "/frontiers/pagefind/pagefind.js"
  },
  {
   "key": "macedonia",
