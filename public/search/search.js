@@ -240,6 +240,78 @@ const SITES = [
   "pagefind": "/urban-links/pagefind/pagefind.js"
  },
  {
+  "key": "rmportal",
+  "name": "RMPortal",
+  "what": "the text of its pages",
+  "home": "/rmportal/",
+  "own": "/rmportal/_archive/search/?q={q}",
+  "pagefind": "/rmportal/pagefind/pagefind.js"
+ },
+ {
+  "key": "igwg",
+  "name": "Interagency Gender Working Group",
+  "what": "the text of its pages",
+  "home": "/igwg/",
+  "own": "/igwg/_archive/search/?q={q}",
+  "pagefind": "/igwg/pagefind/pagefind.js"
+ },
+ {
+  "key": "mcsprogram",
+  "name": "Maternal and Child Survival Program",
+  "what": "the text of its pages",
+  "home": "/mcsprogram/",
+  "own": "/mcsprogram/_archive/search/?q={q}",
+  "pagefind": "/mcsprogram/pagefind/pagefind.js"
+ },
+ {
+  "key": "advancingpartners",
+  "name": "Advancing Partners & Communities",
+  "what": "the text of its pages",
+  "home": "/advancingpartners/",
+  "own": "/advancingpartners/_archive/search/?q={q}",
+  "pagefind": "/advancingpartners/pagefind/pagefind.js"
+ },
+ {
+  "key": "nutritioninnovationlab",
+  "name": "Nutrition Innovation Lab",
+  "what": "the text of its pages",
+  "home": "/nutritioninnovationlab/",
+  "own": "/nutritioninnovationlab/_archive/search/?q={q}",
+  "pagefind": "/nutritioninnovationlab/pagefind/pagefind.js"
+ },
+ {
+  "key": "hciproject",
+  "name": "Health Care Improvement Portal",
+  "what": "the text of its pages",
+  "home": "/hciproject/",
+  "own": "/hciproject/_archive/search/?q={q}",
+  "pagefind": "/hciproject/pagefind/pagefind.js"
+ },
+ {
+  "key": "encapafrica",
+  "name": "ENCAP Africa",
+  "what": "the text of its pages",
+  "home": "/encapafrica/",
+  "own": "/encapafrica/_archive/search/?q={q}",
+  "pagefind": "/encapafrica/pagefind/pagefind.js"
+ },
+ {
+  "key": "frameweb",
+  "name": "FRAMEweb",
+  "what": "the text of its pages",
+  "home": "/frameweb/",
+  "own": "/frameweb/_archive/search/?q={q}",
+  "pagefind": "/frameweb/pagefind/pagefind.js"
+ },
+ {
+  "key": "egateg",
+  "name": "USAID Economic Growth",
+  "what": "the text of its pages",
+  "home": "/egateg/",
+  "own": "/egateg/_archive/search/?q={q}",
+  "pagefind": "/egateg/pagefind/pagefind.js"
+ },
+ {
   "key": "albania",
   "name": "USAID/Albania",
   "what": "the text of its pages",
@@ -438,6 +510,14 @@ const SITES = [
   "home": "/eastafrica/",
   "own": "/eastafrica/_archive/search/?q={q}",
   "pagefind": "/eastafrica/pagefind/pagefind.js"
+ },
+ {
+  "key": "ethiopia",
+  "name": "USAID/Ethiopia",
+  "what": "the text of its pages",
+  "home": "/ethiopia/",
+  "own": "/ethiopia/_archive/search/?q={q}",
+  "pagefind": "/ethiopia/pagefind/pagefind.js"
  },
  {
   "key": "macedonia",

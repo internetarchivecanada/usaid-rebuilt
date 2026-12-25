@@ -37,7 +37,7 @@ PDF_COUNT_DATE = "December 24, 2026"
 A11Y_ISO, A11Y_TEXT = "2026-12-03", "December 3, 2026"
 B = "./"  # relative on index/about; the 404 page switches to SITE so it works at any depth
 MAIL = "mailto:info@archive.org?subject=USAID%2C%20Rebuilt"
-NUMBER = ["zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve", "thirteen", "fourteen", "fifteen", "sixteen", "seventeen", "eighteen", "nineteen", "twenty", "twenty-one", "twenty-two", "twenty-three", "twenty-four", "twenty-five", "twenty-six", "twenty-seven", "twenty-eight", "twenty-nine", "thirty", "thirty-one", "thirty-two", "thirty-three", "thirty-four", "thirty-five", "thirty-six", "thirty-seven", "thirty-eight", "thirty-nine", "forty", "forty-one", "forty-two", "forty-three", "forty-four", "forty-five", "forty-six", "forty-seven", "forty-eight", "forty-nine", "fifty", "fifty-one", "fifty-two", "fifty-three", "fifty-four", "fifty-five", "fifty-six", "fifty-seven", "fifty-eight", "fifty-nine", "sixty", "sixty-one", "sixty-two", "sixty-three", "sixty-four", "sixty-five", "sixty-six"]
+NUMBER = ["zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve", "thirteen", "fourteen", "fifteen", "sixteen", "seventeen", "eighteen", "nineteen", "twenty", "twenty-one", "twenty-two", "twenty-three", "twenty-four", "twenty-five", "twenty-six", "twenty-seven", "twenty-eight", "twenty-nine", "thirty", "thirty-one", "thirty-two", "thirty-three", "thirty-four", "thirty-five", "thirty-six", "thirty-seven", "thirty-eight", "thirty-nine", "forty", "forty-one", "forty-two", "forty-three", "forty-four", "forty-five", "forty-six", "forty-seven", "forty-eight", "forty-nine", "fifty", "fifty-one", "fifty-two", "fifty-three", "fifty-four", "fifty-five", "fifty-six", "fifty-seven", "fifty-eight", "fifty-nine", "sixty", "sixty-one", "sixty-two", "sixty-three", "sixty-four", "sixty-five", "sixty-six", "sixty-seven", "sixty-eight", "sixty-nine", "seventy", "seventy-one", "seventy-two", "seventy-three", "seventy-four", "seventy-five", "seventy-six"]
 
 # Each rebuild's own tile text on the Wayback Labs page (waybacklabs tiles/<name>.menu, November 30, 2026).
 GROUPS = [
@@ -239,6 +239,60 @@ GROUPS = [
                 "urban-links.org, USAID’s website about its work in cities, as the Wayback Machine last saved it before January 20, 2025 (on February 5, 2025 its home page showed “This site is locked”): 2,103 pages of projects, resources, blog posts and news, and 492 documents.",
                 "",
             ),
+            (
+                "rmportal",
+                "RMPortal, Rebuilt",
+                "rmportal.net, USAID's Natural Resource Management and Development Portal, with a library, training material, tools and news, from copies captured 2006–2022 (from September 2022 the address shows another page): 10,157 pages.",
+                "",
+            ),
+            (
+                "igwg",
+                "Interagency Gender Working Group, Rebuilt",
+                "igwg.org, the website of the Interagency Gender Working Group, with resources, trainings and events on gender equity and health, from copies captured 2005–2025: 3,322 pages.",
+                "",
+            ),
+            (
+                "mcsprogram",
+                "Maternal and Child Survival Program, Rebuilt",
+                "mcsprogram.org, the website of the Maternal and Child Survival Program, a USAID program that ended in December 2019: 1,494 pages.",
+                "",
+            ),
+            (
+                "advancingpartners",
+                "Advancing Partners & Communities, Rebuilt",
+                "advancingpartners.org, the archive website of the Advancing Partners & Communities project, which ended in December 2019, from copies captured 2013–2024: 1,283 pages.",
+                "",
+            ),
+            (
+                "nutritioninnovationlab",
+                "Nutrition Innovation Lab, Rebuilt",
+                "nutritioninnovationlab.org, the website of the Feed the Future Innovation Lab for Nutrition, with publications, events and country work (when checked on December 24, 2026 the address showed a betting page): 1,538 pages.",
+                "",
+            ),
+            (
+                "hciproject",
+                "Health Care Improvement Portal, Rebuilt",
+                "hciproject.org, the USAID Health Care Improvement Portal, from copies captured 2008–2014 (from April 2016 the home page address shows other sites): 589 pages.",
+                "",
+            ),
+            (
+                "encapafrica",
+                "ENCAP Africa, Rebuilt",
+                "encapafrica.org, a website of USAID's Africa Bureau with environmental compliance training courses and material, from copies captured 2002–2019 (later copies are of a remake that carried betting posts): 242 pages.",
+                "",
+            ),
+            (
+                "frameweb",
+                "FRAMEweb, Rebuilt",
+                "frameweb.org, FRAMEweb, a peer-to-peer network of natural resource management practitioners, from copies captured 2001–2023 (from September 24, 2023 the home page copies are betting pages): 1,839 pages.",
+                "",
+            ),
+            (
+                "egateg",
+                "USAID Economic Growth, Rebuilt",
+                "egateg.usaid.gov, the economic growth resource website of USAID, as the Wayback Machine saved it in 2012–2015: 2,381 pages.",
+                "",
+            ),
         ],
     ),
     (
@@ -397,6 +451,12 @@ GROUPS = [
                 "",
             ),
             (
+                "ethiopia",
+                "USAID/Ethiopia, Rebuilt",
+                "ethiopia.usaid.gov, the website of the USAID mission in Ethiopia, as the Wayback Machine saved it up to 2013 (its capture of March 26, 2014 is a forward to www.usaid.gov): 554 pages.",
+                "",
+            ),
+            (
                 "macedonia",
                 "USAID/Macedonia, Rebuilt",
                 "macedonia.usaid.gov, the website of the USAID mission in Macedonia, with many reports as PDF files, as the Wayback Machine last saved it (its home page captures from October 20, 2013 on are forwards to other addresses, the first to usaid.gov): 1,007 pages.",
@@ -532,6 +592,16 @@ SEARCH = {
     "egypt": ("USAID/Egypt", "the text of its pages", "_archive/search/?q={q}", "pagefind"),
     "elsalvador": ("USAID/El Salvador", "the text of its pages", "_archive/search/?q={q}", "pagefind"),
     "nepal": ("USAID/Nepal", "the text of its pages", "_archive/search/?q={q}", "pagefind"),
+    "rmportal": ("RMPortal", "the text of its pages", "_archive/search/?q={q}", "pagefind"),
+    "igwg": ("Interagency Gender Working Group", "the text of its pages", "_archive/search/?q={q}", "pagefind"),
+    "mcsprogram": ("Maternal and Child Survival Program", "the text of its pages", "_archive/search/?q={q}", "pagefind"),
+    "advancingpartners": ("Advancing Partners & Communities", "the text of its pages", "_archive/search/?q={q}", "pagefind"),
+    "nutritioninnovationlab": ("Nutrition Innovation Lab", "the text of its pages", "_archive/search/?q={q}", "pagefind"),
+    "hciproject": ("Health Care Improvement Portal", "the text of its pages", "_archive/search/?q={q}", "pagefind"),
+    "encapafrica": ("ENCAP Africa", "the text of its pages", "_archive/search/?q={q}", "pagefind"),
+    "frameweb": ("FRAMEweb", "the text of its pages", "_archive/search/?q={q}", "pagefind"),
+    "egateg": ("USAID Economic Growth", "the text of its pages", "_archive/search/?q={q}", "pagefind"),
+    "ethiopia": ("USAID/Ethiopia", "the text of its pages", "_archive/search/?q={q}", "pagefind"),
     "healthpolicyplus": ("Health Policy Plus", "the text of its pages", "_archive/search/?q={q}", "pagefind"),
     "k4health": ("K4Health", "the text of its pages", "_archive/search/?q={q}", "pagefind"),
     "spring-nutrition": ("SPRING", "the text of its pages", "_archive/search/?q={q}", "pagefind"),
@@ -616,6 +686,16 @@ SHORT = {
     "egypt": ("USAID/Egypt", "The USAID mission’s website", "224 pages"),
     "elsalvador": ("USAID/El Salvador", "The USAID mission’s website in Spanish and English", "3,139 pages"),
     "nepal": ("USAID/Nepal", "The USAID mission’s website", "753 pages"),
+    "rmportal": ("RMPortal", "The USAID natural resources portal", "10,157 pages"),
+    "igwg": ("Interagency Gender Working Group", "Gender equity and health resources", "3,322 pages"),
+    "mcsprogram": ("Maternal and Child Survival Program", "The maternal and child health program’s website", "1,494 pages"),
+    "advancingpartners": ("Advancing Partners & Communities", "Community health project archive", "1,283 pages"),
+    "nutritioninnovationlab": ("Nutrition Innovation Lab", "Feed the Future nutrition research", "1,538 pages"),
+    "hciproject": ("Health Care Improvement Portal", "Health care improvement methods and reports", "589 pages"),
+    "encapafrica": ("ENCAP Africa", "Environmental compliance training for Africa", "242 pages"),
+    "frameweb": ("FRAMEweb", "Natural resource management network", "1,839 pages"),
+    "egateg": ("USAID Economic Growth", "Economic growth and trade resource website", "2,381 pages"),
+    "ethiopia": ("USAID/Ethiopia", "The USAID mission’s website", "554 pages"),
     "healthpolicyplus": ("Health Policy Plus", "Health policy project publications and news", "463 pages"),
     "k4health": ("K4Health", "Health knowledge toolkits, blog and resources", "13,345 pages"),
     "spring-nutrition": ("SPRING", "Nutrition project archive: publications and countries", "3,621 pages"),
@@ -881,14 +961,14 @@ def search_js():
 
 # Front-page "browse by topic": which rebuilds belong to each. A rebuild may be in several.
 TOPICS = [
-    ("health", "Health", "neglecteddiseases pmi healthmarketlinks advancingnutrition healthpolicyplus k4health spring-nutrition aidsfree"),
-    ("food", "Food and farming", "feedthefuture agrilinks fsnnetwork advancingnutrition spring-nutrition"),
+    ("health", "Health", "neglecteddiseases pmi healthmarketlinks advancingnutrition healthpolicyplus k4health spring-nutrition aidsfree mcsprogram advancingpartners hciproject"),
+    ("food", "Food and farming", "feedthefuture agrilinks fsnnetwork advancingnutrition spring-nutrition nutritioninnovationlab"),
     ("education", "Education", "edu-links allchildrenreading"),
-    ("environment", "Climate and environment", "climatelinks biodiversitylinks usaidgems ecd"),
+    ("environment", "Climate and environment", "climatelinks biodiversitylinks usaidgems ecd rmportal frameweb encapafrica"),
     ("water", "Water", "globalwaters"),
     ("democracy", "Democracy and governance", "drglinks"),
-    ("economy", "Economy and trade", "marketlinks prosperafrica"),
-    ("gender", "Gender and children", "genderlinks childreninadversity"),
+    ("economy", "Economy and trade", "marketlinks prosperafrica egateg"),
+    ("gender", "Gender and children", "genderlinks childreninadversity igwg"),
     ("land", "Land, cities and resilience", "land-links urban-links resiliencelinks"),
     ("partners", "Partnering and procurement", "workwithusaid partnerships procurement"),
     ("evaluation", "Evaluations and data", "dec usaidlearninglab usaid-ddl usaid-results usaid-roadmaps usaid-idea"),
@@ -897,7 +977,7 @@ TOPICS = [
 PLACES = [
     ("afghanistan", "Afghanistan"), ("albania", "Albania"), ("armenia", "Armenia"), ("belarus", "Belarus"),
     ("brazil", "Brazil"), ("bulgaria", "Bulgaria"), ("centralasia", "Central Asia"), ("colombia", "Colombia"),
-    ("eastafrica", "East Africa"), ("egypt", "Egypt"), ("elsalvador", "El Salvador"), ("georgia", "Georgia"), ("haiti", "Haiti"), ("indonesia", "Indonesia"),
+    ("eastafrica", "East Africa"), ("egypt", "Egypt"), ("elsalvador", "El Salvador"), ("ethiopia", "Ethiopia"), ("georgia", "Georgia"), ("haiti", "Haiti"), ("indonesia", "Indonesia"),
     ("kenya", "Kenya"), ("macedonia", "Macedonia"), ("moldova", "Moldova"), ("nepal", "Nepal"), ("philippines", "Philippines"),
     ("romania", "Romania"), ("russia", "Russia"), ("senegal", "Senegal"), ("sa", "Southern Africa"),
     ("timor-leste", "Timor-Leste"), ("ukraine", "Ukraine"), ("vietnam", "Vietnam"),
@@ -1014,7 +1094,7 @@ they went offline in March 2025.</li>
 </ul>
 
 <h2>When the numbers were taken</h2>
-<p>The counts on this page come from each rebuild as it was built, between November 27 and December 4, 2026. Some
+<p>The counts on this page come from each rebuild as it was built, between November 27 and December 24, 2026. Some
 rebuilds were still copying files then, so their own pages may show newer counts.</p>
 
 <h2>What is left out</h2>
