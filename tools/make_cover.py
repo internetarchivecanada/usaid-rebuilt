@@ -44,7 +44,7 @@ S = "/System/Library/Fonts/HelveticaNeue.ttc"
 d.text((48, 34), "USAID, Rebuilt", font=ImageFont.truetype(G, 76), fill="white")
 d.text(
     (50, 132),
-    "63 websites, document libraries and dashboards, rebuilt from the Wayback Machine",
+    "136 websites, document libraries and dashboards, rebuilt from the Wayback Machine",
     font=ImageFont.truetype(S, 27),
     fill="#dfe6f3",
 )
