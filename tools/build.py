@@ -918,6 +918,22 @@ buttons.forEach(function(x){x.setAttribute("aria-pressed","false")});picked=on?b
 f.addEventListener("input",show);box.hidden=false;show()})();</script>"""
 
 
+def counts():
+    """The front page's explanation of its three numbers: rebuilds listed, usaid.gov host names, and names rebuilt."""
+    rows = json.load(open(os.path.join(HERE, "hosts.json"), encoding="utf-8"))
+    listed = {i[0] for _, _, _, items in GROUPS for i in items}
+    names = [r["rebuild"] for r in rows if r["rebuild"] in listed]
+    under, own = len(set(names)), len(listed - set(names) - {"usaid"})
+    return f"""<h2>What {len(listed)}, {len(names)} and {len(rows)} count</h2>
+<p>This page lists <strong>{len(listed)} rebuilds</strong>. <strong>{len(rows)}</strong> counts something else: the host names under usaid.gov that the Wayback Machine saved, not every one of which was a separate website. The {len(listed)} are:</p>
+<ul>
+<li><strong>{under} rebuilds of sites under usaid.gov.</strong> They cover <strong>{len(names)}</strong> of the {len(rows)} names, because some take in more than one.</li>
+<li><strong>{own} rebuilds of sites on their own domains</strong>, such as pmi.gov, which are not among the {len(rows)}.</li>
+<li><strong>1 USAID Website Explorer</strong>, an index rather than a copy of one site.</li>
+</ul>
+<p>That leaves {len(rows) - len(names)} of the {len(rows)} names not rebuilt. <a href="{B}hosts/">See the list of all {len(rows)}, what each was, and which are rebuilt</a>.</p>"""
+
+
 def index():
     cards = []
     for gid, gt, gd, items in GROUPS:
@@ -939,7 +955,7 @@ def index():
 <h1>{html.escape(TITLE)}</h1>
 <p class="lede">{html.escape(DESC)} <a href="{B}about.html">About these rebuilds</a>.</p>
 <div class="tools">{find_form("search/", "")}</div>
-<p><strong>429 host names under usaid.gov:</strong> not every one was a separate website, and 41 of them are rebuilt. <a href="{B}hosts/">See the list, what each was, and which are rebuilt</a>.</p>
+{counts()}
 </div>
 <div class="browse" id="browse" hidden>
 <h2>Browse by topic or country</h2>
