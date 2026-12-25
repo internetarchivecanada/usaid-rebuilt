@@ -448,6 +448,126 @@ const SITES = [
   "pagefind": "/qaproject/pagefind/pagefind.js"
  },
  {
+  "key": "pvo",
+  "name": "U.S. PVO Registry",
+  "what": "the text of its pages",
+  "home": "/pvo/",
+  "own": "/pvo/_archive/search/?q={q}",
+  "pagefind": "/pvo/pagefind/pagefind.js"
+ },
+ {
+  "key": "trainethelp",
+  "name": "TraiNet Help",
+  "what": "the text of its pages",
+  "home": "/trainethelp/",
+  "own": "/trainethelp/_archive/search/?q={q}",
+  "pagefind": "/trainethelp/pagefind/pagefind.js"
+ },
+ {
+  "key": "africastories",
+  "name": "USAID in Africa: Success Stories",
+  "what": "the text of its pages",
+  "home": "/africastories/",
+  "own": "/africastories/_archive/search/?q={q}",
+  "pagefind": "/africastories/pagefind/pagefind.js"
+ },
+ {
+  "key": "africaphotos",
+  "name": "USAID in Africa: Photo Library",
+  "what": "the text of its pages",
+  "home": "/africaphotos/",
+  "own": "/africaphotos/_archive/search/?q={q}",
+  "pagefind": "/africaphotos/pagefind/pagefind.js"
+ },
+ {
+  "key": "ict",
+  "name": "ICT@USAID",
+  "what": "the text of its pages",
+  "home": "/ict/",
+  "own": "/ict/_archive/search/?q={q}",
+  "pagefind": "/ict/pagefind/pagefind.js"
+ },
+ {
+  "key": "forward",
+  "name": "USAID Forward",
+  "what": "the text of its pages",
+  "home": "/forward/",
+  "own": "/forward/_archive/search/?q={q}",
+  "pagefind": "/forward/pagefind/pagefind.js"
+ },
+ {
+  "key": "50th",
+  "name": "USAID’s 50th Anniversary",
+  "what": "the text of its pages",
+  "home": "/50th/",
+  "own": "/50th/_archive/search/?q={q}",
+  "pagefind": "/50th/pagefind/pagefind.js"
+ },
+ {
+  "key": "hurricane",
+  "name": "USAID Hurricane Relief",
+  "what": "the text of its pages",
+  "home": "/hurricane/",
+  "own": "/hurricane/_archive/search/?q={q}",
+  "pagefind": "/hurricane/pagefind/pagefind.js"
+ },
+ {
+  "key": "ghiqc",
+  "name": "USAID Global Health IQCs",
+  "what": "the text of its pages",
+  "home": "/ghiqc/",
+  "own": "/ghiqc/_archive/search/?q={q}",
+  "pagefind": "/ghiqc/pagefind/pagefind.js"
+ },
+ {
+  "key": "5thbday",
+  "name": "Every Child Deserves a 5th Birthday",
+  "what": "the text of its pages",
+  "home": "/5thbday/",
+  "own": "/5thbday/_archive/search/?q={q}",
+  "pagefind": "/5thbday/pagefind/pagefind.js"
+ },
+ {
+  "key": "africanstrategies4health",
+  "name": "African Strategies for Health",
+  "what": "the text of its pages",
+  "home": "/africanstrategies4health/",
+  "own": "/africanstrategies4health/_archive/search/?q={q}",
+  "pagefind": "/africanstrategies4health/pagefind/pagefind.js"
+ },
+ {
+  "key": "stoppingassuccess",
+  "name": "Stopping As Success",
+  "what": "the text of its pages",
+  "home": "/stoppingassuccess/",
+  "own": "/stoppingassuccess/_archive/search/?q={q}",
+  "pagefind": "/stoppingassuccess/pagefind/pagefind.js"
+ },
+ {
+  "key": "swpwater",
+  "name": "Sustainable Water Partnership",
+  "what": "the text of its pages",
+  "home": "/swpwater/",
+  "own": "/swpwater/_archive/search/?q={q}",
+  "pagefind": "/swpwater/pagefind/pagefind.js"
+ },
+ {
+  "key": "usaidlea",
+  "name": "Leer y Aprender",
+  "what": "the text of its pages",
+  "home": "/usaidlea/",
+  "own": "/usaidlea/_archive/search/?q={q}",
+  "pagefind": "/usaidlea/pagefind/pagefind.js"
+ },
+ {
+  "key": "ccmcentral",
+  "name": "CCM Central",
+  "what": "the text of its pages",
+  "home": "/ccmcentral/",
+  "own": "/ccmcentral/_archive/search/?q={q}",
+  "pagefind": "/ccmcentral/pagefind/pagefind.js"
+ },
+ {
   "key": "albania",
   "name": "USAID/Albania",
   "what": "the text of its pages",
@@ -750,6 +870,126 @@ const SITES = [
   "home": "/jamaica/",
   "own": "/jamaica/_archive/search/?q={q}",
   "pagefind": "/jamaica/pagefind/pagefind.js"
+ },
+ {
+  "key": "srilanka",
+  "name": "USAID/Sri Lanka",
+  "what": "the text of its pages",
+  "home": "/srilanka/",
+  "own": "/srilanka/_archive/search/?q={q}",
+  "pagefind": "/srilanka/pagefind/pagefind.js"
+ },
+ {
+  "key": "bolivia",
+  "name": "USAID/Bolivia",
+  "what": "the text of its pages",
+  "home": "/bolivia/",
+  "own": "/bolivia/_archive/search/?q={q}",
+  "pagefind": "/bolivia/pagefind/pagefind.js"
+ },
+ {
+  "key": "madagascar",
+  "name": "USAID/Madagascar",
+  "what": "the text of its pages",
+  "home": "/madagascar/",
+  "own": "/madagascar/_archive/search/?q={q}",
+  "pagefind": "/madagascar/pagefind/pagefind.js"
+ },
+ {
+  "key": "peru",
+  "name": "USAID/Peru",
+  "what": "the text of its pages",
+  "home": "/peru/",
+  "own": "/peru/_archive/search/?q={q}",
+  "pagefind": "/peru/pagefind/pagefind.js"
+ },
+ {
+  "key": "mali",
+  "name": "USAID/Mali",
+  "what": "the text of its pages",
+  "home": "/mali/",
+  "own": "/mali/_archive/search/?q={q}",
+  "pagefind": "/mali/pagefind/pagefind.js"
+ },
+ {
+  "key": "bosnia",
+  "name": "USAID/Bosnia and Herzegovina",
+  "what": "the text of its pages",
+  "home": "/bosnia/",
+  "own": "/bosnia/_archive/search/?q={q}",
+  "pagefind": "/bosnia/pagefind/pagefind.js"
+ },
+ {
+  "key": "tanzania",
+  "name": "USAID/Tanzania",
+  "what": "the text of its pages",
+  "home": "/tanzania/",
+  "own": "/tanzania/_archive/search/?q={q}",
+  "pagefind": "/tanzania/pagefind/pagefind.js"
+ },
+ {
+  "key": "ghana",
+  "name": "USAID/Ghana",
+  "what": "the text of its pages",
+  "home": "/ghana/",
+  "own": "/ghana/_archive/search/?q={q}",
+  "pagefind": "/ghana/pagefind/pagefind.js"
+ },
+ {
+  "key": "zambia",
+  "name": "USAID/Zambia",
+  "what": "the text of its pages",
+  "home": "/zambia/",
+  "own": "/zambia/_archive/search/?q={q}",
+  "pagefind": "/zambia/pagefind/pagefind.js"
+ },
+ {
+  "key": "croatia",
+  "name": "USAID/Croatia",
+  "what": "the text of its pages",
+  "home": "/croatia/",
+  "own": "/croatia/_archive/search/?q={q}",
+  "pagefind": "/croatia/pagefind/pagefind.js"
+ },
+ {
+  "key": "lebanon",
+  "name": "USAID/Lebanon",
+  "what": "the text of its pages",
+  "home": "/lebanon/",
+  "own": "/lebanon/_archive/search/?q={q}",
+  "pagefind": "/lebanon/pagefind/pagefind.js"
+ },
+ {
+  "key": "uganda",
+  "name": "USAID/Uganda",
+  "what": "the text of its pages",
+  "home": "/uganda/",
+  "own": "/uganda/_archive/search/?q={q}",
+  "pagefind": "/uganda/pagefind/pagefind.js"
+ },
+ {
+  "key": "rwanda",
+  "name": "USAID/Rwanda",
+  "what": "the text of its pages",
+  "home": "/rwanda/",
+  "own": "/rwanda/_archive/search/?q={q}",
+  "pagefind": "/rwanda/pagefind/pagefind.js"
+ },
+ {
+  "key": "rcsa",
+  "name": "USAID Regional Center for Southern Africa",
+  "what": "the text of its pages",
+  "home": "/rcsa/",
+  "own": "/rcsa/_archive/search/?q={q}",
+  "pagefind": "/rcsa/pagefind/pagefind.js"
+ },
+ {
+  "key": "projects-albania",
+  "name": "USAID/Albania Projects",
+  "what": "the text of its pages",
+  "home": "/projects-albania/",
+  "own": "/projects-albania/_archive/search/?q={q}",
+  "pagefind": "/projects-albania/pagefind/pagefind.js"
  },
  {
   "key": "frontiers",
