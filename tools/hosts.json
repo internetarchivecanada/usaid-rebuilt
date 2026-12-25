@@ -1,0 +1,4292 @@
+[
+{
+"host": "data.usaid.gov",
+"group": "Data and maps",
+"summary": "The Development Data Library (DDL): USAID's public catalogue of datasets from its programs (agriculture, health, surveys), with data browsing pages and an API. Most archived addresses are generated data-browsing pages.",
+"rebuild": "usaid-ddl",
+"saved": 1169861,
+"first": "2006",
+"last": "2025",
+"today": "No address"
+},
+{
+"host": "www.usaid.gov",
+"group": "Main website",
+"summary": "USAID's main public website: news and press releases, country pages for every mission, policy (the ADS operating manual), reports, data and media. The core of what the USAID Website Explorer indexes.",
+"rebuild": "usaid-www",
+"saved": 1022193,
+"first": "2000",
+"last": "2025",
+"today": "Answers, not with the former website"
+},
+{
+"host": "pdf.usaid.gov",
+"group": "Document library",
+"summary": "The file server of the Development Experience Clearinghouse (DEC): over 211,000 archived PDFs of evaluations, project reports, assessments and strategies from decades of USAID work.",
+"rebuild": "dec",
+"saved": 220995,
+"first": "2006",
+"last": "2025",
+"today": "No address"
+},
+{
+"host": "dec.usaid.gov",
+"group": "Document library",
+"summary": "The Development Experience Clearinghouse (DEC): USAID's searchable catalogue of program documents, with a record page for each report and links to its PDF on pdf.usaid.gov.",
+"rebuild": "dec",
+"saved": 148474,
+"first": "2006",
+"last": "2025",
+"today": "No address"
+},
+{
+"host": "blog.usaid.gov",
+"group": "Blog and stories",
+"summary": "USAID Impact, the agency's official blog (2010 onward): first-person posts by staff and partners about programs worldwide, organized by topic, region and year.",
+"rebuild": "usaid-blog",
+"saved": 82181,
+"first": "2010",
+"last": "2024",
+"today": "No address"
+},
+{
+"host": "aidscape.usaid.gov",
+"group": "Programs and partnerships",
+"summary": "Aidscape: USAID's search and data platform (2019 onward), mostly search and API pages.",
+"rebuild": "",
+"saved": 60058,
+"first": "2019",
+"last": "2025",
+"today": "No address"
+},
+{
+"host": "2012-2017.usaid.gov",
+"group": "Archived editions",
+"summary": "USAID's own frozen copy of www.usaid.gov as it stood from 2012 to January 2017, kept online by the agency as an official archive.",
+"rebuild": "usaid-archives",
+"saved": 57383,
+"first": "2017",
+"last": "2025",
+"today": "Does not answer"
+},
+{
+"host": "2017-2020.usaid.gov",
+"group": "Archived editions",
+"summary": "USAID's own frozen copy of www.usaid.gov as it stood from 2017 to January 2021, kept online by the agency as an official archive, with pages in Russian, French, Vietnamese and other languages.",
+"rebuild": "usaid-archives",
+"saved": 51521,
+"first": "2021",
+"last": "2025",
+"today": "Does not answer"
+},
+{
+"host": "oig.usaid.gov",
+"group": "Inspector General",
+"summary": "USAID's Office of Inspector General: audit and investigation reports, semiannual reports to Congress, hotline. Independent of the agency's management.",
+"rebuild": "",
+"saved": 48129,
+"first": "2012",
+"last": "2025",
+"today": "Answers"
+},
+{
+"host": "uatweb.usaid.gov",
+"group": "Archived editions",
+"summary": "Test (user-acceptance) copy of www.usaid.gov, captured in 2024 with thousands of pages and PDFs.",
+"rebuild": "",
+"saved": 24318,
+"first": "2024",
+"last": "2024",
+"today": "Answers with an error or a check page"
+},
+{
+"host": "www-origin.usaid.gov",
+"group": "Main website",
+"summary": "Origin server behind www.usaid.gov (the copy the content network fetched from).",
+"rebuild": "",
+"saved": 5705,
+"first": "2020",
+"last": "2024",
+"today": "Answers with an error or a check page"
+},
+{
+"host": "idea.usaid.gov",
+"group": "Data and maps",
+"summary": "IDEA (International Data and Economic Analysis): country dashboards and economic and social indicators prepared by USAID's economists, with downloadable briefs.",
+"rebuild": "usaid-idea",
+"saved": 5227,
+"first": "2011",
+"last": "2025",
+"today": "No address"
+},
+{
+"host": "sso.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "Staff and partner sign-in (single sign-on) service; not a public website.",
+"rebuild": "",
+"saved": 4475,
+"first": "2015",
+"last": "2025",
+"today": ""
+},
+{
+"host": "ecd.usaid.gov",
+"group": "Programs and partnerships",
+"summary": "Environmental Compliance Database: USAID's environmental reviews of its projects (Initial Environmental Examinations, assessments, Foreign Assistance Act analyses), about 3,000 archived PDFs.",
+"rebuild": "ecd",
+"saved": 4394,
+"first": "2018",
+"last": "2025",
+"today": "No address"
+},
+{
+"host": "results.usaid.gov",
+"group": "Data and maps",
+"summary": "Dollars to Results: shows what USAID spent in each country and sector and the results reported for that money.",
+"rebuild": "usaid-results",
+"saved": 3804,
+"first": "2013",
+"last": "2025",
+"today": "No address"
+},
+{
+"host": "scms.usaid.gov",
+"group": "Programs and partnerships",
+"summary": "Supply Chain Management System site (global health commodities): about 1,700 archived PDFs; much of the site sat behind a log-in.",
+"rebuild": "",
+"saved": 3537,
+"first": "2012",
+"last": "2025",
+"today": "Does not answer"
+},
+{
+"host": "tableau-uat.usaid.gov",
+"group": "Data and maps",
+"summary": "Test Tableau dashboards server.",
+"rebuild": "",
+"saved": 1933,
+"first": "2023",
+"last": "2025",
+"today": "No address"
+},
+{
+"host": "cidi.usaid.gov",
+"group": "Programs and partnerships",
+"summary": "Humanitarian assistance (BHA) site on cash and innovation, for example 'Why Cash Is Best' and 'War in Ukraine', run on ServiceNow.",
+"rebuild": "",
+"saved": 1895,
+"first": "2024",
+"last": "2025",
+"today": "No address"
+},
+{
+"host": "uatweb-2021.usaid.gov",
+"group": "Archived editions",
+"summary": "Test copy of www.usaid.gov from the 2021 redesign, including the Power Africa toolbox.",
+"rebuild": "",
+"saved": 1190,
+"first": "2022",
+"last": "2024",
+"today": "No address"
+},
+{
+"host": "divportal.usaid.gov",
+"group": "Data and maps",
+"summary": "Development Innovation Ventures (DIV) application portal.",
+"rebuild": "",
+"saved": 1040,
+"first": "2021",
+"last": "2025",
+"today": "No address"
+},
+{
+"host": "usaidlibraryguides.usaid.gov",
+"group": "Document library",
+"summary": "USAID Library research guides (LibGuides): curated reading lists and how-to guides on topics such as human rights and elections.",
+"rebuild": "",
+"saved": 976,
+"first": "2020",
+"last": "2025",
+"today": "Answers with an error or a check page"
+},
+{
+"host": "share.usaid.gov",
+"group": "Blog and stories",
+"summary": "Tableau data dashboards server.",
+"rebuild": "",
+"saved": 965,
+"first": "2021",
+"last": "2025",
+"today": "No address"
+},
+{
+"host": "datahub.usaid.gov",
+"group": "Data and maps",
+"summary": "Submission site for the Development Data Library, where partners deposited datasets for data.usaid.gov.",
+"rebuild": "",
+"saved": 769,
+"first": "2024",
+"last": "2025",
+"today": "No address"
+},
+{
+"host": "2017-2020-uat.usaid.gov",
+"group": "Archived editions",
+"summary": "Test copy of the 2017–2020 archive edition.",
+"rebuild": "",
+"saved": 682,
+"first": "2024",
+"last": "2024",
+"today": "No address"
+},
+{
+"host": "roadmaps.usaid.gov",
+"group": "Data and maps",
+"summary": "Country Roadmaps: USAID's yearly scorecards of each country's 'journey to self-reliance', with metrics, charts and country PDFs.",
+"rebuild": "usaid-roadmaps",
+"saved": 494,
+"first": "2021",
+"last": "2025",
+"today": "No address"
+},
+{
+"host": "tableau.usaid.gov",
+"group": "Data and maps",
+"summary": "Tableau data dashboards server.",
+"rebuild": "",
+"saved": 434,
+"first": "2021",
+"last": "2024",
+"today": "No address"
+},
+{
+"host": "pages.usaid.gov",
+"group": "Other",
+"summary": "USAID microsite host: reports and presentations.",
+"rebuild": "",
+"saved": 322,
+"first": "2016",
+"last": "2025",
+"today": "Does not answer"
+},
+{
+"host": "2012-2017-uat.usaid.gov",
+"group": "Archived editions",
+"summary": "Test copy of the 2012–2017 archive edition.",
+"rebuild": "",
+"saved": 252,
+"first": "2024",
+"last": "2024",
+"today": "No address"
+},
+{
+"host": "www-2021.usaid.gov",
+"group": "Main website",
+"summary": "Staging copy of the 2021 redesign of www.usaid.gov.",
+"rebuild": "",
+"saved": 235,
+"first": "2024",
+"last": "2024",
+"today": "No address"
+},
+{
+"host": "tcb.usaid.gov",
+"group": "Programs and partnerships",
+"summary": "Trade Capacity Building database: U.S. government trade-related assistance by country, with dashboards and analytical products.",
+"rebuild": "",
+"saved": 224,
+"first": "2016",
+"last": "2025",
+"today": "No address"
+},
+{
+"host": "roadmapsuat.usaid.gov",
+"group": "Data and maps",
+"summary": "Test copy of Country Roadmaps (FY24 metrics and user guides).",
+"rebuild": "",
+"saved": 163,
+"first": "2023",
+"last": "2025",
+"today": "Does not answer"
+},
+{
+"host": "mrr.usaid.gov",
+"group": "Data and maps",
+"summary": "Monitoring and results reporting dashboards (redirect pages and a few reports).",
+"rebuild": "",
+"saved": 157,
+"first": "2016",
+"last": "2025",
+"today": "No address"
+},
+{
+"host": "bhajobs.usaid.gov",
+"group": "Programs and partnerships",
+"summary": "Job announcements of the Bureau for Humanitarian Assistance.",
+"rebuild": "",
+"saved": 157,
+"first": "2024",
+"last": "2025",
+"today": "No address"
+},
+{
+"host": "scms-2021.usaid.gov",
+"group": "Programs and partnerships",
+"summary": "Program site; its archived pages are titled “User account”.",
+"rebuild": "",
+"saved": 154,
+"first": "2024",
+"last": "2024",
+"today": "No address"
+},
+{
+"host": "dis.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website; its archived pages are titled “USAID Development Information Solution”.",
+"rebuild": "",
+"saved": 129,
+"first": "2020",
+"last": "2025",
+"today": ""
+},
+{
+"host": "gh-usersguide.usaid.gov",
+"group": "Programs and partnerships",
+"summary": "Global Health users guide and Agency Mechanism Catalog.",
+"rebuild": "",
+"saved": 107,
+"first": "2019",
+"last": "2024",
+"today": "No address"
+},
+{
+"host": "foiarequest.usaid.gov",
+"group": "Programs and partnerships",
+"summary": "USAID's Freedom of Information Act (FOIA) request portal.",
+"rebuild": "",
+"saved": 106,
+"first": "2015",
+"last": "2025",
+"today": "Answers"
+},
+{
+"host": "disdev-training.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website; its archived pages are titled “USAID Development Information Solution”.",
+"rebuild": "",
+"saved": 100,
+"first": "2020",
+"last": "2025",
+"today": ""
+},
+{
+"host": "dectest.usaid.gov",
+"group": "Document library",
+"summary": "Test copy of the Development Experience Clearinghouse.",
+"rebuild": "",
+"saved": 93,
+"first": "2016",
+"last": "2025",
+"today": "No address"
+},
+{
+"host": "disdev.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website; its archived pages are titled “USAID Development Information Solution”.",
+"rebuild": "",
+"saved": 92,
+"first": "2020",
+"last": "2025",
+"today": ""
+},
+{
+"host": "disdev-migration.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website; its archived pages are titled “USAID Development Information Solution”.",
+"rebuild": "",
+"saved": 91,
+"first": "2020",
+"last": "2025",
+"today": ""
+},
+{
+"host": "disdev-uat.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website; its archived pages are titled “USAID Development Information Solution”.",
+"rebuild": "",
+"saved": 89,
+"first": "2020",
+"last": "2025",
+"today": ""
+},
+{
+"host": "dis-staging.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website; its archived pages are titled “USAID Development Information Solution”.",
+"rebuild": "",
+"saved": 88,
+"first": "2020",
+"last": "2024",
+"today": ""
+},
+{
+"host": "gda.usaid.gov",
+"group": "Programs and partnerships",
+"summary": "Global Development Alliance: USAID's public-private partnership program.",
+"rebuild": "",
+"saved": 78,
+"first": "2008",
+"last": "2025",
+"today": "No address"
+},
+{
+"host": "vdieast.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website; its archived pages are titled “Citrix Gateway”.",
+"rebuild": "",
+"saved": 76,
+"first": "2021",
+"last": "2025",
+"today": ""
+},
+{
+"host": "disdev-integration.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website; its archived pages are titled “USAID Development Information Solution”.",
+"rebuild": "",
+"saved": 75,
+"first": "2020",
+"last": "2025",
+"today": ""
+},
+{
+"host": "notices.usaid.gov",
+"group": "Programs and partnerships",
+"summary": "USAID Notices: internal agency notices site.",
+"rebuild": "",
+"saved": 66,
+"first": "2016",
+"last": "2025",
+"today": "No address"
+},
+{
+"host": "programnet.usaid.gov",
+"group": "Programs and partnerships",
+"summary": "Program site; its archived pages are titled “Log in | ProgramNet”.",
+"rebuild": "",
+"saved": 62,
+"first": "2020",
+"last": "2025",
+"today": "Does not answer"
+},
+{
+"host": "gh-usersguide-dev.usaid.gov",
+"group": "Programs and partnerships",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website; its archived pages are titled “Agency Mechanism Catalog 3.0”.",
+"rebuild": "",
+"saved": 62,
+"first": "2022",
+"last": "2024",
+"today": "No address"
+},
+{
+"host": "ngoportal.usaid.gov",
+"group": "Programs and partnerships",
+"summary": "PVS Portal: sign-in portal for nonprofit partner registration.",
+"rebuild": "",
+"saved": 59,
+"first": "2021",
+"last": "2024",
+"today": "Answers with an error or a check page"
+},
+{
+"host": "sonarqubedev.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website; its archived pages are titled “SonarQube”.",
+"rebuild": "",
+"saved": 37,
+"first": "2020",
+"last": "2025",
+"today": ""
+},
+{
+"host": "tcbuat.usaid.gov",
+"group": "Programs and partnerships",
+"summary": "Test copy of the Trade Capacity Building database.",
+"rebuild": "",
+"saved": 37,
+"first": "2023",
+"last": "2025",
+"today": "Does not answer"
+},
+{
+"host": "share-uat.usaid.gov",
+"group": "Blog and stories",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website.",
+"rebuild": "",
+"saved": 28,
+"first": "2022",
+"last": "2024",
+"today": "No address"
+},
+{
+"host": "dfd.usaid.gov",
+"group": "Programs and partnerships",
+"summary": "Digital Front Door. In 2024 the Wayback Machine captured an online-gambling advertisement at this address.",
+"rebuild": "",
+"saved": 25,
+"first": "2024",
+"last": "2024",
+"today": "No address"
+},
+{
+"host": "teams.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website; its archived pages are titled “TEAMS”.",
+"rebuild": "",
+"saved": 21,
+"first": "2020",
+"last": "2025",
+"today": ""
+},
+{
+"host": "abacus.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website.",
+"rebuild": "",
+"saved": 14,
+"first": "2021",
+"last": "2024",
+"today": ""
+},
+{
+"host": "aamp.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website; its archived pages are titled “Application and Award Management Portal (AAMP)”.",
+"rebuild": "",
+"saved": 13,
+"first": "2021",
+"last": "2025",
+"today": ""
+},
+{
+"host": "teams-dev.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website; its archived pages are titled “TEAMS”.",
+"rebuild": "",
+"saved": 12,
+"first": "2020",
+"last": "2024",
+"today": ""
+},
+{
+"host": "ssouat.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website; its archived pages are titled “Advanced External Adapter Selector”.",
+"rebuild": "",
+"saved": 11,
+"first": "2021",
+"last": "2024",
+"today": ""
+},
+{
+"host": "teams-test.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website; its archived pages are titled “TEAMS”.",
+"rebuild": "",
+"saved": 11,
+"first": "2020",
+"last": "2024",
+"today": ""
+},
+{
+"host": "peter-test-manager.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website; its archived pages are titled “Home Page - PETER.Manager”.",
+"rebuild": "",
+"saved": 10,
+"first": "2022",
+"last": "2024",
+"today": ""
+},
+{
+"host": "teams-uat.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website; its archived pages are titled “TEAMS”.",
+"rebuild": "",
+"saved": 10,
+"first": "2020",
+"last": "2024",
+"today": ""
+},
+{
+"host": "usaidinfo.usaid.gov",
+"group": "Other",
+"summary": "Other USAID host.",
+"rebuild": "",
+"saved": 10,
+"first": "2020",
+"last": "2025",
+"today": "No address"
+},
+{
+"host": "usaidinfotest.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website.",
+"rebuild": "",
+"saved": 10,
+"first": "2020",
+"last": "2025",
+"today": ""
+},
+{
+"host": "disdevspa-integration.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website; its archived pages are titled “USAID Development Information Solution”.",
+"rebuild": "",
+"saved": 9,
+"first": "2023",
+"last": "2025",
+"today": ""
+},
+{
+"host": "my.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website.",
+"rebuild": "",
+"saved": 7,
+"first": "2020",
+"last": "2025",
+"today": ""
+},
+{
+"host": "abacuslogin.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website; its archived pages are titled “Abacus”.",
+"rebuild": "",
+"saved": 6,
+"first": "2022",
+"last": "2024",
+"today": ""
+},
+{
+"host": "resultsuat.usaid.gov",
+"group": "Data and maps",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website; its archived pages are titled “USAID Dollars to Results”.",
+"rebuild": "",
+"saved": 6,
+"first": "2023",
+"last": "2025",
+"today": "Does not answer"
+},
+{
+"host": "utrams.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website; its archived pages are titled “UTRAMS”.",
+"rebuild": "",
+"saved": 5,
+"first": "2021",
+"last": "2025",
+"today": ""
+},
+{
+"host": "devutrams.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website; its archived pages are titled “UTRAMS”.",
+"rebuild": "",
+"saved": 4,
+"first": "2024",
+"last": "2025",
+"today": ""
+},
+{
+"host": "teams-staging.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website; its archived pages are titled “TEAMS”.",
+"rebuild": "",
+"saved": 3,
+"first": "2022",
+"last": "2024",
+"today": ""
+},
+{
+"host": "utrams-staging.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website; its archived pages are titled “UTRAMS”.",
+"rebuild": "",
+"saved": 3,
+"first": "2021",
+"last": "2025",
+"today": ""
+},
+{
+"host": "utrams-sso-staging.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website; its archived pages are titled “Validation request”.",
+"rebuild": "",
+"saved": 3,
+"first": "2021",
+"last": "2024",
+"today": ""
+},
+{
+"host": "ngoportal-uat.usaid.gov",
+"group": "Programs and partnerships",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2022",
+"last": "2024",
+"today": "Answers with an error or a check page"
+},
+{
+"host": "peter-manager.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website; its archived pages are titled “Home Page - PETER.Manager”. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2024",
+"last": "2024",
+"today": ""
+},
+{
+"host": "peter-qa-manager.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website; its archived pages are titled “Home Page - PETER.Manager”. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2024",
+"last": "2024",
+"today": ""
+},
+{
+"host": "peter-qa-responder.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website; its archived pages are titled “Home Page - PETER.Responder”. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2024",
+"last": "2025",
+"today": ""
+},
+{
+"host": "peter-responder.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website; its archived pages are titled “Home Page - PETER.Responder”. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2024",
+"last": "2024",
+"today": ""
+},
+{
+"host": "peter-test-responder.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website; its archived pages are titled “Home Page - PETER.Responder”. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2024",
+"last": "2025",
+"today": ""
+},
+{
+"host": "peter-training-manager.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website; its archived pages are titled “Home Page - PETER.Manager”. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2024",
+"last": "2025",
+"today": ""
+},
+{
+"host": "peter-training-mobile.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website; its archived pages are titled “Test Page”. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2024",
+"last": "2025",
+"today": ""
+},
+{
+"host": "peter-training-responder.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website; its archived pages are titled “Home Page - PETER.Responder”. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2024",
+"last": "2025",
+"today": ""
+},
+{
+"host": "prod-pvsportal.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website; its archived pages are titled “PVS”. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2024",
+"last": "2024",
+"today": ""
+},
+{
+"host": "psaid.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website; its archived pages are titled “bhapsaid - BHA PSAid”. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2024",
+"last": "2024",
+"today": ""
+},
+{
+"host": "qacolombiamonitor.usaid.gov",
+"group": "Data and maps",
+"summary": "Data or mapping site; its archived pages are titled “Program USAID Colombia MONITOR”. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2024",
+"last": "2024",
+"today": "Does not answer"
+},
+{
+"host": "dfddev-uat.usaid.gov",
+"group": "Programs and partnerships",
+"summary": "Test host of the Digital Front Door. Its only archived page (2023–2025) is an online-gambling advertisement.",
+"rebuild": "",
+"saved": 1,
+"first": "2023",
+"last": "2025",
+"today": "No address"
+},
+{
+"host": "dfddev.usaid.gov",
+"group": "Programs and partnerships",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website; its archived pages are titled “USAID Digital Front Door”. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2023",
+"last": "2024",
+"today": "No address"
+},
+{
+"host": "dfd-staging.usaid.gov",
+"group": "Programs and partnerships",
+"summary": "Staging host of the Digital Front Door. Its only archived page (2024–2025) is an online-gambling advertisement.",
+"rebuild": "",
+"saved": 1,
+"first": "2024",
+"last": "2025",
+"today": "No address"
+},
+{
+"host": "colombiamonitor.usaid.gov",
+"group": "Data and maps",
+"summary": "Data or mapping site. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2024",
+"last": "2024",
+"today": "Does not answer"
+},
+{
+"host": "cat-dev.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website; its archived pages are titled “Agency Mechanism Catalog 3.0”. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2024",
+"last": "2024",
+"today": ""
+},
+{
+"host": "cat.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website; its archived pages are titled “Agency Mechanism Catalog 3.0”. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2024",
+"last": "2024",
+"today": ""
+},
+{
+"host": "bhajobstest.usaid.gov",
+"group": "Programs and partnerships",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website; its archived pages are titled “BHA New About - BHA Jobs”. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2024",
+"last": "2024",
+"today": "No address"
+},
+{
+"host": "storiesuat.usaid.gov",
+"group": "Blog and stories",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2024",
+"last": "2024",
+"today": "No address"
+},
+{
+"host": "apisaml2colombiamonitor.usaid.gov",
+"group": "Other",
+"summary": "Other USAID host; its archived pages are titled “Program USAID Colombia MONITOR”. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2024",
+"last": "2024",
+"today": "Does not answer"
+},
+{
+"host": "apireportscolombiamonitor.usaid.gov",
+"group": "Other",
+"summary": "Other USAID host; its archived pages are titled “Program USAID Colombia MONITOR”. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2024",
+"last": "2024",
+"today": "Does not answer"
+},
+{
+"host": "apilogincolombiamonitor.usaid.gov",
+"group": "Other",
+"summary": "Other USAID host; its archived pages are titled “Program USAID Colombia MONITOR”. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2024",
+"last": "2024",
+"today": "Does not answer"
+},
+{
+"host": "aidscapeuat.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "Test copy of Aidscape.",
+"rebuild": "",
+"saved": 1,
+"first": "2023",
+"last": "2024",
+"today": ""
+},
+{
+"host": "abacustestlogin.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website; its archived pages are titled “Abacus”. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2024",
+"last": "2025",
+"today": ""
+},
+{
+"host": "test-pvsportal.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website; its archived pages are titled “PVS”. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2024",
+"last": "2025",
+"today": ""
+},
+{
+"host": "abacustest.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2024",
+"last": "2024",
+"today": ""
+},
+{
+"host": "uat-pvsportal.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website; its archived pages are titled “PVS”. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2024",
+"last": "2025",
+"today": ""
+},
+{
+"host": "uatscms.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website; its archived pages are titled “Log in”. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2024",
+"last": "2024",
+"today": ""
+},
+{
+"host": "uatscms-2021.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website; its archived pages are titled “User account”. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2024",
+"last": "2024",
+"today": ""
+},
+{
+"host": "usaidinfodev.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2023",
+"last": "2024",
+"today": ""
+},
+{
+"host": "usgiad.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website; its archived pages are titled “USGIAD Login page - USGIAD”. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2024",
+"last": "2025",
+"today": ""
+},
+{
+"host": "aamptest.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2024",
+"last": "2025",
+"today": ""
+},
+{
+"host": "ideauat.usaid.gov",
+"group": "Data and maps",
+"summary": "Test copy of IDEA.",
+"rebuild": "",
+"saved": 1,
+"first": "2023",
+"last": "2024",
+"today": "Does not answer"
+},
+{
+"host": "gisdev.usaid.gov",
+"group": "Data and maps",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website; its archived pages are titled “IIS Windows Server”. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2024",
+"last": "2024",
+"today": "No address"
+},
+{
+"host": "ghsurveys-prod.usaid.gov",
+"group": "Data and maps",
+"summary": "Data or mapping site. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2024",
+"last": "2024",
+"today": "No address"
+},
+{
+"host": "geotest.usaid.gov",
+"group": "Data and maps",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website; its archived pages are titled “IIS Windows Server”. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2024",
+"last": "2025",
+"today": "No address"
+},
+{
+"host": "geodev.usaid.gov",
+"group": "Data and maps",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website; its archived pages are titled “IIS Windows Server”. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2024",
+"last": "2025",
+"today": "No address"
+},
+{
+"host": "gateway-utrams.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website; its archived pages are titled “UTRAMS”. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2024",
+"last": "2024",
+"today": ""
+},
+{
+"host": "disspa-staging.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website; its archived pages are titled “USAID Development Information Solution”. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2023",
+"last": "2024",
+"today": ""
+},
+{
+"host": "mitam.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website; its archived pages are titled “MITAM Dashboard | MITAM”. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2024",
+"last": "2024",
+"today": ""
+},
+{
+"host": "disspa.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website; its archived pages are titled “USAID Development Information Solution”. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2023",
+"last": "2024",
+"today": ""
+},
+{
+"host": "disreporting-training.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2023",
+"last": "2025",
+"today": ""
+},
+{
+"host": "disreporting.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2023",
+"last": "2025",
+"today": ""
+},
+{
+"host": "disdevtableau.usaid.gov",
+"group": "Data and maps",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2023",
+"last": "2024",
+"today": "No address"
+},
+{
+"host": "disdevspa-uat.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website; its archived pages are titled “USAID Development Information Solution”. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2023",
+"last": "2025",
+"today": ""
+},
+{
+"host": "mrruat.usaid.gov",
+"group": "Data and maps",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website; its archived pages are titled “MRR: Redirect”. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2023",
+"last": "2024",
+"today": "No address"
+},
+{
+"host": "disdevspa-training.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website; its archived pages are titled “USAID Development Information Solution”. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2023",
+"last": "2025",
+"today": ""
+},
+{
+"host": "disdevspa-migration.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website; its archived pages are titled “USAID Development Information Solution”. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2023",
+"last": "2025",
+"today": ""
+},
+{
+"host": "disdevspa.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website; its archived pages are titled “USAID Development Information Solution”. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2023",
+"last": "2024",
+"today": ""
+},
+{
+"host": "gopher.info.usaid.gov",
+"group": "Early sites (info.usaid.gov)",
+"summary": "1990s-2000s host that also served copies of USAID's main web content (stories, country pages, photos).",
+"rebuild": "",
+"saved": 157709,
+"first": "1999",
+"last": "2012",
+"today": "No address"
+},
+{
+"host": "apps1.info.usaid.gov",
+"group": "Early sites (info.usaid.gov)",
+"summary": "Event calendar application (WebEvent), 2006–2014.",
+"rebuild": "",
+"saved": 103597,
+"first": "2006",
+"last": "2014",
+"today": "No address"
+},
+{
+"host": "library.info.usaid.gov",
+"group": "Document library",
+"summary": "Online catalogue of the USAID Knowledge Services Center library (2000–2012).",
+"rebuild": "",
+"saved": 93018,
+"first": "2000",
+"last": "2012",
+"today": "No address"
+},
+{
+"host": "search.info.usaid.gov",
+"group": "Early sites (info.usaid.gov)",
+"summary": "Site search for the early USAID website (1999–2009).",
+"rebuild": "",
+"saved": 78748,
+"first": "1999",
+"last": "2009",
+"today": "No address"
+},
+{
+"host": "gemini.info.usaid.gov",
+"group": "Early sites (info.usaid.gov)",
+"summary": "Older host of the Environmental Compliance Database and a photo directory.",
+"rebuild": "",
+"saved": 66091,
+"first": "1998",
+"last": "2017",
+"today": "No address"
+},
+{
+"host": "albania.usaid.gov",
+"group": "Country missions",
+"summary": "USAID/Albania mission site in Albanian and English: success stories, photo galleries, activities (2006–2013).",
+"rebuild": "albania",
+"saved": 65733,
+"first": "2006",
+"last": "2013",
+"today": "No address"
+},
+{
+"host": "ftp.info.usaid.gov",
+"group": "Early sites (info.usaid.gov)",
+"summary": "1990s-2000s host that also served copies of USAID's main web content and PDFs.",
+"rebuild": "",
+"saved": 60666,
+"first": "1999",
+"last": "2012",
+"today": "No address"
+},
+{
+"host": "kosovo.info.usaid.gov",
+"group": "Early sites (info.usaid.gov)",
+"summary": "Copy of USAID main-site content served under a Kosovo host (1999–2012).",
+"rebuild": "",
+"saved": 59588,
+"first": "1999",
+"last": "2012",
+"today": "No address"
+},
+{
+"host": "sa.usaid.gov",
+"group": "Country missions",
+"summary": "USAID/Southern Africa and South Africa mission site: news and success story archives (2010–2022).",
+"rebuild": "sa",
+"saved": 47454,
+"first": "2010",
+"last": "2022",
+"today": "No address"
+},
+{
+"host": "ukraine.usaid.gov",
+"group": "Country missions",
+"summary": "USAID/Ukraine mission site in Ukrainian and English, with an events calendar (2006–2013).",
+"rebuild": "ukraine",
+"saved": 46677,
+"first": "2006",
+"last": "2013",
+"today": "No address"
+},
+{
+"host": "georgia.usaid.gov",
+"group": "Country missions",
+"summary": "USAID/Georgia mission site in Georgian and English, news archive (2006–2013).",
+"rebuild": "georgia",
+"saved": 46256,
+"first": "2006",
+"last": "2013",
+"today": "No address"
+},
+{
+"host": "indonesia.usaid.gov",
+"group": "Country missions",
+"summary": "Website of a USAID country or regional mission; its archived pages are titled “Department of State Assistant Secretary for Oceans, Environment, and Science Visits Bali V”.",
+"rebuild": "indonesia",
+"saved": 43431,
+"first": "2006",
+"last": "2013",
+"today": "No address"
+},
+{
+"host": "kenya.usaid.gov",
+"group": "Country missions",
+"summary": "USAID/Kenya mission site: program and project pages by sector (2007–2013).",
+"rebuild": "kenya",
+"saved": 42756,
+"first": "2007",
+"last": "2013",
+"today": "No address"
+},
+{
+"host": "moldova.usaid.gov",
+"group": "Country missions",
+"summary": "Website of a USAID country or regional mission; its archived pages are titled “USAID/Moldova | Welcome page”.",
+"rebuild": "moldova",
+"saved": 41427,
+"first": "2006",
+"last": "2013",
+"today": "No address"
+},
+{
+"host": "forums.info.usaid.gov",
+"group": "Early sites (info.usaid.gov)",
+"summary": "Discussion forums, including procurement announcements (2001–2017).",
+"rebuild": "",
+"saved": 37154,
+"first": "2001",
+"last": "2017",
+"today": "No address"
+},
+{
+"host": "haiti.usaid.gov",
+"group": "Country missions",
+"summary": "USAID/Haiti mission site, about 2,000 archived PDFs (2008–2013).",
+"rebuild": "haiti",
+"saved": 32147,
+"first": "2008",
+"last": "2013",
+"today": "No address"
+},
+{
+"host": "belarus.usaid.gov",
+"group": "Country missions",
+"summary": "Website of a USAID country or regional mission; its archived pages are titled “USAID/Belarus | Welcome page”.",
+"rebuild": "belarus",
+"saved": 29620,
+"first": "2006",
+"last": "2013",
+"today": "No address"
+},
+{
+"host": "procurement.usaid.gov",
+"group": "Programs and partnerships",
+"summary": "USAID procurement announcements and discussion forums (2016–2023).",
+"rebuild": "procurement",
+"saved": 22586,
+"first": "2016",
+"last": "2023",
+"today": "No address"
+},
+{
+"host": "philippines.usaid.gov",
+"group": "Country missions",
+"summary": "Website of a USAID country or regional mission; its archived pages are titled “USAID Philippines | Official Website”.",
+"rebuild": "philippines",
+"saved": 20026,
+"first": "2006",
+"last": "2013",
+"today": "No address"
+},
+{
+"host": "partnerships.usaid.gov",
+"group": "Programs and partnerships",
+"summary": "USAID Global Partnerships: database of public-private partnerships and resource partners (2015–2021).",
+"rebuild": "partnerships",
+"saved": 19821,
+"first": "2015",
+"last": "2021",
+"today": "No address"
+},
+{
+"host": "afghanistan.usaid.gov",
+"group": "Country missions",
+"summary": "USAID/Afghanistan mission site: programs and about 1,400 archived PDFs (2007–2022).",
+"rebuild": "afghanistan",
+"saved": 16964,
+"first": "2007",
+"last": "2013",
+"today": "No address"
+},
+{
+"host": "aidsfree.usaid.gov",
+"group": "Programs and partnerships",
+"summary": "AIDSFree: HIV prevention and treatment resources and guidance database (2015–2020).",
+"rebuild": "aidsfree",
+"saved": 14266,
+"first": "2015",
+"last": "2020",
+"today": "No address"
+},
+{
+"host": "info.usaid.gov",
+"group": "Early sites (info.usaid.gov)",
+"summary": "USAID's original 1990s website: regions, publications, procurement notices, press releases, Famine Early Warning (FEWS).",
+"rebuild": "",
+"saved": 12455,
+"first": "1997",
+"last": "2013",
+"today": "No address"
+},
+{
+"host": "transition.usaid.gov",
+"group": "Programs and partnerships",
+"summary": "Copies of USAID country and press pages (largely Pakistan) under a 'transition' host, 2012–2022.",
+"rebuild": "",
+"saved": 11606,
+"first": "2012",
+"last": "2022",
+"today": "No address"
+},
+{
+"host": "russia.usaid.gov",
+"group": "Country missions",
+"summary": "Website of a USAID country or regional mission; its archived pages are titled “USAID Russia Mission”.",
+"rebuild": "russia",
+"saved": 8543,
+"first": "2006",
+"last": "2012",
+"today": "No address"
+},
+{
+"host": "centralasia.usaid.gov",
+"group": "Country missions",
+"summary": "USAID Central Asian Republics regional mission site, in Russian and English (2006–2021).",
+"rebuild": "centralasia",
+"saved": 8188,
+"first": "2006",
+"last": "2021",
+"today": "No address"
+},
+{
+"host": "egypt.usaid.gov",
+"group": "Country missions",
+"summary": "Website of a USAID country or regional mission; its archived pages are titled “USAID/Egypt Business Procurement : Home Page”.",
+"rebuild": "egypt",
+"saved": 6547,
+"first": "2006",
+"last": "2013",
+"today": "No address"
+},
+{
+"host": "elsalvador.usaid.gov",
+"group": "Country missions",
+"summary": "Website of a USAID country or regional mission; its archived pages are titled “USAID/El Salvador Homepage”.",
+"rebuild": "elsalvador",
+"saved": 6523,
+"first": "2008",
+"last": "2013",
+"today": "No address"
+},
+{
+"host": "eastafrica.usaid.gov",
+"group": "Country missions",
+"summary": "Website of a USAID country or regional mission; its archived pages are titled “Common Market for East and Southern Africa (COMESA)”.",
+"rebuild": "eastafrica",
+"saved": 6002,
+"first": "2007",
+"last": "2013",
+"today": "No address"
+},
+{
+"host": "nepal.usaid.gov",
+"group": "Country missions",
+"summary": "Website of a USAID country or regional mission; its archived pages are titled “Welcome to USAID/Nepal”.",
+"rebuild": "nepal",
+"saved": 5387,
+"first": "2007",
+"last": "2013",
+"today": "No address"
+},
+{
+"host": "senegal.usaid.gov",
+"group": "Country missions",
+"summary": "Website of a USAID country or regional mission; its archived pages are titled “USAID / Senegal | Whats New”.",
+"rebuild": "senegal",
+"saved": 5352,
+"first": "2006",
+"last": "2013",
+"today": "No address"
+},
+{
+"host": "colombia.usaid.gov",
+"group": "Country missions",
+"summary": "Website of a USAID country or regional mission; its archived pages are titled “Inicio”.",
+"rebuild": "colombia",
+"saved": 5343,
+"first": "2007",
+"last": "2013",
+"today": "No address"
+},
+{
+"host": "gaia.info.usaid.gov",
+"group": "Early sites (info.usaid.gov)",
+"summary": "Early USAID web server (1996–2008): regions, publications, procurement.",
+"rebuild": "",
+"saved": 4861,
+"first": "1996",
+"last": "2008",
+"today": "No address"
+},
+{
+"host": "romania.usaid.gov",
+"group": "Country missions",
+"summary": "Website of a USAID country or regional mission; its archived pages are titled “United States Diplomatic Mission to Bucharest, Romania”.",
+"rebuild": "romania",
+"saved": 4790,
+"first": "2006",
+"last": "2010",
+"today": "No address"
+},
+{
+"host": "montenegro.usaid.gov",
+"group": "Country missions",
+"summary": "Website of a USAID country or regional mission; its archived pages are titled “USAID”.",
+"rebuild": "",
+"saved": 4696,
+"first": "2008",
+"last": "2013",
+"today": "No address"
+},
+{
+"host": "serbia.usaid.gov",
+"group": "Country missions",
+"summary": "Website of a USAID country or regional mission; its archived pages are titled “USAID | Serbia and Montenegro | Welcome”.",
+"rebuild": "",
+"saved": 4592,
+"first": "2008",
+"last": "2013",
+"today": "No address"
+},
+{
+"host": "egateg.usaid.gov",
+"group": "Programs and partnerships",
+"summary": "Economic Growth resource library from USAID's economic growth bureau (2011–2022).",
+"rebuild": "",
+"saved": 4464,
+"first": "2011",
+"last": "2015",
+"today": "No address"
+},
+{
+"host": "serbia-montenegro.usaid.gov",
+"group": "Country missions",
+"summary": "Website of a USAID country or regional mission; its archived pages are titled “USAID | Serbia and Montenegro | Welcome”.",
+"rebuild": "",
+"saved": 3981,
+"first": "2006",
+"last": "2013",
+"today": "No address"
+},
+{
+"host": "armenia.usaid.gov",
+"group": "Country missions",
+"summary": "Website of a USAID country or regional mission; its archived pages are titled “USAID / Armenia Home : Welcome to USAID/Armenia!”.",
+"rebuild": "armenia",
+"saved": 3603,
+"first": "2006",
+"last": "2013",
+"today": "No address"
+},
+{
+"host": "vietnam.usaid.gov",
+"group": "Country missions",
+"summary": "Website of a USAID country or regional mission; its archived pages are titled “USAID Vietnam Mission Website”.",
+"rebuild": "vietnam",
+"saved": 3244,
+"first": "2009",
+"last": "2013",
+"today": "No address"
+},
+{
+"host": "gaia.usaid.gov",
+"group": "Early sites (info.usaid.gov)",
+"summary": "Early USAID web server (1998–2007).",
+"rebuild": "",
+"saved": 3215,
+"first": "1998",
+"last": "2007",
+"today": "No address"
+},
+{
+"host": "stories.usaid.gov",
+"group": "Blog and stories",
+"summary": "USAID Stories: long-form, photo- and video-rich feature stories about people and programs (for example 'The End of Extreme Poverty').",
+"rebuild": "usaid-stories",
+"saved": 3187,
+"first": "2015",
+"last": "2023",
+"today": "No address"
+},
+{
+"host": "macedonia.usaid.gov",
+"group": "Country missions",
+"summary": "Website of a USAID country or regional mission; its archived pages are titled “USAID Macedonia Success Stories”.",
+"rebuild": "macedonia",
+"saved": 3056,
+"first": "2006",
+"last": "2013",
+"today": "No address"
+},
+{
+"host": "timor-leste.usaid.gov",
+"group": "Country missions",
+"summary": "Website of a USAID country or regional mission; its archived pages are titled “Home | USAID / Timor-Leste”.",
+"rebuild": "timor-leste",
+"saved": 3044,
+"first": "2006",
+"last": "2013",
+"today": "No address"
+},
+{
+"host": "trainethelp.usaid.gov",
+"group": "Programs and partnerships",
+"summary": "Support site for TraiNet/VCS, USAID's participant training and visa system (2009–2019).",
+"rebuild": "",
+"saved": 3036,
+"first": "2009",
+"last": "2019",
+"today": "No address"
+},
+{
+"host": "ecuador.usaid.gov",
+"group": "Country missions",
+"summary": "Website of a USAID country or regional mission; its archived pages are titled “USAID/Ecuador”.",
+"rebuild": "",
+"saved": 3006,
+"first": "2006",
+"last": "2013",
+"today": "No address"
+},
+{
+"host": "bloguat.usaid.gov",
+"group": "Blog and stories",
+"summary": "Test copy of the USAID Impact blog.",
+"rebuild": "",
+"saved": 2928,
+"first": "2018",
+"last": "2023",
+"today": "No address"
+},
+{
+"host": "brazil.usaid.gov",
+"group": "Country missions",
+"summary": "Website of a USAID country or regional mission; its archived pages are titled “Home | USAID Brazil”.",
+"rebuild": "brazil",
+"saved": 2686,
+"first": "2007",
+"last": "2013",
+"today": "No address"
+},
+{
+"host": "frontiers.usaid.gov",
+"group": "Blog and stories",
+"summary": "Frontiers in Development, a USAID publication and event site (2012–2014).",
+"rebuild": "",
+"saved": 2422,
+"first": "2012",
+"last": "2014",
+"today": "No address"
+},
+{
+"host": "jordan.usaid.gov",
+"group": "Country missions",
+"summary": "Website of a USAID country or regional mission; its archived pages are titled “USAID/ Jordan”.",
+"rebuild": "",
+"saved": 2287,
+"first": "2006",
+"last": "2013",
+"today": "No address"
+},
+{
+"host": "pvo.usaid.gov",
+"group": "Programs and partnerships",
+"summary": "U.S. PVO Registry: the list of private voluntary organizations registered with USAID (2006–2017).",
+"rebuild": "",
+"saved": 2129,
+"first": "2006",
+"last": "2017",
+"today": "No address"
+},
+{
+"host": "ethiopia.usaid.gov",
+"group": "Country missions",
+"summary": "Website of a USAID country or regional mission; its archived pages are titled “USAID/Ethiopia”.",
+"rebuild": "",
+"saved": 2061,
+"first": "2006",
+"last": "2013",
+"today": "No address"
+},
+{
+"host": "bulgaria.usaid.gov",
+"group": "Country missions",
+"summary": "Website of a USAID country or regional mission; its archived pages are titled “USAID - BULGARIA”.",
+"rebuild": "bulgaria",
+"saved": 2048,
+"first": "2007",
+"last": "2013",
+"today": "No address"
+},
+{
+"host": "africastories.usaid.gov",
+"group": "Blog and stories",
+"summary": "USAID in Africa success stories (2006–2012).",
+"rebuild": "",
+"saved": 1988,
+"first": "2006",
+"last": "2012",
+"today": "No address"
+},
+{
+"host": "ac.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website; its archived pages are titled “Not Found”.",
+"rebuild": "",
+"saved": 1967,
+"first": "2011",
+"last": "2021",
+"today": ""
+},
+{
+"host": "origin.usaid.gov",
+"group": "Main website",
+"summary": "Origin server for www.usaid.gov; the Wayback Machine holds about 1,670 policy (ADS) PDFs captured from it in 2016.",
+"rebuild": "",
+"saved": 1804,
+"first": "2016",
+"last": "2016",
+"today": "No address"
+},
+{
+"host": "srilanka.usaid.gov",
+"group": "Country missions",
+"summary": "Website of a USAID country or regional mission; its archived pages are titled “USAID/Sri Lanka - Programs”.",
+"rebuild": "",
+"saved": 1714,
+"first": "2008",
+"last": "2013",
+"today": "No address"
+},
+{
+"host": "explorer.usaid.gov",
+"group": "Data and maps",
+"summary": "Foreign Aid Explorer: country-by-country data on U.S. foreign assistance, with dashboards and data queries.",
+"rebuild": "",
+"saved": 1678,
+"first": "2015",
+"last": "2021",
+"today": "No address"
+},
+{
+"host": "paraguay.usaid.gov",
+"group": "Country missions",
+"summary": "Website of a USAID country or regional mission; its archived pages are titled “USAID / Paraguay”.",
+"rebuild": "",
+"saved": 1583,
+"first": "2007",
+"last": "2013",
+"today": "No address"
+},
+{
+"host": "map.usaid.gov",
+"group": "Data and maps",
+"summary": "Interactive map of USAID projects (Aid Tracker).",
+"rebuild": "",
+"saved": 1346,
+"first": "2012",
+"last": "2017",
+"today": "No address"
+},
+{
+"host": "namibia.usaid.gov",
+"group": "Country missions",
+"summary": "Website of a USAID country or regional mission; its archived pages are titled “USAID/Namibia Africa: Home Page”.",
+"rebuild": "",
+"saved": 1258,
+"first": "2006",
+"last": "2008",
+"today": "No address"
+},
+{
+"host": "cambodia.usaid.gov",
+"group": "Country missions",
+"summary": "Website of a USAID country or regional mission; its archived pages are titled “USAID / Cambodia | Home”.",
+"rebuild": "",
+"saved": 1228,
+"first": "2008",
+"last": "2013",
+"today": "No address"
+},
+{
+"host": "nigeria.usaid.gov",
+"group": "Country missions",
+"summary": "Website of a USAID country or regional mission; its archived pages are titled “USAID/Nigeria”.",
+"rebuild": "",
+"saved": 1147,
+"first": "2008",
+"last": "2013",
+"today": "No address"
+},
+{
+"host": "iraq.usaid.gov",
+"group": "Country missions",
+"summary": "Website of a USAID country or regional mission; its archived pages are titled “USAID/Iraq |”.",
+"rebuild": "",
+"saved": 1037,
+"first": "2011",
+"last": "2013",
+"today": "No address"
+},
+{
+"host": "nicaragua.usaid.gov",
+"group": "Country missions",
+"summary": "Website of a USAID country or regional mission; its archived pages are titled “USAID/Nicaragua”.",
+"rebuild": "",
+"saved": 991,
+"first": "2006",
+"last": "2013",
+"today": "No address"
+},
+{
+"host": "jamaica.usaid.gov",
+"group": "Country missions",
+"summary": "Website of a USAID country or regional mission; its archived pages are titled “USAID/Jamaica: Economic Growth”.",
+"rebuild": "",
+"saved": 990,
+"first": "2007",
+"last": "2013",
+"today": "No address"
+},
+{
+"host": "ict.usaid.gov",
+"group": "Programs and partnerships",
+"summary": "ICT@USAID inventory and democracy and governance publications (2006–2011).",
+"rebuild": "",
+"saved": 866,
+"first": "2006",
+"last": "2011",
+"today": "No address"
+},
+{
+"host": "projects-albania.usaid.gov",
+"group": "Country missions",
+"summary": "Website of a USAID country or regional mission; its archived pages are titled “THE ALBANIAN INITIATIVE: COORDINATED ACTION AGAINST HUMAN TRAFFICKING”.",
+"rebuild": "",
+"saved": 853,
+"first": "2009",
+"last": "2013",
+"today": "No address"
+},
+{
+"host": "bolivia.usaid.gov",
+"group": "Country missions",
+"summary": "Website of a USAID country or regional mission; its archived pages are titled “USAID Bolivia: Pagina Principal”.",
+"rebuild": "",
+"saved": 819,
+"first": "2006",
+"last": "2013",
+"today": "No address"
+},
+{
+"host": "liberia.usaid.gov",
+"group": "Country missions",
+"summary": "Website of a USAID country or regional mission; its archived pages are titled “USAID/Liberia | Working with Liberians to lift Liberia”.",
+"rebuild": "",
+"saved": 812,
+"first": "2010",
+"last": "2013",
+"today": "No address"
+},
+{
+"host": "azerbaijan.usaid.gov",
+"group": "Country missions",
+"summary": "Website of a USAID country or regional mission; its archived pages are titled “USAID/Azerbaijan”.",
+"rebuild": "",
+"saved": 766,
+"first": "2007",
+"last": "2013",
+"today": "No address"
+},
+{
+"host": "50.usaid.gov",
+"group": "Main website",
+"summary": "USAID's 50th anniversary site (2011): stories, infographics and events.",
+"rebuild": "",
+"saved": 686,
+"first": "2011",
+"last": "2015",
+"today": "No address"
+},
+{
+"host": "madagascar.usaid.gov",
+"group": "Country missions",
+"summary": "Website of a USAID country or regional mission; its archived pages are titled “USAID/Madagascar”.",
+"rebuild": "",
+"saved": 645,
+"first": "2012",
+"last": "2013",
+"today": "No address"
+},
+{
+"host": "peru.usaid.gov",
+"group": "Country missions",
+"summary": "Website of a USAID country or regional mission; its archived pages are titled “USAID Peru”.",
+"rebuild": "",
+"saved": 552,
+"first": "2006",
+"last": "2013",
+"today": "No address"
+},
+{
+"host": "5thbday.usaid.gov",
+"group": "Main website",
+"summary": "'A Promise Renewed' child-survival campaign site (5th birthday).",
+"rebuild": "",
+"saved": 486,
+"first": "2012",
+"last": "2021",
+"today": "No address"
+},
+{
+"host": "mali.usaid.gov",
+"group": "Country missions",
+"summary": "Website of a USAID country or regional mission; its archived pages are titled “USAID Mali: Development activities”.",
+"rebuild": "",
+"saved": 484,
+"first": "2006",
+"last": "2013",
+"today": "No address"
+},
+{
+"host": "explorerdev.usaid.gov",
+"group": "Data and maps",
+"summary": "Development copy of Foreign Aid Explorer (titled 'FA.gov').",
+"rebuild": "",
+"saved": 482,
+"first": "2016",
+"last": "2021",
+"today": "No address"
+},
+{
+"host": "rcsa.usaid.gov",
+"group": "Country missions",
+"summary": "Website of a USAID country or regional mission; its archived pages are titled “USAID-RCSA”.",
+"rebuild": "",
+"saved": 466,
+"first": "2006",
+"last": "2008",
+"today": "No address"
+},
+{
+"host": "pvc-ki.usaid.gov",
+"group": "Programs and partnerships",
+"summary": "Program site; its archived pages are titled “USAID Private and Voluntary Cooperation: Document View”.",
+"rebuild": "",
+"saved": 464,
+"first": "2005",
+"last": "2007",
+"today": "No address"
+},
+{
+"host": "herzegovina.usaid.gov",
+"group": "Country missions",
+"summary": "Website of a USAID country or regional mission; its archived pages are titled “USAID BiH”.",
+"rebuild": "",
+"saved": 463,
+"first": "2006",
+"last": "2013",
+"today": "No address"
+},
+{
+"host": "bosnia.usaid.gov",
+"group": "Country missions",
+"summary": "Website of a USAID country or regional mission; its archived pages are titled “USAID BiH”.",
+"rebuild": "",
+"saved": 458,
+"first": "2006",
+"last": "2013",
+"today": "No address"
+},
+{
+"host": "mongolia.usaid.gov",
+"group": "Country missions",
+"summary": "Website of a USAID country or regional mission; its archived pages are titled “USAID Mongolia”.",
+"rebuild": "",
+"saved": 453,
+"first": "2008",
+"last": "2013",
+"today": "No address"
+},
+{
+"host": "tanzania.usaid.gov",
+"group": "Country missions",
+"summary": "Website of a USAID country or regional mission; its archived pages are titled “USAID Africa: Tanzania”.",
+"rebuild": "",
+"saved": 352,
+"first": "2006",
+"last": "2008",
+"today": "No address"
+},
+{
+"host": "qesdb.usaid.gov",
+"group": "Data and maps",
+"summary": "Data or mapping site; its archived pages are titled “United States Diplomatic Mission to Bucharest, Romania”.",
+"rebuild": "",
+"saved": 351,
+"first": "2006",
+"last": "2009",
+"today": "No address"
+},
+{
+"host": "ghana.usaid.gov",
+"group": "Country missions",
+"summary": "Website of a USAID country or regional mission; its archived pages are titled “USAID/Ghana”.",
+"rebuild": "",
+"saved": 345,
+"first": "2008",
+"last": "2013",
+"today": "No address"
+},
+{
+"host": "zambia.usaid.gov",
+"group": "Country missions",
+"summary": "Website of a USAID country or regional mission; its archived pages are titled “USAID/Zambia”.",
+"rebuild": "",
+"saved": 341,
+"first": "2008",
+"last": "2013",
+"today": "No address"
+},
+{
+"host": "decsearch.usaid.gov",
+"group": "Document library",
+"summary": "Earlier search front end for the Development Experience Clearinghouse.",
+"rebuild": "",
+"saved": 335,
+"first": "2011",
+"last": "2019",
+"today": "No address"
+},
+{
+"host": "ideadev.usaid.gov",
+"group": "Data and maps",
+"summary": "Development copy of IDEA.",
+"rebuild": "",
+"saved": 333,
+"first": "2017",
+"last": "2021",
+"today": "No address"
+},
+{
+"host": "action.usaid.gov",
+"group": "Blog and stories",
+"summary": "Stories or media site; its archived pages are titled “Template for website redirection”.",
+"rebuild": "",
+"saved": 318,
+"first": "2011",
+"last": "2015",
+"today": "No address"
+},
+{
+"host": "croatia.usaid.gov",
+"group": "Country missions",
+"summary": "Website of a USAID country or regional mission; its archived pages are titled “USAID Croatia - The United States Agency for International Development”.",
+"rebuild": "",
+"saved": 310,
+"first": "2007",
+"last": "2010",
+"today": "No address"
+},
+{
+"host": "africaphotos.usaid.gov",
+"group": "Blog and stories",
+"summary": "USAID in Africa photo library (2006–2012).",
+"rebuild": "",
+"saved": 299,
+"first": "2006",
+"last": "2012",
+"today": "No address"
+},
+{
+"host": "ghiqc.usaid.gov",
+"group": "Programs and partnerships",
+"summary": "Program site; its archived pages are titled “USAID GH IQCs: Home”.",
+"rebuild": "",
+"saved": 283,
+"first": "2007",
+"last": "2013",
+"today": "No address"
+},
+{
+"host": "hurricane.info.usaid.gov",
+"group": "Early sites (info.usaid.gov)",
+"summary": "USAID hurricane assistance pages for Latin America and the Caribbean (1999–2013).",
+"rebuild": "",
+"saved": 282,
+"first": "1999",
+"last": "2013",
+"today": "No address"
+},
+{
+"host": "eads.usaid.gov",
+"group": "Programs and partnerships",
+"summary": "Program site; its archived pages are titled “USAID Data Services”.",
+"rebuild": "",
+"saved": 273,
+"first": "2014",
+"last": "2021",
+"today": "No address"
+},
+{
+"host": "forward.usaid.gov",
+"group": "Blog and stories",
+"summary": "Stories or media site; its archived pages are titled “USAID - This site has been moved”.",
+"rebuild": "",
+"saved": 259,
+"first": "2010",
+"last": "2014",
+"today": "No address"
+},
+{
+"host": "selfreliance.usaid.gov",
+"group": "Blog and stories",
+"summary": "Self-Reliance Roadmap pages (2019–2021).",
+"rebuild": "",
+"saved": 244,
+"first": "2019",
+"last": "2021",
+"today": "Answers with an error or a check page"
+},
+{
+"host": "lebanon.usaid.gov",
+"group": "Country missions",
+"summary": "Website of a USAID country or regional mission; its archived pages are titled “USAID: Lebanon: WELCOME TO USAID | LEBANON”.",
+"rebuild": "",
+"saved": 226,
+"first": "2006",
+"last": "2013",
+"today": "No address"
+},
+{
+"host": "uganda.usaid.gov",
+"group": "Country missions",
+"summary": "Website of a USAID country or regional mission; its archived pages are titled “USAID/Uganda | HOME”.",
+"rebuild": "",
+"saved": 212,
+"first": "2007",
+"last": "2013",
+"today": "No address"
+},
+{
+"host": "knowledge.usaid.gov",
+"group": "Document library",
+"summary": "USAID knowledge management portal (2003–2013).",
+"rebuild": "",
+"saved": 209,
+"first": "2003",
+"last": "2013",
+"today": "No address"
+},
+{
+"host": "portfolio.usaid.gov",
+"group": "Data and maps",
+"summary": "Project search of USAID's portfolio (2013–2022).",
+"rebuild": "",
+"saved": 176,
+"first": "2013",
+"last": "2017",
+"today": "No address"
+},
+{
+"host": "pacificislands.usaid.gov",
+"group": "Country missions",
+"summary": "Website of a USAID country or regional mission; its archived pages are titled “USAID Pacific Islands | Official Website”.",
+"rebuild": "",
+"saved": 173,
+"first": "2011",
+"last": "2013",
+"today": "No address"
+},
+{
+"host": "extra.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website; its archived pages are titled “Module - Financial Reporting”.",
+"rebuild": "",
+"saved": 167,
+"first": "2016",
+"last": "2021",
+"today": ""
+},
+{
+"host": "rwanda.usaid.gov",
+"group": "Country missions",
+"summary": "Website of a USAID country or regional mission; its archived pages are titled “USAID/Rwanda Home Page”.",
+"rebuild": "",
+"saved": 159,
+"first": "2006",
+"last": "2009",
+"today": "No address"
+},
+{
+"host": "dis2dev.usaid.gov",
+"group": "Data and maps",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website.",
+"rebuild": "",
+"saved": 136,
+"first": "2022",
+"last": "2022",
+"today": "No address"
+},
+{
+"host": "wlid.usaid.gov",
+"group": "Programs and partnerships",
+"summary": "Program site; its archived pages are titled “Democracy Fellows Program Home - World Learning and USAID”.",
+"rebuild": "",
+"saved": 133,
+"first": "2006",
+"last": "2015",
+"today": "No address"
+},
+{
+"host": "ethiopia-transition.usaid.gov",
+"group": "Country missions",
+"summary": "Website of a USAID country or regional mission; its archived pages are titled “USAID/Ethiopia”.",
+"rebuild": "",
+"saved": 127,
+"first": "2012",
+"last": "2012",
+"today": "No address"
+},
+{
+"host": "mrrdev.usaid.gov",
+"group": "Data and maps",
+"summary": "Development copy of the results reporting dashboards.",
+"rebuild": "",
+"saved": 127,
+"first": "2016",
+"last": "2021",
+"today": "No address"
+},
+{
+"host": "tcbdev.usaid.gov",
+"group": "Programs and partnerships",
+"summary": "Development copy of the Trade Capacity Building database.",
+"rebuild": "",
+"saved": 124,
+"first": "2016",
+"last": "2021",
+"today": "No address"
+},
+{
+"host": "odw.info.usaid.gov",
+"group": "Early sites (info.usaid.gov)",
+"summary": "Part of USAID's early web presence under info.usaid.gov; its archived pages are titled “Operation Day's Work - U.S.A.”.",
+"rebuild": "",
+"saved": 119,
+"first": "2000",
+"last": "2008",
+"today": "No address"
+},
+{
+"host": "webforms.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website; its archived pages are titled “Welcome to USAID Web Forms”.",
+"rebuild": "",
+"saved": 118,
+"first": "2015",
+"last": "2022",
+"today": ""
+},
+{
+"host": "mexico.usaid.gov",
+"group": "Country missions",
+"summary": "Website of a USAID country or regional mission; its archived pages are titled “Ventures: A Powerful Platform for India's Front-Line Health Workers”.",
+"rebuild": "",
+"saved": 116,
+"first": "2013",
+"last": "2014",
+"today": "No address"
+},
+{
+"host": "sbmart.usaid.gov",
+"group": "Programs and partnerships",
+"summary": "Small business site. Later captures show a parked-domain page.",
+"rebuild": "",
+"saved": 111,
+"first": "2019",
+"last": "2023",
+"today": "No address"
+},
+{
+"host": "oig.usaid.gov:80",
+"group": "Inspector General",
+"summary": "The Inspector General site reached on port 80 (same site as oig.usaid.gov).",
+"rebuild": "",
+"saved": 104,
+"first": "2020",
+"last": "2020",
+"today": "Answers"
+},
+{
+"host": "evalweb.usaid.gov",
+"group": "Document library",
+"summary": "EvalWeb: USAID's evaluation policy and guidance pages (2006–2011).",
+"rebuild": "",
+"saved": 104,
+"first": "2006",
+"last": "2011",
+"today": "No address"
+},
+{
+"host": "partners.usaid.gov",
+"group": "Programs and partnerships",
+"summary": "Program site; its archived pages are titled “USAID: Development Partners Resources”.",
+"rebuild": "",
+"saved": 102,
+"first": "2006",
+"last": "2013",
+"today": "No address"
+},
+{
+"host": "staffcare.usaid.gov",
+"group": "Programs and partnerships",
+"summary": "USAID Staff Care program for employees (counseling, backup care).",
+"rebuild": "",
+"saved": 89,
+"first": "2012",
+"last": "2016",
+"today": "No address"
+},
+{
+"host": "disdevws2dev.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website; its archived pages are titled “USAID Development Information Solution”.",
+"rebuild": "",
+"saved": 85,
+"first": "2020",
+"last": "2021",
+"today": ""
+},
+{
+"host": "identity.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website; its archived pages are titled “Validation request”.",
+"rebuild": "",
+"saved": 83,
+"first": "2021",
+"last": "2023",
+"today": ""
+},
+{
+"host": "universityengagement.usaid.gov",
+"group": "Programs and partnerships",
+"summary": "Program site; its archived pages are titled “University Engagement | University Engagement”.",
+"rebuild": "",
+"saved": 77,
+"first": "2011",
+"last": "2014",
+"today": "No address"
+},
+{
+"host": "disdev-test.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website; its archived pages are titled “USAID Development Information Solution”.",
+"rebuild": "",
+"saved": 76,
+"first": "2020",
+"last": "2023",
+"today": ""
+},
+{
+"host": "trainetweb.usaid.gov",
+"group": "Programs and partnerships",
+"summary": "Program site; its archived pages are titled “USAID TraiNet-VCS”.",
+"rebuild": "",
+"saved": 63,
+"first": "2008",
+"last": "2016",
+"today": "No address"
+},
+{
+"host": "wellnessstaffcare.usaid.gov",
+"group": "Programs and partnerships",
+"summary": "Program site; its archived pages are titled “Motivation Login”.",
+"rebuild": "",
+"saved": 58,
+"first": "2013",
+"last": "2016",
+"today": "No address"
+},
+{
+"host": "hawkeye.info.usaid.gov",
+"group": "Early sites (info.usaid.gov)",
+"summary": "Part of USAID's early web presence under info.usaid.gov; its archived pages are titled “Index of /”.",
+"rebuild": "",
+"saved": 58,
+"first": "1996",
+"last": "2011",
+"today": "No address"
+},
+{
+"host": "gsearch.info.usaid.gov",
+"group": "Early sites (info.usaid.gov)",
+"summary": "Part of USAID's early web presence under info.usaid.gov; its archived pages are titled “Google Search Tips”.",
+"rebuild": "",
+"saved": 58,
+"first": "2008",
+"last": "2013",
+"today": "No address"
+},
+{
+"host": "eadsdev.usaid.gov",
+"group": "Programs and partnerships",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website; its archived pages are titled “USAID Data Services”.",
+"rebuild": "",
+"saved": 58,
+"first": "2016",
+"last": "2021",
+"today": "No address"
+},
+{
+"host": "disdev-loadtest.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website.",
+"rebuild": "",
+"saved": 57,
+"first": "2020",
+"last": "2020",
+"today": ""
+},
+{
+"host": "mfwd.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website; its archived pages are titled “FWD - Home”.",
+"rebuild": "",
+"saved": 53,
+"first": "2011",
+"last": "2014",
+"today": ""
+},
+{
+"host": "vdi.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website; its archived pages are titled “Citrix Access Gateway”.",
+"rebuild": "",
+"saved": 53,
+"first": "2016",
+"last": "2016",
+"today": ""
+},
+{
+"host": "trainet-vcs.usaid.gov",
+"group": "Programs and partnerships",
+"summary": "Program site; its archived pages are titled “USAID TraiNet-VCS”.",
+"rebuild": "",
+"saved": 42,
+"first": "2011",
+"last": "2019",
+"today": "No address"
+},
+{
+"host": "university.usaid.gov",
+"group": "Programs and partnerships",
+"summary": "Program site; its archived pages are titled “USAID Learning Site Login [MaestroC/]”.",
+"rebuild": "",
+"saved": 39,
+"first": "2009",
+"last": "2013",
+"today": "No address"
+},
+{
+"host": "gh-usersguide-staging.usaid.gov",
+"group": "Programs and partnerships",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website; its archived pages are titled “GH Users Guide - Home”.",
+"rebuild": "",
+"saved": 34,
+"first": "2020",
+"last": "2021",
+"today": "No address"
+},
+{
+"host": "panama.usaid.gov",
+"group": "Country missions",
+"summary": "Website of a USAID country or regional mission; its archived pages are titled “USAID/Panama website”.",
+"rebuild": "",
+"saved": 27,
+"first": "2008",
+"last": "2008",
+"today": "No address"
+},
+{
+"host": "identity-staging.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website; its archived pages are titled “Validation request”.",
+"rebuild": "",
+"saved": 27,
+"first": "2021",
+"last": "2023",
+"today": ""
+},
+{
+"host": "java.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website; its archived pages are titled “USAID: Telling our Story”.",
+"rebuild": "",
+"saved": 26,
+"first": "2006",
+"last": "2010",
+"today": ""
+},
+{
+"host": "cdie.usaid.gov",
+"group": "Document library",
+"summary": "Statistics pages of the Center for Development Information and Evaluation (2004–2007).",
+"rebuild": "",
+"saved": 26,
+"first": "2004",
+"last": "2007",
+"today": "No address"
+},
+{
+"host": "search1.info.usaid.gov",
+"group": "Early sites (info.usaid.gov)",
+"summary": "Part of USAID's early web presence under info.usaid.gov; its archived pages are titled “Quick Tips and Examples”.",
+"rebuild": "",
+"saved": 25,
+"first": "2006",
+"last": "2006",
+"today": "No address"
+},
+{
+"host": "ac-sp.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website.",
+"rebuild": "",
+"saved": 22,
+"first": "2013",
+"last": "2021",
+"today": ""
+},
+{
+"host": "igvdi.usaid.gov",
+"group": "Inspector General",
+"summary": "Inspector General host; its archived pages are titled “Citrix Gateway”.",
+"rebuild": "",
+"saved": 20,
+"first": "2018",
+"last": "2022",
+"today": "Does not answer"
+},
+{
+"host": "extranet.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website; its archived pages are titled “USAID: Web Services”.",
+"rebuild": "",
+"saved": 19,
+"first": "2002",
+"last": "2004",
+"today": ""
+},
+{
+"host": "vdiwest.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website; its archived pages are titled “Citrix Gateway”.",
+"rebuild": "",
+"saved": 19,
+"first": "2022",
+"last": "2022",
+"today": ""
+},
+{
+"host": "lists.info.usaid.gov:8080",
+"group": "Early sites (info.usaid.gov)",
+"summary": "Part of USAID's early web presence under info.usaid.gov; its archived pages are titled “List archives at LISTS.INFO.USAID.GOV”.",
+"rebuild": "",
+"saved": 18,
+"first": "2003",
+"last": "2004",
+"today": "No address"
+},
+{
+"host": "pattuat.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website.",
+"rebuild": "",
+"saved": 18,
+"first": "2020",
+"last": "2021",
+"today": ""
+},
+{
+"host": "claimswebdev-integration.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website; its archived pages are titled “USAID Development Information Solution”.",
+"rebuild": "",
+"saved": 17,
+"first": "2020",
+"last": "2022",
+"today": ""
+},
+{
+"host": "claimswebdev-migration.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website; its archived pages are titled “USAID Development Information Solution”.",
+"rebuild": "",
+"saved": 15,
+"first": "2020",
+"last": "2022",
+"today": ""
+},
+{
+"host": "claimswebdev.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website; its archived pages are titled “Home page - DIS_Test_Harness”.",
+"rebuild": "",
+"saved": 15,
+"first": "2020",
+"last": "2023",
+"today": ""
+},
+{
+"host": "claimsweb-staging.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website; its archived pages are titled “Validation request”.",
+"rebuild": "",
+"saved": 15,
+"first": "2020",
+"last": "2023",
+"today": ""
+},
+{
+"host": "claimswebdev-training.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website; its archived pages are titled “USAID Development Information Solution”.",
+"rebuild": "",
+"saved": 15,
+"first": "2020",
+"last": "2022",
+"today": ""
+},
+{
+"host": "claimswebdev-uat.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website; its archived pages are titled “USAID Development Information Solution”.",
+"rebuild": "",
+"saved": 14,
+"first": "2020",
+"last": "2023",
+"today": ""
+},
+{
+"host": "claimsweb.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website; its archived pages are titled “Validation request”.",
+"rebuild": "",
+"saved": 13,
+"first": "2020",
+"last": "2023",
+"today": ""
+},
+{
+"host": "vpn.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website; its archived pages are titled “Pulse Connect Secure - PleaseWait”.",
+"rebuild": "",
+"saved": 13,
+"first": "2020",
+"last": "2022",
+"today": ""
+},
+{
+"host": "afganio.usaid.gov",
+"group": "Country missions",
+"summary": "Website of a USAID country or regional mission.",
+"rebuild": "",
+"saved": 12,
+"first": "2013",
+"last": "2013",
+"today": "No address"
+},
+{
+"host": "disdev2-identity-uat.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website; its archived pages are titled “USAID Authentication”.",
+"rebuild": "",
+"saved": 12,
+"first": "2021",
+"last": "2022",
+"today": ""
+},
+{
+"host": "commons.usaid.gov",
+"group": "Programs and partnerships",
+"summary": "Program site; its archived pages are titled “USAID: Global Development Commons”.",
+"rebuild": "",
+"saved": 10,
+"first": "2010",
+"last": "2010",
+"today": "No address"
+},
+{
+"host": "disdev2-identity-training.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website; its archived pages are titled “USAID Authentication”.",
+"rebuild": "",
+"saved": 10,
+"first": "2021",
+"last": "2022",
+"today": ""
+},
+{
+"host": "dis-identity.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website; its archived pages are titled “Validation request”.",
+"rebuild": "",
+"saved": 10,
+"first": "2021",
+"last": "2023",
+"today": ""
+},
+{
+"host": "ecuador.usaid.gov:8888",
+"group": "Country missions",
+"summary": "Website of a USAID country or regional mission.",
+"rebuild": "",
+"saved": 9,
+"first": "2011",
+"last": "",
+"today": "No address"
+},
+{
+"host": "dliportal.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website; its archived pages are titled “DLI Information Sharing Space”.",
+"rebuild": "",
+"saved": 9,
+"first": "2009",
+"last": "2016",
+"today": ""
+},
+{
+"host": "claimswebdev-test.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website; its archived pages are titled “USAID Development Information Solution”.",
+"rebuild": "",
+"saved": 9,
+"first": "2020",
+"last": "2023",
+"today": ""
+},
+{
+"host": "claimswebdev-loadtest.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website; its archived pages are titled “USAID Development Information Solution”.",
+"rebuild": "",
+"saved": 9,
+"first": "2020",
+"last": "2020",
+"today": ""
+},
+{
+"host": "sbc.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website; its archived pages are titled “Citrix Access Gateway”.",
+"rebuild": "",
+"saved": 8,
+"first": "2004",
+"last": "2015",
+"today": ""
+},
+{
+"host": "dis-identity-staging.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website; its archived pages are titled “Validation request”.",
+"rebuild": "",
+"saved": 8,
+"first": "2021",
+"last": "2023",
+"today": ""
+},
+{
+"host": "cms.dca.usaid.gov",
+"group": "Other",
+"summary": "Other USAID host.",
+"rebuild": "",
+"saved": 7,
+"first": "2019",
+"last": "2021",
+"today": "No address"
+},
+{
+"host": "india.usaid.gov",
+"group": "Country missions",
+"summary": "Website of a USAID country or regional mission; its archived pages are titled “United States Agency for International Development - India”.",
+"rebuild": "",
+"saved": 7,
+"first": "2008",
+"last": "2009",
+"today": "No address"
+},
+{
+"host": "disdev2-identity-test.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website.",
+"rebuild": "",
+"saved": 7,
+"first": "2021",
+"last": "2022",
+"today": ""
+},
+{
+"host": "resultsdev.usaid.gov",
+"group": "Data and maps",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website; its archived pages are titled “USAID Dollars to Results”.",
+"rebuild": "",
+"saved": 6,
+"first": "2020",
+"last": "2021",
+"today": "No address"
+},
+{
+"host": "guinea.usaid.gov",
+"group": "Country missions",
+"summary": "Website of a USAID country or regional mission; its archived pages are titled “USAID Guinea”.",
+"rebuild": "",
+"saved": 5,
+"first": "2008",
+"last": "2009",
+"today": "No address"
+},
+{
+"host": "pakistan.usaid.gov",
+"group": "Country missions",
+"summary": "Website of a USAID country or regional mission; its archived pages are titled “USAID/Pakistan Home Page”.",
+"rebuild": "",
+"saved": 5,
+"first": "2008",
+"last": "2008",
+"today": "No address"
+},
+{
+"host": "webta.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website; its archived pages are titled “WebTA”.",
+"rebuild": "",
+"saved": 5,
+"first": "2020",
+"last": "2023",
+"today": ""
+},
+{
+"host": "vdipiv.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website.",
+"rebuild": "",
+"saved": 4,
+"first": "2021",
+"last": "",
+"today": ""
+},
+{
+"host": "aaplan-api.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website; its archived pages are titled “Validation request”.",
+"rebuild": "",
+"saved": 4,
+"first": "2020",
+"last": "2023",
+"today": ""
+},
+{
+"host": "guatemala.usaid.gov",
+"group": "Country missions",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website; its archived pages are titled “USAID/Guatemala”.",
+"rebuild": "",
+"saved": 4,
+"first": "2008",
+"last": "2008",
+"today": "No address"
+},
+{
+"host": "aaplan.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "Acquisition and Assistance Plan application. In 2023 the Wayback Machine captured an online-gambling advertisement at this address.",
+"rebuild": "",
+"saved": 4,
+"first": "2020",
+"last": "2023",
+"today": ""
+},
+{
+"host": "westafrica.usaid.gov",
+"group": "Country missions",
+"summary": "Website of a USAID country or regional mission; its archived pages are titled “USAID West Africa: Home Page”.",
+"rebuild": "",
+"saved": 4,
+"first": "2008",
+"last": "2008",
+"today": "No address"
+},
+{
+"host": "aaplandev-integration.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website; its archived pages are titled “A & A Plan”.",
+"rebuild": "",
+"saved": 4,
+"first": "2020",
+"last": "2023",
+"today": ""
+},
+{
+"host": "aaplandevazure-uat.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website; its archived pages are titled “A & A Plan”.",
+"rebuild": "",
+"saved": 4,
+"first": "2020",
+"last": "2023",
+"today": ""
+},
+{
+"host": "aaplandevazure-test.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website; its archived pages are titled “A & A Plan”.",
+"rebuild": "",
+"saved": 4,
+"first": "2020",
+"last": "2023",
+"today": ""
+},
+{
+"host": "aaplandevazure.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website; its archived pages are titled “A & A Plan”.",
+"rebuild": "",
+"saved": 4,
+"first": "2020",
+"last": "2023",
+"today": ""
+},
+{
+"host": "aaplan-staging.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website; its archived pages are titled “Validation request”.",
+"rebuild": "",
+"saved": 4,
+"first": "2020",
+"last": "2023",
+"today": ""
+},
+{
+"host": "aaplan-api2.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website; its archived pages are titled “Validation request”.",
+"rebuild": "",
+"saved": 4,
+"first": "2020",
+"last": "2023",
+"today": ""
+},
+{
+"host": "aaplandev-training.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website; its archived pages are titled “A & A Plan”.",
+"rebuild": "",
+"saved": 4,
+"first": "2020",
+"last": "2023",
+"today": ""
+},
+{
+"host": "kosovo.usaid.gov",
+"group": "Country missions",
+"summary": "Website of a USAID country or regional mission; its archived pages are titled “USAID Kosovo”.",
+"rebuild": "",
+"saved": 3,
+"first": "2008",
+"last": "2008",
+"today": "No address"
+},
+{
+"host": "adfs.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website.",
+"rebuild": "",
+"saved": 3,
+"first": "2021",
+"last": "2021",
+"today": ""
+},
+{
+"host": "gaiaa.info.usaid.gov:8080",
+"group": "Early sites (info.usaid.gov)",
+"summary": "Part of USAID's early web presence under info.usaid.gov; its archived pages are titled “Test Page for Apache Installation”.",
+"rebuild": "",
+"saved": 3,
+"first": "2003",
+"last": "2003",
+"today": "No address"
+},
+{
+"host": "igsbc.usaid.gov",
+"group": "Inspector General",
+"summary": "Inspector General host.",
+"rebuild": "",
+"saved": 3,
+"first": "2020",
+"last": "",
+"today": "No address"
+},
+{
+"host": "sierraleone.usaid.gov",
+"group": "Country missions",
+"summary": "Website of a USAID country or regional mission; its archived pages are titled “USAID Sierra Leone”.",
+"rebuild": "",
+"saved": 3,
+"first": "2008",
+"last": "2008",
+"today": "No address"
+},
+{
+"host": "pagesuat.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website.",
+"rebuild": "",
+"saved": 3,
+"first": "2020",
+"last": "2022",
+"today": ""
+},
+{
+"host": "benin.usaid.gov",
+"group": "Country missions",
+"summary": "Website of a USAID country or regional mission; its archived pages are titled “USAID Benin”.",
+"rebuild": "",
+"saved": 3,
+"first": "2008",
+"last": "2008",
+"today": "No address"
+},
+{
+"host": "globalpulse2010.usaid.gov",
+"group": "Programs and partnerships",
+"summary": "Program site. The Wayback Machine holds only two addresses here.",
+"rebuild": "",
+"saved": 2,
+"first": "2013",
+"last": "2013",
+"today": "No address"
+},
+{
+"host": "malawi.usaid.gov",
+"group": "Country missions",
+"summary": "Website of a USAID country or regional mission; its archived pages are titled “USAID Malawi”. The Wayback Machine holds only two addresses here.",
+"rebuild": "",
+"saved": 2,
+"first": "2008",
+"last": "2008",
+"today": "No address"
+},
+{
+"host": "dis2test.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website; its archived pages are titled “K2 Designer”. The Wayback Machine holds only two addresses here.",
+"rebuild": "",
+"saved": 2,
+"first": "2022",
+"last": "2022",
+"today": ""
+},
+{
+"host": "mozambique.usaid.gov",
+"group": "Country missions",
+"summary": "Website of a USAID country or regional mission; its archived pages are titled “USAID Mozambique”. The Wayback Machine holds only two addresses here.",
+"rebuild": "",
+"saved": 2,
+"first": "2008",
+"last": "2008",
+"today": "No address"
+},
+{
+"host": "ecuador.usaid.gov:8080",
+"group": "Country missions",
+"summary": "Website of a USAID country or regional mission. The Wayback Machine holds only two addresses here.",
+"rebuild": "",
+"saved": 2,
+"first": "2011",
+"last": "",
+"today": "No address"
+},
+{
+"host": "dominicanrepublic.usaid.gov",
+"group": "Country missions",
+"summary": "Website of a USAID country or regional mission; its archived pages are titled “USAID/Dominican Republic: Home Page”. The Wayback Machine holds only two addresses here.",
+"rebuild": "",
+"saved": 2,
+"first": "2008",
+"last": "2008",
+"today": "No address"
+},
+{
+"host": "disdev2-identity-integration.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website. The Wayback Machine holds only two addresses here.",
+"rebuild": "",
+"saved": 2,
+"first": "2021",
+"last": "2022",
+"today": ""
+},
+{
+"host": "remoteaccess.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website. The Wayback Machine holds only two addresses here.",
+"rebuild": "",
+"saved": 2,
+"first": "2020",
+"last": "",
+"today": ""
+},
+{
+"host": "1.usaid.gov",
+"group": "Other",
+"summary": "Other USAID host; its archived pages are titled “Welcome to the US Petabox”. The Wayback Machine holds only two addresses here.",
+"rebuild": "",
+"saved": 2,
+"first": "2013",
+"last": "2013",
+"today": "No address"
+},
+{
+"host": "utrams-sso.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website; its archived pages are titled “Validation request”. The Wayback Machine holds only two addresses here.",
+"rebuild": "",
+"saved": 2,
+"first": "2021",
+"last": "2023",
+"today": ""
+},
+{
+"host": "kyrgyzstan.usaid.gov",
+"group": "Country missions",
+"summary": "Website of a USAID country or regional mission; its archived pages are titled “USAID/Kyrgyzstan | Central Asian Republics”. The Wayback Machine holds only two addresses here.",
+"rebuild": "",
+"saved": 2,
+"first": "2012",
+"last": "2012",
+"today": "No address"
+},
+{
+"host": "morocco.usaid.gov",
+"group": "Country missions",
+"summary": "Website of a USAID country or regional mission; its archived pages are titled “USAID/Morocco :: Home page”. The Wayback Machine holds only two addresses here.",
+"rebuild": "",
+"saved": 2,
+"first": "2008",
+"last": "2008",
+"today": "No address"
+},
+{
+"host": "folsom.usaid.gov:3845",
+"group": "Other",
+"summary": "Other USAID host; its archived pages are titled “On-Line Registration”. The Wayback Machine holds only two addresses here.",
+"rebuild": "",
+"saved": 2,
+"first": "2002",
+"last": "2003",
+"today": "No address"
+},
+{
+"host": "w.usaid.gov",
+"group": "Main website",
+"summary": "Part of the main website; its archived pages are titled “Welcome to the US Petabox”. The Wayback Machine holds only two addresses here.",
+"rebuild": "",
+"saved": 2,
+"first": "2013",
+"last": "2013",
+"today": "No address"
+},
+{
+"host": "westbankgaza.usaid.gov",
+"group": "Country missions",
+"summary": "Website of a USAID country or regional mission; its archived pages are titled “USAID WB/G - PROMOTING PEACE AND STABILITY”. The Wayback Machine holds only two addresses here.",
+"rebuild": "",
+"saved": 2,
+"first": "2008",
+"last": "2008",
+"today": "No address"
+},
+{
+"host": "mydocs.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website. The Wayback Machine holds only two addresses here.",
+"rebuild": "",
+"saved": 2,
+"first": "2022",
+"last": "",
+"today": ""
+},
+{
+"host": "southernafrica.usaid.gov",
+"group": "Country missions",
+"summary": "Website of a USAID country or regional mission; its archived pages are titled “USAID-RCSA”. The Wayback Machine holds only two addresses here.",
+"rebuild": "",
+"saved": 2,
+"first": "2007",
+"last": "2007",
+"today": "No address"
+},
+{
+"host": "jects-albania.usaid.gov",
+"group": "Other",
+"summary": "Other USAID host; its archived pages are titled “Welcome to the US Petabox”. The Wayback Machine holds only two addresses here.",
+"rebuild": "",
+"saved": 2,
+"first": "2013",
+"last": "2013",
+"today": "No address"
+},
+{
+"host": "disdev2-identity.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2022",
+"last": "2022",
+"today": ""
+},
+{
+"host": "disdev2-dms-uat.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2020",
+"last": "",
+"today": ""
+},
+{
+"host": "disdev2-dms-training.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2020",
+"last": "",
+"today": ""
+},
+{
+"host": "disdev2-dms-test.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2020",
+"last": "",
+"today": ""
+},
+{
+"host": "disdev2-dms-migration.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2020",
+"last": "",
+"today": ""
+},
+{
+"host": "owa.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2006",
+"last": "2006",
+"today": ""
+},
+{
+"host": "disdev2-dms-loadtest.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2020",
+"last": "",
+"today": ""
+},
+{
+"host": "disdev2-dms-integration.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2020",
+"last": "",
+"today": ""
+},
+{
+"host": "http.www.usaid.gov",
+"group": "Main website",
+"summary": "Part of the main website. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2005",
+"last": "2006",
+"today": "No address"
+},
+{
+"host": "disdev2-dms.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2020",
+"last": "",
+"today": ""
+},
+{
+"host": "disdev-htmltopdf-uat.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website; its archived pages are titled “Your Azure Function App is up and running.”. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2020",
+"last": "2022",
+"today": ""
+},
+{
+"host": "disdev-htmltopdf-training.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website; its archived pages are titled “Your Azure Function App is up and running.”. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2020",
+"last": "2022",
+"today": ""
+},
+{
+"host": "disdev-htmltopdf-test.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website; its archived pages are titled “Your Azure Function App is up and running.”. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2020",
+"last": "2022",
+"today": ""
+},
+{
+"host": "disdev-htmltopdf-migration.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website; its archived pages are titled “Your Azure Function App is up and running.”. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2020",
+"last": "2022",
+"today": ""
+},
+{
+"host": "disdev-htmltopdf-loadtest.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website; its archived pages are titled “Your Azure Function App is up and running.”. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2020",
+"last": "2020",
+"today": ""
+},
+{
+"host": "perdiemrate.usaid.gov",
+"group": "Programs and partnerships",
+"summary": "Program site. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2008",
+"last": "2008",
+"today": "No address"
+},
+{
+"host": "disdev-htmltopdf-integration.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website; its archived pages are titled “Your Azure Function App is up and running.”. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2020",
+"last": "2022",
+"today": ""
+},
+{
+"host": "disdev-htmltopdf.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website; its archived pages are titled “Your Azure Function App is up and running.”. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2020",
+"last": "2022",
+"today": ""
+},
+{
+"host": "disapiservices-staging.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website; its archived pages are titled “Validation request”. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2023",
+"last": "2023",
+"today": ""
+},
+{
+"host": "portal.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2020",
+"last": "2021",
+"today": ""
+},
+{
+"host": "disapiservices.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website; its archived pages are titled “Validation request”. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2023",
+"last": "2023",
+"today": ""
+},
+{
+"host": "pov.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2008",
+"last": "2008",
+"today": ""
+},
+{
+"host": "ppc.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2007",
+"last": "2007",
+"today": ""
+},
+{
+"host": "disapimanagement-staging.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website; its archived pages are titled “Validation request”. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2023",
+"last": "2023",
+"today": ""
+},
+{
+"host": "disapimanagement.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website; its archived pages are titled “Validation request”. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2023",
+"last": "2023",
+"today": ""
+},
+{
+"host": "dis2uat.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2023",
+"last": "2023",
+"today": ""
+},
+{
+"host": "dis2training.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2022",
+"last": "2022",
+"today": ""
+},
+{
+"host": "dis2.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website; its archived pages are titled “Validation request”. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2023",
+"last": "2023",
+"today": ""
+},
+{
+"host": "quest.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website; its archived pages are titled “Template for website redirection”. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2013",
+"last": "2013",
+"today": ""
+},
+{
+"host": "dis-htmltopdf-staging.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website; its archived pages are titled “Your Azure Function App is up and running.”. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2020",
+"last": "2022",
+"today": ""
+},
+{
+"host": "dis-htmltopdf.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website; its archived pages are titled “Your Azure Function App is up and running.”. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2020",
+"last": "2022",
+"today": ""
+},
+{
+"host": "dis-dms-staging.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2020",
+"last": "",
+"today": ""
+},
+{
+"host": "dis-dms.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2020",
+"last": "",
+"today": ""
+},
+{
+"host": "dis-api-staging.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2020",
+"last": "",
+"today": ""
+},
+{
+"host": "dis-api.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2020",
+"last": "",
+"today": ""
+},
+{
+"host": "sba.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2007",
+"last": "2007",
+"today": ""
+},
+{
+"host": "cyprus.usaid.gov",
+"group": "Country missions",
+"summary": "Website of a USAID country or regional mission. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2013",
+"last": "2013",
+"today": "No address"
+},
+{
+"host": "claimsapidev-uat.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2020",
+"last": "",
+"today": ""
+},
+{
+"host": "claimsapidev-training.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2020",
+"last": "",
+"today": ""
+},
+{
+"host": "segig.usaid.gov",
+"group": "Inspector General",
+"summary": "Inspector General host. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2023",
+"last": "",
+"today": "Does not answer"
+},
+{
+"host": "claimsapidev-test.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2020",
+"last": "",
+"today": ""
+},
+{
+"host": "claimsapidev-migration.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2020",
+"last": "",
+"today": ""
+},
+{
+"host": "claimsapidev-loadtest.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2020",
+"last": "",
+"today": ""
+},
+{
+"host": "claimsapidev-integration.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2020",
+"last": "",
+"today": ""
+},
+{
+"host": "claimsapidev.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2020",
+"last": "",
+"today": ""
+},
+{
+"host": "claimsapi-staging.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2020",
+"last": "",
+"today": ""
+},
+{
+"host": "claimsapi.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2020",
+"last": "",
+"today": ""
+},
+{
+"host": "southafrica.usaid.gov",
+"group": "Country missions",
+"summary": "Website of a USAID country or regional mission; its archived pages are titled “USAID South Africa”. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2008",
+"last": "2008",
+"today": "No address"
+},
+{
+"host": "ssodev.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2022",
+"last": "2022",
+"today": ""
+},
+{
+"host": "bha-academy.usaid.gov",
+"group": "Programs and partnerships",
+"summary": "Program site. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2023",
+"last": "",
+"today": "No address"
+},
+{
+"host": "staffdirectory.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2021",
+"last": "2022",
+"today": ""
+},
+{
+"host": "bangladesh.usaid.gov",
+"group": "Country missions",
+"summary": "Website of a USAID country or regional mission; its archived pages are titled “USAID: Bangladesh: Bangladesh Home Page”. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2008",
+"last": "2008",
+"today": "No address"
+},
+{
+"host": "asia.usaid.gov",
+"group": "Country missions",
+"summary": "Website of a USAID country or regional mission. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2013",
+"last": "2013",
+"today": "No address"
+},
+{
+"host": "appstore.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website; its archived pages are titled “USAID Applications for your mobile device | CIO Mobile Application Store”. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2012",
+"last": "2012",
+"today": ""
+},
+{
+"host": "admin_centralasia.usaid.gov",
+"group": "Other",
+"summary": "Other USAID host. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2011",
+"last": "",
+"today": "No address"
+},
+{
+"host": "tec.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2007",
+"last": "2007",
+"today": ""
+},
+{
+"host": "aaplandevazure-api2-uat.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website; its archived pages are titled “Microsoft Azure App Service - Welcome”. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2020",
+"last": "2023",
+"today": ""
+},
+{
+"host": "aaplandevazure-api2-test.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website; its archived pages are titled “Microsoft Azure App Service - Welcome”. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2020",
+"last": "2023",
+"today": ""
+},
+{
+"host": "aaplandevazure-api-uat.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website; its archived pages are titled “Microsoft Azure App Service - Welcome”. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2020",
+"last": "2023",
+"today": ""
+},
+{
+"host": "aaplandevazure-api-test.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website; its archived pages are titled “Microsoft Azure App Service - Welcome”. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2020",
+"last": "2023",
+"today": ""
+},
+{
+"host": "aaplandevazure-api.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website; its archived pages are titled “Microsoft Azure App Service - Welcome”. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2020",
+"last": "2023",
+"today": ""
+},
+{
+"host": "usaid.usaid.gov",
+"group": "Main website",
+"summary": "Part of the main website. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2006",
+"last": "2006",
+"today": "No address"
+},
+{
+"host": "aaplandev-api2-training.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website; its archived pages are titled “Microsoft Azure App Service - Welcome”. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2020",
+"last": "2023",
+"today": ""
+},
+{
+"host": "aaplandev-api2-integration.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website; its archived pages are titled “Microsoft Azure App Service - Welcome”. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2020",
+"last": "2023",
+"today": ""
+},
+{
+"host": "aaplandev-api-training.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website; its archived pages are titled “Microsoft Azure App Service - Welcome”. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2020",
+"last": "2023",
+"today": ""
+},
+{
+"host": "uxapprd001.usaid.gov:7777",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2006",
+"last": "2006",
+"today": ""
+},
+{
+"host": "vcs.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2013",
+"last": "2013",
+"today": ""
+},
+{
+"host": "aaplandev-api-integration.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website; its archived pages are titled “Microsoft Azure App Service - Welcome”. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2020",
+"last": "2023",
+"today": ""
+},
+{
+"host": "aaplan-api2-staging.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website; its archived pages are titled “Validation request”. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2020",
+"last": "2023",
+"today": ""
+},
+{
+"host": "aaplan-api-staging.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website; its archived pages are titled “Validation request”. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2020",
+"last": "2023",
+"today": ""
+},
+{
+"host": "waterupdate.usaid.gov",
+"group": "Programs and partnerships",
+"summary": "Program site; its archived pages are titled “Water Update | waterupdate.usaid.gov”. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2012",
+"last": "2012",
+"today": "No address"
+},
+{
+"host": "zimbabwe.usaid.gov",
+"group": "Country missions",
+"summary": "Website of a USAID country or regional mission; its archived pages are titled “USAID Zimbabwe: Home”. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2008",
+"last": "2008",
+"today": "No address"
+},
+{
+"host": "webtauat.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website; its archived pages are titled “Log On”. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2020",
+"last": "2020",
+"today": ""
+},
+{
+"host": "8&u=www.usaid.gov",
+"group": "Other",
+"summary": "Other USAID host. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2007",
+"last": "2007",
+"today": "No address"
+},
+{
+"host": "50th.usaid.gov",
+"group": "Main website",
+"summary": "Part of the main website. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2013",
+"last": "2013",
+"today": "No address"
+},
+{
+"host": "forums.info.usaid.gov:9000",
+"group": "Early sites (info.usaid.gov)",
+"summary": "Part of USAID's early web presence under info.usaid.gov; its archived pages are titled “Login”. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2000",
+"last": "2000",
+"today": "No address"
+},
+{
+"host": "indonesian.usaid.gov",
+"group": "Country missions",
+"summary": "Website of a USAID country or regional mission. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2007",
+"last": "2007",
+"today": "No address"
+},
+{
+"host": "sharedev.usaid.gov",
+"group": "Blog and stories",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2023",
+"last": "2023",
+"today": "No address"
+},
+{
+"host": "ig.usaid.gov",
+"group": "Inspector General",
+"summary": "Inspector General host. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2006",
+"last": "2006",
+"today": "No address"
+},
+{
+"host": "conakry.gv.usaid.gov",
+"group": "Other",
+"summary": "Other USAID host. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2005",
+"last": "2005",
+"today": "No address"
+},
+{
+"host": "usaid.govwww.usaid.gov",
+"group": "Other",
+"summary": "Other USAID host. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2005",
+"last": "2005",
+"today": "No address"
+},
+{
+"host": "lists.info.usaid.gov",
+"group": "Early sites (info.usaid.gov)",
+"summary": "Part of USAID's early web presence under info.usaid.gov. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2004",
+"last": "2004",
+"today": "No address"
+},
+{
+"host": "gisuat.usaid.gov",
+"group": "Data and maps",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2023",
+"last": "",
+"today": "Does not answer"
+},
+{
+"host": "gistraining.usaid.gov",
+"group": "Data and maps",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2023",
+"last": "",
+"today": "Does not answer"
+},
+{
+"host": "orpheus.info.usaid.gov",
+"group": "Early sites (info.usaid.gov)",
+"summary": "Part of USAID's early web presence under info.usaid.gov; its archived pages are titled “Search”. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2001",
+"last": "2001",
+"today": "No address"
+},
+{
+"host": "gisstaging.usaid.gov",
+"group": "Data and maps",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website; its archived pages are titled “Validation request”. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2023",
+"last": "2023",
+"today": "Does not answer"
+},
+{
+"host": "ww.info.usaid.gov",
+"group": "Early sites (info.usaid.gov)",
+"summary": "Part of USAID's early web presence under info.usaid.gov. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2004",
+"last": "2004",
+"today": "No address"
+},
+{
+"host": "inside.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2004",
+"last": "2006",
+"today": ""
+},
+{
+"host": "gis.usaid.gov",
+"group": "Data and maps",
+"summary": "Data or mapping site; its archived pages are titled “Validation request”. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2023",
+"last": "2023",
+"today": "Does not answer"
+},
+{
+"host": "gatewaystaging-listener.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website; its archived pages are titled “Validation request”. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2023",
+"last": "2023",
+"today": ""
+},
+{
+"host": "gateway-listener.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website; its archived pages are titled “Validation request”. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2023",
+"last": "2023",
+"today": ""
+},
+{
+"host": "egypr.usaid.gov",
+"group": "Country missions",
+"summary": "Website of a USAID country or regional mission. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2008",
+"last": "2008",
+"today": "No address"
+},
+{
+"host": "egipt.usaid.gov",
+"group": "Country missions",
+"summary": "Website of a USAID country or regional mission. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2007",
+"last": "2007",
+"today": "No address"
+},
+{
+"host": "distableau.usaid.gov",
+"group": "Data and maps",
+"summary": "Data or mapping site; its archived pages are titled “Validation request”. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2023",
+"last": "2023",
+"today": "No address"
+},
+{
+"host": "moscow.usaid.gov",
+"group": "Country missions",
+"summary": "Website of a USAID country or regional mission. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2006",
+"last": "2006",
+"today": "No address"
+},
+{
+"host": "myconnect.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2024",
+"last": "",
+"today": ""
+},
+{
+"host": "mydisdev.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2023",
+"last": "2023",
+"today": ""
+},
+{
+"host": "mydisdev-test.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2023",
+"last": "2023",
+"today": ""
+},
+{
+"host": "mz.usaid.gov",
+"group": "Country missions",
+"summary": "Website of a USAID country or regional mission. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2003",
+"last": "2003",
+"today": "No address"
+},
+{
+"host": "nas1t.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2022",
+"last": "",
+"today": ""
+},
+{
+"host": "disdev2-identity-migration.usaid.gov",
+"group": "Staff, partner and test systems",
+"summary": "By its name and pages, a staff, partner or test system rather than a public website. The Wayback Machine holds only one address here.",
+"rebuild": "",
+"saved": 1,
+"first": "2022",
+"last": "2022",
+"today": ""
+}
+]

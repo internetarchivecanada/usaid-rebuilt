@@ -939,6 +939,7 @@ def index():
 <h1>{html.escape(TITLE)}</h1>
 <p class="lede">{html.escape(DESC)} <a href="{B}about.html">About these rebuilds</a>.</p>
 <div class="tools">{find_form("search/", "")}</div>
+<p><strong>429 host names under usaid.gov:</strong> not every one was a separate website, and 41 of them are rebuilt. <a href="{B}hosts/">See the list, what each was, and which are rebuilt</a>.</p>
 </div>
 <div class="browse" id="browse" hidden>
 <h2>Browse by topic or country</h2>
@@ -1003,8 +1004,8 @@ rebuilds were still copying files then, so their own pages may show newer counts
 <h2>What is left out</h2>
 <ul>
 <li><b>Other USAID sites.</b> USAID ran far more sites than these {n_sites()}. The <a href="{LABS}usaid/">USAID Website
-Explorer</a> lists everything the Wayback Machine saved from usaid.gov and 428 related sites, including the ones not
-rebuilt here.</li>
+Explorer</a> lists everything the Wayback Machine saved from usaid.gov and 428 related host names, including the ones not
+rebuilt here; see <a href="{B}hosts/">the list of all 429</a>.</li>
 <li><b>What the Wayback Machine never saved.</b> Some pages, files and data were never saved, often because a site
 loaded them only when a visitor clicked. Each rebuild says what it is missing.</li>
 </ul>
@@ -1040,6 +1041,55 @@ the code.</p>
     return page(f"About · {TITLE}", body, DESC, "about", "about.html")
 
 
+def hosts():
+    """hosts/index.html: every host name under usaid.gov that the Website Explorer lists, and whether it is rebuilt.
+    The data is tools/hosts.json. Staff and test systems carry no "today" entry."""
+    global B
+    keep, B = B, "../"
+    rows = json.load(open(os.path.join(HERE, "hosts.json"), encoding="utf-8"))
+    done = sum(1 for r in rows if r["rebuild"])
+    order = ["Main website", "Archived editions", "Country missions", "Programs and partnerships", "Document library",
+             "Data and maps", "Blog and stories", "Inspector General", "Early sites (info.usaid.gov)", "Other", "Staff, partner and test systems"]
+    out = []
+    for g in order:
+        part = sorted((r for r in rows if r["group"] == g), key=lambda r: r["host"])
+        body = "".join(
+            '<tr data-s="%d"><th scope="row">%s</th><td>%s</td><td>%s</td><td class="num">%s</td><td>%s</td><td>%s</td></tr>' % (
+                1 if r["rebuild"] else 0, html.escape(r["host"]), html.escape(r["summary"]),
+                f'<a href="{LABS}{r["rebuild"]}/">Rebuilt<span class="vh">: {html.escape(r["host"])}</span></a>' if r["rebuild"] else "Not rebuilt",
+                f'{r["saved"]:,}', r["first"] if r["first"] == r["last"] else f'{r["first"]}–{r["last"]}', html.escape(r["today"]) or "Not listed")
+            for r in part)
+        out.append(f'<section><h2>{html.escape(g)} <span class="cnt">({len(part)})</span></h2><div class="tw" role="region" aria-label="{html.escape(g)}" tabindex="0">'
+                   '<table class="hosts"><thead><tr><th scope="col">Host name</th><th scope="col">What it was</th><th scope="col">Rebuild</th>'
+                   '<th scope="col">Addresses saved</th><th scope="col">Years</th><th scope="col">December 24, 2026</th></tr></thead>'
+                   f'<tbody>{body}</tbody></table></div></section>')
+    desc = f"The {len(rows)} host names under usaid.gov that the Wayback Machine saved, what each was, and which are rebuilt."
+    body = f"""<style>
+.tw{{overflow-x:auto}}table.hosts{{border-collapse:collapse;width:100%;min-width:760px;font:14px/1.4 system-ui,-apple-system,"Segoe UI",sans-serif}}
+table.hosts th,table.hosts td{{border-bottom:1px solid var(--rule);padding:6px 8px;text-align:left;vertical-align:top}}
+table.hosts thead th{{border-bottom:2px solid var(--rule)}}table.hosts td:nth-child(2){{width:46%}}table.hosts th[scope=row]{{font-weight:600;overflow-wrap:anywhere}}
+.num{{white-space:nowrap}}.vh{{position:absolute;left:-999px}}.cnt{{color:var(--mut);font-weight:400}}
+.hf{{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;margin:14px 0;font:16px system-ui,sans-serif}}
+.hf input,.hf select{{font:16px system-ui,sans-serif;padding:7px 9px;border:1px solid var(--mut);border-radius:6px;background:var(--card);color:var(--ink)}}
+</style>
+<h1>{len(rows)} host names under usaid.gov</h1>
+<p>The Wayback Machine saved pages from {len(rows)} host names under usaid.gov before January 20, 2025. Not every one was a separate website: many are staff, partner or test systems, some are early or duplicate servers, and a few are the same host written with a port number.</p>
+<p><strong>{done} of them are rebuilt. {len(rows) - done} are not.</strong> Other rebuilds listed on <a href="{B}">the front page</a> are of USAID sites on their own domain names, such as pmi.gov or agrilinks.org, and are not in this list.</p>
+<p>Descriptions come from the names and saved pages of each host. “Addresses saved” counts everything captured at the host, including repeats of the same content and pages that only forward or show errors. The last column is what each name did when checked on December 24, 2026; it is not given for staff and test systems.</p>
+<div class="hf" hidden id="hf"><label for="hq">Find a host or word</label> <input id="hq" type="search" autocomplete="off">
+<label for="hs">Show</label> <select id="hs"><option value="">All</option><option value="1">Rebuilt</option><option value="0">Not rebuilt</option></select>
+<span id="hn" role="status"></span></div>
+{"".join(out)}
+<script>(function(){{var f=document.getElementById("hf"),q=document.getElementById("hq"),s=document.getElementById("hs"),n=document.getElementById("hn"),
+S=[].slice.call(document.querySelectorAll("#main section"));f.hidden=false;
+function go(){{var w=q.value.trim().toLowerCase(),t=0;S.forEach(function(x){{var c=0;[].forEach.call(x.querySelectorAll("tbody tr"),function(r){{
+var ok=(!w||r.textContent.toLowerCase().indexOf(w)>=0)&&(!s.value||r.dataset.s===s.value);r.hidden=!ok;if(ok)c++}});x.hidden=!c;t+=c}});
+n.textContent=t+" of {len(rows)} shown"}}q.addEventListener("input",go);s.addEventListener("change",go);go()}})();</script>"""
+    out = page(f"{len(rows)} host names under usaid.gov · {TITLE}", body, desc, "", "hosts/")
+    B = keep
+    return out
+
+
 def notfound():
     global B
     B = SITE
@@ -1050,17 +1100,19 @@ def notfound():
 
 if __name__ == "__main__":
     os.makedirs(os.path.join(OUT, "search"), exist_ok=True)
+    os.makedirs(os.path.join(OUT, "hosts"), exist_ok=True)
     for name, text in (
         ("index.html", index()),
         ("about.html", about()),
         ("search/index.html", search()),
         ("search/search.js", search_js()),
         ("404.html", notfound()),
+        ("hosts/index.html", hosts()),
     ):
         open(os.path.join(OUT, name), "w", encoding="utf-8").write(text)
     open(os.path.join(OUT, "sitemap.xml"), "w").write(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-        + "".join(f"<url><loc>{SITE}{p}</loc></url>\n" for p in ("", "about.html"))
+        + "".join(f"<url><loc>{SITE}{p}</loc></url>\n" for p in ("", "about.html", "hosts/"))
         + "</urlset>\n"
     )
     open(os.path.join(OUT, "robots.txt"), "w").write(f"Sitemap: {SITE}sitemap.xml\n")
