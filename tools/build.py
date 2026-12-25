@@ -839,7 +839,9 @@ h2{font-size:26px;margin:0 0 4px}
 form.find{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 6px;max-width:760px}
 form.find label{flex:1 0 100%;font:600 15px system-ui,-apple-system,"Segoe UI",sans-serif}
 form.find input{flex:1;min-width:200px;font:17px system-ui,-apple-system,"Segoe UI",sans-serif;padding:10px 12px;border:1px solid var(--mut);border-radius:6px;background:var(--card);color:var(--ink)}
-.scopenote{font:14px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--mut);margin:8px 0 0}
+.tipwrap{position:relative;display:flex}
+.tip{position:absolute;top:100%;right:0;z-index:5;box-sizing:border-box;width:min(360px,calc(100vw - 32px));visibility:hidden;padding:10px 12px;border:1px solid var(--mut);border-radius:6px;background:var(--card);color:var(--ink);box-shadow:0 6px 18px rgba(0,0,0,.25);font:400 14px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif;text-align:left}
+.tipwrap:hover .tip,.tipwrap:focus-within .tip{visibility:visible}.tipwrap.off .tip{visibility:hidden}
 form.find .scope{flex:0 0 auto;align-self:center;font-weight:600}
 form.find select{flex:1 1 280px;font:16px system-ui,-apple-system,"Segoe UI",sans-serif;padding:10px 12px;border:1px solid var(--mut);border-radius:6px;background:var(--card);color:var(--ink);max-width:100%}
 form.find button{font:600 16px system-ui,-apple-system,"Segoe UI",sans-serif;padding:10px 18px;border:0;border-radius:6px;background:var(--bar);color:#fff;cursor:pointer}
@@ -972,16 +974,20 @@ def find_form(action, extra):
     inside = LABS + "usaid/inside?set=rebuilt&q="
     return (
         f'<form class="find" id="find" action="{action}" role="search"><label for="q">Search all {n_sites()} rebuilt sites at once</label>'
-        f'<input id="q" name="q" type="search" autocomplete="off" placeholder="For example: Kenya malaria"{extra}><button>Search</button>'
+        f'<input id="q" name="q" type="search" autocomplete="off" placeholder="For example: Kenya malaria"{extra}><span class="tipwrap"><button aria-describedby="pdf-tip">Search</button>'
+        f'<span class="tip" role="tooltip" id="pdf-tip">Full-text search reaches inside {PDF_SEARCHABLE} unique PDFs of the {PDF_TOTAL} that 66 of these sites hold or list (counted {PDF_COUNT_DATE}). '
+        f'{PDF_GONE} of them are no longer on the live web, and {PDF_UNSURE} could not be checked, mostly because the site refused the check (checked December 6–7, 2026; Egypt, El Salvador and Nepal December 24).</span></span>'
         f'<label class="scope" for="scope">Look in</label>'
         f'<select id="scope" name="scope"><option value="">Pages, documents and PDFs on the rebuilt sites</option>'
         f'<option value="pdf">Only inside the text of the {PDF_SEARCHABLE} PDFs</option></select></form>'
-        f'<p class="scopenote"><strong>Full-text search reaches inside {PDF_SEARCHABLE} unique PDFs of the {PDF_TOTAL} that 66 of these sites hold or list (counted {PDF_COUNT_DATE}). '
-        f'{PDF_GONE} of them are no longer on the live web</strong>, and {PDF_UNSURE} could not be checked, mostly because the site refused the check (checked December 6–7, 2026; Egypt, El Salvador and Nepal December 24).</p>'
         f'<script>(function(){{var f=document.getElementById("find"),s=document.getElementById("scope"),q=document.getElementById("q"),'
         f'u={json.dumps(inside)};function go(){{var w=q.value.trim();if(w)location.href=u+encodeURIComponent(w)}}'
         f'f.addEventListener("submit",function(e){{if(s.value==="pdf"){{e.preventDefault();go()}}}});'
-        f'var p=new URLSearchParams(location.search);if(p.get("scope")==="pdf"){{s.value="pdf";if(p.get("q"))go()}}}})();</script>'
+        f'var p=new URLSearchParams(location.search);if(p.get("scope")==="pdf"){{s.value="pdf";if(p.get("q"))go()}}'
+        f'var w=f.querySelector(".tipwrap");document.addEventListener("keydown",function(e){{if(e.key==="Escape")w.classList.add("off")}});'
+        f'var t=w.querySelector(".tip");function fit(){{var x=w.getBoundingClientRect().left,m=document.documentElement.clientWidth-16-t.offsetWidth;'
+        f't.style.right="auto";t.style.left=Math.max(16,Math.min(x,m))-x+"px"}}fit();addEventListener("resize",fit);'
+        f'["mouseenter","focusin"].forEach(function(n){{w.addEventListener(n,function(){{w.classList.remove("off");fit()}})}})}})();</script>'
     )
 
 
@@ -1079,7 +1085,7 @@ f.addEventListener("input",show);box.hidden=false;show()})();</script>"""
 
 
 def counts():
-    """The front page's explanation of its three numbers: rebuilds listed, usaid.gov host names, and names rebuilt."""
+    """The About page's explanation of its three numbers: rebuilds listed, usaid.gov host names, and names rebuilt."""
     rows = json.load(open(os.path.join(HERE, "hosts.json"), encoding="utf-8"))
     listed = {i[0] for _, _, _, items in GROUPS for i in items}
     names = [r["rebuild"] for r in rows if r["rebuild"] in listed]
@@ -1115,7 +1121,6 @@ def index():
 <h1>{html.escape(TITLE)}</h1>
 <p class="lede">{html.escape(DESC)} <a href="{B}about.html">About these rebuilds</a>.</p>
 <div class="tools">{find_form("search/", "")}</div>
-{counts()}
 </div>
 <div class="browse" id="browse" hidden>
 <h2>Browse by topic or country</h2>
@@ -1144,6 +1149,8 @@ def about():
     body = f"""<div class="prose">
 <h1>About {html.escape(TITLE)}</h1>
 <p>{html.escape(DESC)}</p>
+
+{counts()}
 
 <h2>The project</h2>
 <p>This page brings together Wayback Machine Labs’ rebuilds of USAID’s websites, so that they can be found in one
