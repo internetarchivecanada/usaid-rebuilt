@@ -1809,6 +1809,7 @@ form.find input:focus-visible,form.find select:focus-visible,form.find button:fo
 .tipwrap{position:relative;display:flex}
 .tip{position:absolute;top:calc(100% + 6px);right:0;z-index:20;box-sizing:border-box;width:min(360px,calc(100vw - 32px));visibility:hidden;padding:10px 12px;border:1px solid var(--mut);border-radius:6px;background:var(--card);color:var(--ink);box-shadow:0 6px 18px rgba(0,0,0,.25);font:400 14px/1.45 var(--f);letter-spacing:0;text-transform:none;text-align:left}
 .tipwrap:hover .tip,.tipwrap:focus-within .tip{visibility:visible}.tipwrap.off .tip{visibility:hidden}
+.tip::before{content:"";position:absolute;left:0;right:0;bottom:100%;height:8px}
 .status{font:16px var(--f);color:var(--mut);margin:14px 0 0;min-height:1.5em}
 .hit{border-top:1px solid var(--rule);margin-top:22px;padding-top:18px;max-width:860px}
 .hit h2{font-size:23px;margin:0 0 2px}
@@ -1833,6 +1834,7 @@ form.find input:focus-visible,form.find select:focus-visible,form.find button:fo
 .mbtn[aria-expanded="true"] svg{transform:rotate(180deg)}
 .ff{display:flex;align-items:center;gap:10px;flex:0 1 318px;min-width:0;margin-left:4px}
 .brow input{flex:1;min-width:0;font:16px var(--f);padding:6px 14px;min-height:38px;border:1px solid var(--mut);border-radius:999px;background:var(--card);color:var(--ink)}
+.brow input::placeholder{color:var(--mut);opacity:1}
 #shown{margin:0 0 0 auto;color:var(--mut);font-weight:600}
 #clear{font:600 16px var(--f);padding:4px 6px;min-height:32px;border:0;background:none;color:var(--acc);text-decoration:underline;cursor:pointer}
 .bbar button:focus-visible,.bbar input:focus-visible{outline:3px solid var(--acc);outline-offset:2px}

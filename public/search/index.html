@@ -67,6 +67,7 @@ form.find input:focus-visible,form.find select:focus-visible,form.find button:fo
 .tipwrap{position:relative;display:flex}
 .tip{position:absolute;top:calc(100% + 6px);right:0;z-index:20;box-sizing:border-box;width:min(360px,calc(100vw - 32px));visibility:hidden;padding:10px 12px;border:1px solid var(--mut);border-radius:6px;background:var(--card);color:var(--ink);box-shadow:0 6px 18px rgba(0,0,0,.25);font:400 14px/1.45 var(--f);letter-spacing:0;text-transform:none;text-align:left}
 .tipwrap:hover .tip,.tipwrap:focus-within .tip{visibility:visible}.tipwrap.off .tip{visibility:hidden}
+.tip::before{content:"";position:absolute;left:0;right:0;bottom:100%;height:8px}
 .status{font:16px var(--f);color:var(--mut);margin:14px 0 0;min-height:1.5em}
 .hit{border-top:1px solid var(--rule);margin-top:22px;padding-top:18px;max-width:860px}
 .hit h2{font-size:23px;margin:0 0 2px}
@@ -91,6 +92,7 @@ form.find input:focus-visible,form.find select:focus-visible,form.find button:fo
 .mbtn[aria-expanded="true"] svg{transform:rotate(180deg)}
 .ff{display:flex;align-items:center;gap:10px;flex:0 1 318px;min-width:0;margin-left:4px}
 .brow input{flex:1;min-width:0;font:16px var(--f);padding:6px 14px;min-height:38px;border:1px solid var(--mut);border-radius:999px;background:var(--card);color:var(--ink)}
+.brow input::placeholder{color:var(--mut);opacity:1}
 #shown{margin:0 0 0 auto;color:var(--mut);font-weight:600}
 #clear{font:600 16px var(--f);padding:4px 6px;min-height:32px;border:0;background:none;color:var(--acc);text-decoration:underline;cursor:pointer}
 .bbar button:focus-visible,.bbar input:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
@@ -164,7 +166,7 @@ its own matches: how many it has, and its first five. Follow a site’s link to 
 <p>Every page and file comes from the <a href="https://web.archive.org/">Wayback Machine</a> at the <a href="https://archive.org/">Internet Archive</a>.</p>
 <p>See also: <a href="https://wayback-labs.sf.archive.org/">other Wayback Machine Labs experiments</a>.</p>
 <p>Feedback? <a href="mailto:info@archive.org?subject=USAID%2C%20Rebuilt">Email us</a></p>
-<p>Last updated <time datetime="2026-12-26T10:46-05:00">December 26, 2026, 10:46 AM EST</time></p>
+<p>Last updated <time datetime="2026-12-26T10:52-05:00">December 26, 2026, 10:52 AM EST</time></p>
 <!-- explorer-checks:note -->
 <p class="explorer-checks-note" style="font-size:clamp(0.8333rem, 0.875em, 1rem);margin:1em 0 0">
   Meets WCAG 2.2 Level AA accessibility (and WCAG 2.1 AA and 2.0 AA), checked
