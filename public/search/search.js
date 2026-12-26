@@ -88,6 +88,110 @@ const SITES = [
   "pagefind": "/transition/pagefind/pagefind.js"
  },
  {
+  "key": "usaideasttimor",
+  "name": "USAID/East Timor",
+  "what": "the text of its pages",
+  "home": "/usaideasttimor/",
+  "own": "/usaideasttimor/_archive/search/?q={q}",
+  "pagefind": "/usaideasttimor/pagefind/pagefind.js"
+ },
+ {
+  "key": "usaid-eg",
+  "name": "USAID/Egypt (usaid-eg.org)",
+  "what": "the text of its pages",
+  "home": "/usaid-eg/",
+  "own": "/usaid-eg/_archive/search/?q={q}",
+  "pagefind": "/usaid-eg/pagefind/pagefind.js"
+ },
+ {
+  "key": "usaid-mk",
+  "name": "USAID/Macedonia (usaid.org.mk)",
+  "what": "the text of its pages",
+  "home": "/usaid-mk/",
+  "own": "/usaid-mk/_archive/search/?q={q}",
+  "pagefind": "/usaid-mk/pagefind/pagefind.js"
+ },
+ {
+  "key": "usaid-ni",
+  "name": "USAID/Nicaragua (usaid.org.ni)",
+  "what": "the text of its pages",
+  "home": "/usaid-ni/",
+  "own": "/usaid-ni/_archive/search/?q={q}",
+  "pagefind": "/usaid-ni/pagefind/pagefind.js"
+ },
+ {
+  "key": "usaid-ba",
+  "name": "USAID/Bosnia and Herzegovina (usaid.ba)",
+  "what": "the text of its pages",
+  "home": "/usaid-ba/",
+  "own": "/usaid-ba/_archive/search/?q={q}",
+  "pagefind": "/usaid-ba/pagefind/pagefind.js"
+ },
+ {
+  "key": "usaid-kiev",
+  "name": "USAID/Ukraine, Moldova and Belarus",
+  "what": "the text of its pages",
+  "home": "/usaid-kiev/",
+  "own": "/usaid-kiev/_archive/search/?q={q}",
+  "pagefind": "/usaid-kiev/pagefind/pagefind.js"
+ },
+ {
+  "key": "usaid-ge",
+  "name": "USAID/Caucasus",
+  "what": "the text of its pages",
+  "home": "/usaid-ge/",
+  "own": "/usaid-ge/_archive/search/?q={q}",
+  "pagefind": "/usaid-ge/pagefind/pagefind.js"
+ },
+ {
+  "key": "usaid-am",
+  "name": "USAID/Armenia (usaid.am)",
+  "what": "the text of its pages",
+  "home": "/usaid-am/",
+  "own": "/usaid-am/_archive/search/?q={q}",
+  "pagefind": "/usaid-am/pagefind/pagefind.js"
+ },
+ {
+  "key": "usaidbolivia",
+  "name": "USAID/Bolivia (usaidbolivia.org.bo)",
+  "what": "the text of its pages",
+  "home": "/usaidbolivia/",
+  "own": "/usaidbolivia/_archive/search/?q={q}",
+  "pagefind": "/usaidbolivia/pagefind/pagefind.js"
+ },
+ {
+  "key": "usaidethiopia",
+  "name": "USAID/Ethiopia (usaidethiopia.org)",
+  "what": "the text of its pages",
+  "home": "/usaidethiopia/",
+  "own": "/usaidethiopia/_archive/search/?q={q}",
+  "pagefind": "/usaidethiopia/pagefind/pagefind.js"
+ },
+ {
+  "key": "usaid-sn",
+  "name": "USAID/Senegal (usaid-sn.org)",
+  "what": "the text of its pages",
+  "home": "/usaid-sn/",
+  "own": "/usaid-sn/_archive/search/?q={q}",
+  "pagefind": "/usaid-sn/pagefind/pagefind.js"
+ },
+ {
+  "key": "usaidbiz",
+  "name": "USAID Albania (usaidbiz)",
+  "what": "the text of its pages",
+  "home": "/usaidbiz/",
+  "own": "/usaidbiz/_archive/search/?q={q}",
+  "pagefind": "/usaidbiz/pagefind/pagefind.js"
+ },
+ {
+  "key": "usaidredso",
+  "name": "USAID/REDSO East Africa",
+  "what": "the text of its pages",
+  "home": "/usaidredso/",
+  "own": "/usaidredso/_archive/search/?q={q}",
+  "pagefind": "/usaidredso/pagefind/pagefind.js"
+ },
+ {
   "key": "usaidlearninglab",
   "name": "USAID Learning Lab",
   "what": "the text of its pages",
@@ -568,6 +672,366 @@ const SITES = [
   "pagefind": "/ccmcentral/pagefind/pagefind.js"
  },
  {
+  "key": "healthcommcapacity",
+  "name": "Health Communication Capacity Collaborative",
+  "what": "the text of its pages",
+  "home": "/healthcommcapacity/",
+  "own": "/healthcommcapacity/_archive/search/?q={q}",
+  "pagefind": "/healthcommcapacity/pagefind/pagefind.js"
+ },
+ {
+  "key": "healthpolicyproject",
+  "name": "Health Policy Project",
+  "what": "the text of its pages",
+  "home": "/healthpolicyproject/",
+  "own": "/healthpolicyproject/_archive/search/?q={q}",
+  "pagefind": "/healthpolicyproject/pagefind/pagefind.js"
+ },
+ {
+  "key": "respond-project",
+  "name": "RESPOND Project",
+  "what": "the text of its pages",
+  "home": "/respond-project/",
+  "own": "/respond-project/_archive/search/?q={q}",
+  "pagefind": "/respond-project/pagefind/pagefind.js"
+ },
+ {
+  "key": "iuwashplus",
+  "name": "IUWASH PLUS",
+  "what": "the text of its pages",
+  "home": "/iuwashplus/",
+  "own": "/iuwashplus/_archive/search/?q={q}",
+  "pagefind": "/iuwashplus/pagefind/pagefind.js"
+ },
+ {
+  "key": "ingenaes",
+  "name": "INGENAES",
+  "what": "the text of its pages",
+  "home": "/ingenaes/",
+  "own": "/ingenaes/_archive/search/?q={q}",
+  "pagefind": "/ingenaes/pagefind/pagefind.js"
+ },
+ {
+  "key": "meas",
+  "name": "MEAS",
+  "what": "the text of its pages",
+  "home": "/meas/",
+  "own": "/meas/_archive/search/?q={q}",
+  "pagefind": "/meas/pagefind/pagefind.js"
+ },
+ {
+  "key": "ipmil",
+  "name": "IPM Innovation Lab",
+  "what": "the text of its pages",
+  "home": "/ipmil/",
+  "own": "/ipmil/_archive/search/?q={q}",
+  "pagefind": "/ipmil/pagefind/pagefind.js"
+ },
+ {
+  "key": "evidenceproject",
+  "name": "The Evidence Project",
+  "what": "the text of its pages",
+  "home": "/evidenceproject/",
+  "own": "/evidenceproject/_archive/search/?q={q}",
+  "pagefind": "/evidenceproject/pagefind/pagefind.js"
+ },
+ {
+  "key": "sbccimplementationkits",
+  "name": "SBCC Implementation Kits",
+  "what": "the text of its pages",
+  "home": "/sbccimplementationkits/",
+  "own": "/sbccimplementationkits/_archive/search/?q={q}",
+  "pagefind": "/sbccimplementationkits/pagefind/pagefind.js"
+ },
+ {
+  "key": "ghfp",
+  "name": "Global Health Fellows Program",
+  "what": "the text of its pages",
+  "home": "/ghfp/",
+  "own": "/ghfp/_archive/search/?q={q}",
+  "pagefind": "/ghfp/pagefind/pagefind.js"
+ },
+ {
+  "key": "globalreadingnetwork",
+  "name": "Global Reading Network",
+  "what": "the text of its pages",
+  "home": "/globalreadingnetwork/",
+  "own": "/globalreadingnetwork/_archive/search/?q={q}",
+  "pagefind": "/globalreadingnetwork/pagefind/pagefind.js"
+ },
+ {
+  "key": "usaidprojectstarter",
+  "name": "Project Starter",
+  "what": "the text of its pages",
+  "home": "/usaidprojectstarter/",
+  "own": "/usaidprojectstarter/_archive/search/?q={q}",
+  "pagefind": "/usaidprojectstarter/pagefind/pagefind.js"
+ },
+ {
+  "key": "bteggplant",
+  "name": "Insect-Resistant Eggplant Partnership",
+  "what": "the text of its pages",
+  "home": "/bteggplant/",
+  "own": "/bteggplant/_archive/search/?q={q}",
+  "pagefind": "/bteggplant/pagefind/pagefind.js"
+ },
+ {
+  "key": "speed-program",
+  "name": "SPEED Mozambique",
+  "what": "the text of its pages",
+  "home": "/speed-program/",
+  "own": "/speed-program/_archive/search/?q={q}",
+  "pagefind": "/speed-program/pagefind/pagefind.js"
+ },
+ {
+  "key": "partneringforinnovation",
+  "name": "Partnering for Innovation",
+  "what": "the text of its pages",
+  "home": "/partneringforinnovation/",
+  "own": "/partneringforinnovation/_archive/search/?q={q}",
+  "pagefind": "/partneringforinnovation/pagefind/pagefind.js"
+ },
+ {
+  "key": "ngoconnect",
+  "name": "NGOConnect",
+  "what": "the text of its pages",
+  "home": "/ngoconnect/",
+  "own": "/ngoconnect/_archive/search/?q={q}",
+  "pagefind": "/ngoconnect/pagefind/pagefind.js"
+ },
+ {
+  "key": "globalhealthknowledge",
+  "name": "Global Health Knowledge Collaborative",
+  "what": "the text of its pages",
+  "home": "/globalhealthknowledge/",
+  "own": "/globalhealthknowledge/_archive/search/?q={q}",
+  "pagefind": "/globalhealthknowledge/pagefind/pagefind.js"
+ },
+ {
+  "key": "usaid-ecoasia",
+  "name": "ECO-Asia",
+  "what": "the text of its pages",
+  "home": "/usaid-ecoasia/",
+  "own": "/usaid-ecoasia/_archive/search/?q={q}",
+  "pagefind": "/usaid-ecoasia/pagefind/pagefind.js"
+ },
+ {
+  "key": "dbe-usaid",
+  "name": "Decentralized Basic Education",
+  "what": "the text of its pages",
+  "home": "/dbe-usaid/",
+  "own": "/dbe-usaid/_archive/search/?q={q}",
+  "pagefind": "/dbe-usaid/pagefind/pagefind.js"
+ },
+ {
+  "key": "flexfund",
+  "name": "Flexible Fund",
+  "what": "the text of its pages",
+  "home": "/flexfund/",
+  "own": "/flexfund/_archive/search/?q={q}",
+  "pagefind": "/flexfund/pagefind/pagefind.js"
+ },
+ {
+  "key": "allianceforresilientcoffee",
+  "name": "Alliance for Resilient Coffee",
+  "what": "the text of its pages",
+  "home": "/allianceforresilientcoffee/",
+  "own": "/allianceforresilientcoffee/_archive/search/?q={q}",
+  "pagefind": "/allianceforresilientcoffee/pagefind/pagefind.js"
+ },
+ {
+  "key": "policylinkglobal",
+  "name": "Policy LINK",
+  "what": "the text of its pages",
+  "home": "/policylinkglobal/",
+  "own": "/policylinkglobal/_archive/search/?q={q}",
+  "pagefind": "/policylinkglobal/pagefind/pagefind.js"
+ },
+ {
+  "key": "populationreports",
+  "name": "Population Reports",
+  "what": "the text of its pages",
+  "home": "/populationreports/",
+  "own": "/populationreports/_archive/search/?q={q}",
+  "pagefind": "/populationreports/pagefind/pagefind.js"
+ },
+ {
+  "key": "wvb-nobojatra",
+  "name": "Nobo Jatra",
+  "what": "the text of its pages",
+  "home": "/wvb-nobojatra/",
+  "own": "/wvb-nobojatra/_archive/search/?q={q}",
+  "pagefind": "/wvb-nobojatra/pagefind/pagefind.js"
+ },
+ {
+  "key": "ccrdproject",
+  "name": "CCRD",
+  "what": "the text of its pages",
+  "home": "/ccrdproject/",
+  "own": "/ccrdproject/_archive/search/?q={q}",
+  "pagefind": "/ccrdproject/pagefind/pagefind.js"
+ },
+ {
+  "key": "usaidmomentum",
+  "name": "USAID MOMENTUM",
+  "what": "the text of its pages",
+  "home": "/usaidmomentum/",
+  "own": "/usaidmomentum/_archive/search/?q={q}",
+  "pagefind": "/usaidmomentum/pagefind/pagefind.js"
+ },
+ {
+  "key": "shouhardo",
+  "name": "SHOUHARDO III",
+  "what": "the text of its pages",
+  "home": "/shouhardo/",
+  "own": "/shouhardo/_archive/search/?q={q}",
+  "pagefind": "/shouhardo/pagefind/pagefind.js"
+ },
+ {
+  "key": "westafricatradehub",
+  "name": "West Africa Trade & Investment Hub",
+  "what": "the text of its pages",
+  "home": "/westafricatradehub/",
+  "own": "/westafricatradehub/_archive/search/?q={q}",
+  "pagefind": "/westafricatradehub/pagefind/pagefind.js"
+ },
+ {
+  "key": "capacityproject",
+  "name": "Capacity Project",
+  "what": "the text of its pages",
+  "home": "/capacityproject/",
+  "own": "/capacityproject/_archive/search/?q={q}",
+  "pagefind": "/capacityproject/pagefind/pagefind.js"
+ },
+ {
+  "key": "theliftproject",
+  "name": "LIFT II",
+  "what": "the text of its pages",
+  "home": "/theliftproject/",
+  "own": "/theliftproject/_archive/search/?q={q}",
+  "pagefind": "/theliftproject/pagefind/pagefind.js"
+ },
+ {
+  "key": "usaid-acceso",
+  "name": "USAID-ACCESO",
+  "what": "the text of its pages",
+  "home": "/usaid-acceso/",
+  "own": "/usaid-acceso/_archive/search/?q={q}",
+  "pagefind": "/usaid-acceso/pagefind/pagefind.js"
+ },
+ {
+  "key": "fantaproject",
+  "name": "FANTA",
+  "what": "the text of its pages",
+  "home": "/fantaproject/",
+  "own": "/fantaproject/_archive/search/?q={q}",
+  "pagefind": "/fantaproject/pagefind/pagefind.js"
+ },
+ {
+  "key": "fistulacare",
+  "name": "Fistula Care Plus",
+  "what": "the text of its pages",
+  "home": "/fistulacare/",
+  "own": "/fistulacare/_archive/search/?q={q}",
+  "pagefind": "/fistulacare/pagefind/pagefind.js"
+ },
+ {
+  "key": "shopsplusproject",
+  "name": "SHOPS Plus",
+  "what": "the text of its pages",
+  "home": "/shopsplusproject/",
+  "own": "/shopsplusproject/_archive/search/?q={q}",
+  "pagefind": "/shopsplusproject/pagefind/pagefind.js"
+ },
+ {
+  "key": "thehealthcompass",
+  "name": "The Health COMpass",
+  "what": "the text of its pages",
+  "home": "/thehealthcompass/",
+  "own": "/thehealthcompass/_archive/search/?q={q}",
+  "pagefind": "/thehealthcompass/pagefind/pagefind.js"
+ },
+ {
+  "key": "usaidassist",
+  "name": "USAID ASSIST",
+  "what": "the text of its pages",
+  "home": "/usaidassist/",
+  "own": "/usaidassist/_archive/search/?q={q}",
+  "pagefind": "/usaidassist/pagefind/pagefind.js"
+ },
+ {
+  "key": "sari-energy",
+  "name": "SARI/Energy",
+  "what": "the text of its pages",
+  "home": "/sari-energy/",
+  "own": "/sari-energy/_archive/search/?q={q}",
+  "pagefind": "/sari-energy/pagefind/pagefind.js"
+ },
+ {
+  "key": "oneocean",
+  "name": "OneOcean",
+  "what": "the text of its pages",
+  "home": "/oneocean/",
+  "own": "/oneocean/_archive/search/?q={q}",
+  "pagefind": "/oneocean/pagefind/pagefind.js"
+ },
+ {
+  "key": "prime-ethiopia",
+  "name": "PRIME Ethiopia",
+  "what": "the text of its pages",
+  "home": "/prime-ethiopia/",
+  "own": "/prime-ethiopia/_archive/search/?q={q}",
+  "pagefind": "/prime-ethiopia/pagefind/pagefind.js"
+ },
+ {
+  "key": "lmgforhealth",
+  "name": "LMG for Health",
+  "what": "the text of its pages",
+  "home": "/lmgforhealth/",
+  "own": "/lmgforhealth/_archive/search/?q={q}",
+  "pagefind": "/lmgforhealth/pagefind/pagefind.js"
+ },
+ {
+  "key": "livestocklab",
+  "name": "Livestock Systems Innovation Lab",
+  "what": "the text of its pages",
+  "home": "/livestocklab/",
+  "own": "/livestocklab/_archive/search/?q={q}",
+  "pagefind": "/livestocklab/pagefind/pagefind.js"
+ },
+ {
+  "key": "ovcsupport",
+  "name": "OVC Support",
+  "what": "the text of its pages",
+  "home": "/ovcsupport/",
+  "own": "/ovcsupport/_archive/search/?q={q}",
+  "pagefind": "/ovcsupport/pagefind/pagefind.js"
+ },
+ {
+  "key": "hrh2030",
+  "name": "HRH2030",
+  "what": "the text of its pages",
+  "home": "/hrh2030/",
+  "own": "/hrh2030/_archive/search/?q={q}",
+  "pagefind": "/hrh2030/pagefind/pagefind.js"
+ },
+ {
+  "key": "usaid-tlp",
+  "name": "Transformational Leadership Program",
+  "what": "the text of its pages",
+  "home": "/usaid-tlp/",
+  "own": "/usaid-tlp/_archive/search/?q={q}",
+  "pagefind": "/usaid-tlp/pagefind/pagefind.js"
+ },
+ {
+  "key": "foodaidquality",
+  "name": "Food Aid Quality Review",
+  "what": "the text of its pages",
+  "home": "/foodaidquality/",
+  "own": "/foodaidquality/_archive/search/?q={q}",
+  "pagefind": "/foodaidquality/pagefind/pagefind.js"
+ },
+ {
   "key": "albania",
   "name": "USAID/Albania",
   "what": "the text of its pages",
@@ -870,6 +1334,102 @@ const SITES = [
   "home": "/jamaica/",
   "own": "/jamaica/_archive/search/?q={q}",
   "pagefind": "/jamaica/pagefind/pagefind.js"
+ },
+ {
+  "key": "gaia-info",
+  "name": "USAID Gaia",
+  "what": "the text of its pages",
+  "home": "/gaia-info/",
+  "own": "/gaia-info/_archive/search/?q={q}",
+  "pagefind": "/gaia-info/pagefind/pagefind.js"
+ },
+ {
+  "key": "namibia",
+  "name": "USAID/Namibia",
+  "what": "the text of its pages",
+  "home": "/namibia/",
+  "own": "/namibia/_archive/search/?q={q}",
+  "pagefind": "/namibia/pagefind/pagefind.js"
+ },
+ {
+  "key": "montenegro",
+  "name": "USAID/Montenegro",
+  "what": "the text of its pages",
+  "home": "/montenegro/",
+  "own": "/montenegro/_archive/search/?q={q}",
+  "pagefind": "/montenegro/pagefind/pagefind.js"
+ },
+ {
+  "key": "libraryguides",
+  "name": "USAID Library Guides",
+  "what": "the text of its pages",
+  "home": "/libraryguides/",
+  "own": "/libraryguides/_archive/search/?q={q}",
+  "pagefind": "/libraryguides/pagefind/pagefind.js"
+ },
+ {
+  "key": "qesdb",
+  "name": "USAID Economic and Social Databases",
+  "what": "the text of its pages",
+  "home": "/qesdb/",
+  "own": "/qesdb/_archive/search/?q={q}",
+  "pagefind": "/qesdb/pagefind/pagefind.js"
+ },
+ {
+  "key": "ethiopia-transition",
+  "name": "USAID/Ethiopia (transition site)",
+  "what": "the text of its pages",
+  "home": "/ethiopia-transition/",
+  "own": "/ethiopia-transition/_archive/search/?q={q}",
+  "pagefind": "/ethiopia-transition/pagefind/pagefind.js"
+ },
+ {
+  "key": "mexico",
+  "name": "USAID/Mexico",
+  "what": "the text of its pages",
+  "home": "/mexico/",
+  "own": "/mexico/_archive/search/?q={q}",
+  "pagefind": "/mexico/pagefind/pagefind.js"
+ },
+ {
+  "key": "odw",
+  "name": "Operation Day’s Work",
+  "what": "the text of its pages",
+  "home": "/odw/",
+  "own": "/odw/_archive/search/?q={q}",
+  "pagefind": "/odw/pagefind/pagefind.js"
+ },
+ {
+  "key": "wlid",
+  "name": "Democracy Fellows Program",
+  "what": "the text of its pages",
+  "home": "/wlid/",
+  "own": "/wlid/_archive/search/?q={q}",
+  "pagefind": "/wlid/pagefind/pagefind.js"
+ },
+ {
+  "key": "evalweb",
+  "name": "EvalWeb",
+  "what": "the text of its pages",
+  "home": "/evalweb/",
+  "own": "/evalweb/_archive/search/?q={q}",
+  "pagefind": "/evalweb/pagefind/pagefind.js"
+ },
+ {
+  "key": "pacificislands",
+  "name": "USAID/Pacific Islands",
+  "what": "the text of its pages",
+  "home": "/pacificislands/",
+  "own": "/pacificislands/_archive/search/?q={q}",
+  "pagefind": "/pacificislands/pagefind/pagefind.js"
+ },
+ {
+  "key": "knowledge",
+  "name": "USAID Knowledge Management",
+  "what": "the text of its pages",
+  "home": "/knowledge/",
+  "own": "/knowledge/_archive/search/?q={q}",
+  "pagefind": "/knowledge/pagefind/pagefind.js"
  },
  {
   "key": "srilanka",
