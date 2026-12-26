@@ -30,9 +30,9 @@ LABS = "https://wayback-labs.sf.archive.org/"
 PDF_SITES = "206"
 PDF_TOTAL = "441,318"
 # Gone and unsure are of the searchable ones. Live-web check: Dec 6-7; Egypt, El Salvador, Nepal Dec 24; the 140 newest of the 206 Dec 25 and 26.
-PDF_SEARCHABLE = "430,833"
-PDF_GONE = "315,344"
-PDF_UNSURE = "105,678"
+PDF_SEARCHABLE = "433,608"
+PDF_GONE = "315,885"
+PDF_UNSURE = "107,309"
 PDF_COUNT_DATE = "December 26, 2026"
 # Date of the last passing accessibility check (security-accessibility-checks.md); update after each re-run.
 A11Y_ISO, A11Y_TEXT = "2026-12-26", "December 26, 2026"
