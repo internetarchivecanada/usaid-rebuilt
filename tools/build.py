@@ -31,8 +31,8 @@ PDF_SITES = "206"
 PDF_TOTAL = "441,318"
 # Gone and unsure are of the searchable ones. Live-web check: Dec 6-7; Egypt, El Salvador, Nepal Dec 24; the 140 newest of the 206 Dec 25 and 26.
 PDF_SEARCHABLE = "433,608"
-PDF_GONE = "315,885"
-PDF_UNSURE = "107,309"
+PDF_GONE = "315,886"
+PDF_UNSURE = "106,638"
 PDF_COUNT_DATE = "December 26, 2026"
 # Date of the last passing accessibility check (security-accessibility-checks.md); update after each re-run.
 A11Y_ISO, A11Y_TEXT = "2026-12-26", "December 26, 2026"
@@ -1955,7 +1955,7 @@ def find_form(action, extra):
         f'<form class="find" id="find" action="{action}" role="search"><label for="q">Search inside all {_N} rebuilt sites</label><div class="frow">'
         f'<input id="q" name="q" type="search" autocomplete="off" placeholder="For example: Kenya malaria"{extra}><span class="tipwrap"><button aria-describedby="pdf-tip">Search</button>'
         f'<span class="tip" role="tooltip" id="pdf-tip">Full-text search reaches inside {PDF_SEARCHABLE} unique PDFs of the {PDF_TOTAL} that {PDF_SITES} of these sites hold or list (counted {PDF_COUNT_DATE}). '
-        f'{PDF_GONE} of them are no longer on the live web, and {PDF_UNSURE} could not be checked, mostly because the site refused the check (checked December 6–7, 2026; Egypt, El Salvador and Nepal December 24; PDFs added with the 140 newest sites December 25 and 26).</span></span></div>'
+        f'{PDF_GONE} of them are no longer on the live web, and {PDF_UNSURE} could not be checked, mostly because the site refused, failed or did not answer (checked December 6–7, 2026; Egypt, El Salvador and Nepal December 24; PDFs added with the 140 newest sites December 25 and 26; some rechecked December 26).</span></span></div>'
         f'<div class="frow"><label class="scope" for="scope">Look in</label>'
         f'<select id="scope" name="scope"><option value="">Pages, documents and PDFs on the rebuilt sites</option>'
         f'<option value="pdf">Only inside the text of the {PDF_SEARCHABLE} PDFs</option></select></div></form>'
