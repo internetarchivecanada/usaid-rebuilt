@@ -4,7 +4,7 @@ index files for the other domains.  Query-string addresses are kept but flagged 
 Columns: site, kind (page|pdf), norm_url, url, last200, has_query."""
 import glob, os, re, subprocess, sys, tempfile
 from urllib.parse import urlsplit
-PSQL = "/opt/homebrew/bin/psql"
+PSQL = "/opt/homebrew/opt/postgresql@16/bin/psql"
 CDX_DIRS = [os.path.expanduser(p) for p in (
     "~/tmp/usaid-five/index", "~/tmp/usaid-gaps13/index", "~/tmp/usaid-base/index",
     "/Volumes/8tb-ext/data/usaid-small-gov/inventory")]

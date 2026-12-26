@@ -2,7 +2,7 @@
 Records class in wb_play_class: pdf (after un-gzipping), zip_office, html, other, empty, err, nf (404/403/410)."""
 import sys,subprocess,http.client,ssl,gzip,zlib,threading,queue,time,re,tempfile,os
 from urllib.parse import urlsplit,quote
-PSQL="/opt/homebrew/bin/psql"
+PSQL="/opt/homebrew/opt/postgresql@16/bin/psql"
 UA="WaybackMachineLabs-check/1.0 (Internet Archive)"
 def sql(q,stdin=None):
     return subprocess.run([PSQL,"-d","usaid_rebuilt","-At","-F","\t","-v","ON_ERROR_STOP=1"]+(["-c",q] if stdin is None else []),input=stdin,capture_output=True,text=True,check=True).stdout

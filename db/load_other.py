@@ -2,7 +2,7 @@
 import json, os, re, sys, hashlib, sqlite3, subprocess, tempfile
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from urllib.parse import urlsplit
-PSQL = "/opt/homebrew/bin/psql"; DB = "usaid_rebuilt"; S = "/opt/services"
+PSQL = "/opt/homebrew/opt/postgresql@16/bin/psql"; DB = "usaid_rebuilt"; S = "/opt/services"
 
 def norm(u):
     p = urlsplit(u.split("#")[0])

@@ -2,7 +2,7 @@
 import json, os, re, sys, hashlib, subprocess, tempfile
 from urllib.parse import urlsplit
 ROOT = os.path.expanduser("~/tmp/usaid-three-sites/data")
-PSQL = "/opt/homebrew/bin/psql"
+PSQL = "/opt/homebrew/opt/postgresql@16/bin/psql"
 DB = "usaid_rebuilt"
 
 def norm(u):

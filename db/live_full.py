@@ -7,7 +7,7 @@ Hosts that do not resolve cost no requests.  Four worker threads at most per hos
 Usage: live_full.py [site ...]   (default: all)."""
 import socket, sys, time, subprocess, threading, queue, ssl, http.client, os
 from urllib.parse import urlsplit
-PSQL = "/opt/homebrew/bin/psql"
+PSQL = "/opt/homebrew/opt/postgresql@16/bin/psql"
 UA = "Mozilla/5.0 (compatible; WaybackMachineLabs-check/1.0; +https://web.archive.org)"
 WORKERS = int(os.environ.get("LIVE_WORKERS", "48"))
 LOGS = os.path.join(os.path.dirname(os.path.abspath(__file__)), "logs")  # ignored by git; not a shared folder

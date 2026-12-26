@@ -4,7 +4,7 @@ available = final 200 (a PDF must start with %PDF-); not_available = 404/403 or 
 Held addresses were copied from the Wayback Machine by the rebuilds and count as available.  Resumable.  Run on the studio."""
 import http.client, ssl, subprocess, sys, threading, queue, time, os, tempfile
 from urllib.parse import urlsplit, quote
-PSQL = "/opt/homebrew/bin/psql"
+PSQL = "/opt/homebrew/opt/postgresql@16/bin/psql"
 WORKERS = int(os.environ.get("WB_WORKERS", "24"))
 UA = "WaybackMachineLabs-check/1.0 (Internet Archive)"
 

@@ -2,7 +2,7 @@
 import base64, os, re, subprocess, sys, tempfile
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from urllib.parse import urlsplit
-PSQL = "/opt/homebrew/bin/psql"
+PSQL = "/opt/homebrew/opt/postgresql@16/bin/psql"
 
 def norm(u):
     p = urlsplit(u.split("#")[0])

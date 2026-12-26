@@ -2,7 +2,7 @@
 of its page and PDF addresses still answers with the same address. Results go to host_live and live (database usaid_rebuilt).
 Run on the studio; one request at a time per host."""
 import socket, ssl, subprocess, sys, urllib.request, urllib.parse, concurrent.futures as cf, datetime, collections
-PSQL = "/opt/homebrew/bin/psql"; DB = "usaid_rebuilt"
+PSQL = "/opt/homebrew/opt/postgresql@16/bin/psql"; DB = "usaid_rebuilt"
 UA = {"User-Agent": "WaybackMachineLabs-sitecheck/1.0"}
 ctx = ssl.create_default_context(); ctx.check_hostname = False; ctx.verify_mode = ssl.CERT_NONE
 class NoRedir(urllib.request.HTTPRedirectHandler):
