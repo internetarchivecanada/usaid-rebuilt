@@ -2211,7 +2211,7 @@ they went offline in March 2025.</li>
 </ul>
 
 <h2>When the numbers were taken</h2>
-<p>The counts on this page come from each rebuild as it was built, between November 27 and December 24, 2026. Some
+<p>The counts on this page come from each rebuild as it was built, between November 27 and December 26, 2026. Some
 rebuilds were still copying files then, so their own pages may show newer counts.</p>
 
 <h2>What is left out</h2>
