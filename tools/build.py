@@ -27,13 +27,13 @@ DESC = ""   # set after GROUPS, once the number of rebuilds is known
 LABS = "https://wayback-labs.sf.archive.org/"
 # Counted in the Explorer database on 2026-12-25 (table pdf_live: unique PDF addresses the sites hold or list; those with a
 # pdf_text row are searchable). PDF_SITES is how many rebuilt sites the count covers: recount before changing it.
-PDF_SITES = "136"
-PDF_TOTAL = "426,561"
-# Gone and unsure are of the searchable ones. Live-web check: Dec 6-7; Egypt, El Salvador, Nepal Dec 24; the 70 newest of the 136 Dec 25.
-PDF_SEARCHABLE = "421,029"
-PDF_GONE = "313,462"
-PDF_UNSURE = "99,780"
-PDF_COUNT_DATE = "December 25, 2026"
+PDF_SITES = "206"
+PDF_TOTAL = "441,318"
+# Gone and unsure are of the searchable ones. Live-web check: Dec 6-7; Egypt, El Salvador, Nepal Dec 24; the 140 newest of the 206 Dec 25 and 26.
+PDF_SEARCHABLE = "430,833"
+PDF_GONE = "315,344"
+PDF_UNSURE = "105,678"
+PDF_COUNT_DATE = "December 26, 2026"
 # Date of the last passing accessibility check (security-accessibility-checks.md); update after each re-run.
 A11Y_ISO, A11Y_TEXT = "2026-12-03", "December 3, 2026"
 B = "./"  # relative on index/about; the 404 page switches to SITE so it works at any depth
@@ -1953,7 +1953,7 @@ def find_form(action, extra):
         f'<form class="find" id="find" action="{action}" role="search"><label for="q">Search inside all {_N} rebuilt sites</label><div class="frow">'
         f'<input id="q" name="q" type="search" autocomplete="off" placeholder="For example: Kenya malaria"{extra}><span class="tipwrap"><button aria-describedby="pdf-tip">Search</button>'
         f'<span class="tip" role="tooltip" id="pdf-tip">Full-text search reaches inside {PDF_SEARCHABLE} unique PDFs of the {PDF_TOTAL} that {PDF_SITES} of these sites hold or list (counted {PDF_COUNT_DATE}). '
-        f'{PDF_GONE} of them are no longer on the live web, and {PDF_UNSURE} could not be checked, mostly because the site refused the check (checked December 6–7, 2026; Egypt, El Salvador and Nepal December 24; PDFs added with the 70 newest sites December 25).</span></span></div>'
+        f'{PDF_GONE} of them are no longer on the live web, and {PDF_UNSURE} could not be checked, mostly because the site refused the check (checked December 6–7, 2026; Egypt, El Salvador and Nepal December 24; PDFs added with the 140 newest sites December 25 and 26).</span></span></div>'
         f'<div class="frow"><label class="scope" for="scope">Look in</label>'
         f'<select id="scope" name="scope"><option value="">Pages, documents and PDFs on the rebuilt sites</option>'
         f'<option value="pdf">Only inside the text of the {PDF_SEARCHABLE} PDFs</option></select></div></form>'
