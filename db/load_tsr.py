@@ -33,7 +33,7 @@ def load(site):
             continue
         p = f"{ROOT}/{site}/raw/files/{r['path']}"
         try:
-            h = hashlib.sha1(open(p, "rb").read()).hexdigest()
+            h = hashlib.sha1(open(p, "rb").read(), usedforsecurity=False).hexdigest()
         except OSError:
             continue
         seen.add(("pdf", k))

@@ -17,7 +17,7 @@ def clean(s):
 
 def sha1_of(p):
     try:
-        h = hashlib.sha1()
+        h = hashlib.sha1(usedforsecurity=False)
         with open(p, "rb") as f:
             for b in iter(lambda: f.read(1 << 20), b""):
                 h.update(b)

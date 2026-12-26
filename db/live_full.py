@@ -10,6 +10,8 @@ from urllib.parse import urlsplit
 PSQL = "/opt/homebrew/bin/psql"
 UA = "Mozilla/5.0 (compatible; WaybackMachineLabs-check/1.0; +https://web.archive.org)"
 WORKERS = int(os.environ.get("LIVE_WORKERS", "48"))
+LOGS = os.path.join(os.path.dirname(os.path.abspath(__file__)), "logs")  # ignored by git; not a shared folder
+PROBES = os.path.join(LOGS, "probes.log")
 
 
 def sql(q, inp=None):
@@ -102,8 +104,8 @@ def main():
 
     blocked, moved = {}, set()
     prev = {}
-    if os.path.exists("/tmp/probes.log"):
-        for ln in open("/tmp/probes.log"):
+    if os.path.exists(PROBES):
+        for ln in open(PROBES):
             p = ln.split()
             if len(p) >= 4 and p[0] == "probe":
                 prev[p[1]] = (p[2], p[3])
@@ -116,7 +118,8 @@ def main():
             st, _v = check(h + "/__no-such-page-" + str(int(time.time())), "page")
             fin = getattr(_tl, "final", h)
             print("probe", h, st, fin, flush=True)
-            with open("/tmp/probes.log", "a") as pf:
+            os.makedirs(LOGS, exist_ok=True)
+            with open(PROBES, "a") as pf:
                 pf.write(f"probe {h} {st} {fin}\n")
         blocked[h] = st in ("403", "401", "err", "429") or st.startswith("5")
         if regdom(fin).split(".")[-2:] != regdom(h).split(".")[-2:] and not blocked[h]:

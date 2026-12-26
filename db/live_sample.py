@@ -14,6 +14,10 @@ def q(sql):
     r = subprocess.run([PSQL, "-d", DB, "-At", "-F", "\t", "-c", sql], capture_output=True, text=True, check=True)
     return [l.split("\t") for l in r.stdout.splitlines() if l]
 
+def lit(v):
+    """v as an SQL string literal. Host names and addresses are harvested text."""
+    return "'" + str(v).replace("\x00", "").replace("'", "''") + "'"
+
 def key(u):
     p = urllib.parse.urlsplit(u)
     h = (p.hostname or "").lower()
@@ -53,7 +57,7 @@ def verdict(orig, status, final):
     return "gone" if status.startswith("4") else "unknown"
 
 def work(host):
-    rows = q(f"select id, url, kind from assets where site in (select site from sites where holds_copies) and split_part(norm_url,'/',1) = '{host}' order by md5(id::text) limit 4000")
+    rows = q(f"select id, url, kind from assets where site in (select site from sites where holds_copies) and split_part(norm_url,'/',1) = {lit(host)} order by md5(id::text) limit 4000")
     out = []
     pages = [r for r in rows if r[2] == "page"][:N]; pdfs = [r for r in rows if r[2] == "pdf"][:N]
     home_status, home_final = fetch("https://" + host + "/")
@@ -72,8 +76,8 @@ if __name__ == "__main__":
     now = datetime.datetime.now(datetime.timezone.utc).isoformat()
     with cf.ThreadPoolExecutor(8) as ex:
         for host, hs, hf, out in ex.map(work, hosts):
-            sql = [f"insert into host_live values ('{host}', '{now}', '{hs}', '{hf.replace(chr(39), '')}') on conflict (host) do update set checked_at=excluded.checked_at, home_status=excluded.home_status, home_final=excluded.home_final;"]
+            sql = [f"insert into host_live values ({lit(host)}, {lit(now)}, {lit(hs)}, {lit(hf)}) on conflict (host) do update set checked_at=excluded.checked_at, home_status=excluded.home_status, home_final=excluded.home_final;"]
             for aid, st, fin, v in out:
-                sql.append(f"insert into live values ({aid}, '{now}', '{st}', '{fin.replace(chr(39), '%27')}', '{v}') on conflict (asset_id) do update set checked_at=excluded.checked_at,status=excluded.status,final_url=excluded.final_url,verdict=excluded.verdict;")
+                sql.append(f"insert into live values ({int(aid)}, {lit(now)}, {lit(st)}, {lit(fin)}, {lit(v)}) on conflict (asset_id) do update set checked_at=excluded.checked_at,status=excluded.status,final_url=excluded.final_url,verdict=excluded.verdict;")
             subprocess.run([PSQL, "-d", DB, "-q", "-v", "ON_ERROR_STOP=1"], input="\n".join(sql).encode(), check=True)
             print(host, hs, collections.Counter(o[3] for o in out), flush=True)

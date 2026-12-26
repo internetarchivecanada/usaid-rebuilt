@@ -3,8 +3,7 @@ addresses (.../pdf_docs/<CODE>.pdf), of the same code on the other DEC hosts (pd
 www.usaid.gov, www.dec.usaid.gov). Play back up to 8 distinct captures per address, newest first; first that is a PDF
 (after un-gzipping) or an Office file wins.  Table wb_alt2(norm_url, found_url, ts, cls, tried, ncap)."""
 import sys,subprocess,json,threading,queue,time,tempfile,os,re,urllib.request,urllib.parse
-src=open("/tmp/classify_na.py").read().replace("\nmain()\n","\n");ns={};exec(compile(src,"cl","exec"),ns)
-get,classify,sql=ns["get"],ns["classify"],ns["sql"]
+from classify_na import get,classify,sql  # tools/classify_na.py, beside this script
 UA="WaybackMachineLabs-check/1.0 (Internet Archive)"
 HOSTS=["pdf.usaid.gov","dec.usaid.gov","usaid.gov","www.usaid.gov","www.dec.usaid.gov"]
 def cdx(u):

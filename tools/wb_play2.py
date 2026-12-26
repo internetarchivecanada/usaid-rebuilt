@@ -1,6 +1,5 @@
 """Wrapper: run wb_play.main() on a chosen candidate set. MODE=dec (DEC library PDFs, held or not) or MODE=explorer (Explorer-only addresses no rebuild holds)."""
 import os, sys
-sys.path.insert(0, "/tmp")
 import wb_play
 orig = wb_play.sql
 MODE = os.environ["MODE"]
