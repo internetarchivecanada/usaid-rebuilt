@@ -19,6 +19,9 @@ After editing: `python3 tools/build.py`, commit, push, then on the studio `sudo 
   count and first five matches (NeglectedDiseases, a static site, is asked through its Pagefind index). The list of
   rebuilds and what each one searches is `SEARCH` in `tools/build.py`.
 - The front page browses by topic and country (`TOPICS` and `PLACES` in `tools/build.py`); add a new rebuild to one of them.
+  The two menus in its browse bar are built from those lists; `REGIONS` groups the countries, and a place it does not name
+  is listed under “Other”. A choice is kept in the address as `?show=`.
+- The typeface is Source Sans Pro, as on usaid.gov, served from `public/fonts/` (SIL Open Font License, `public/fonts/OFL.txt`).
   Its small thumbnail: `sips -Z 240 public/covers/<name>.jpg --out public/covers/small/<name>.jpg`.
 - Adding a rebuild: add it to `GROUPS` and `SEARCH` in `tools/build.py` and to `GROUPS` in `shared/rebuilt_strip.py`,
   give its app a `/search.json`, then build, sync and deploy.
