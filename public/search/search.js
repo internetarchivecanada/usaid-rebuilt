@@ -1336,6 +1336,318 @@ const SITES = [
   "pagefind": "/jamaica/pagefind/pagefind.js"
  },
  {
+  "key": "serbia-montenegro",
+  "name": "USAID/Serbia and Montenegro",
+  "what": "the text of its pages",
+  "home": "/serbia-montenegro/",
+  "own": "/serbia-montenegro/_archive/search/?q={q}",
+  "pagefind": "/serbia-montenegro/pagefind/pagefind.js"
+ },
+ {
+  "key": "gaia",
+  "name": "USAID Gaia server",
+  "what": "the text of its pages",
+  "home": "/gaia/",
+  "own": "/gaia/_archive/search/?q={q}",
+  "pagefind": "/gaia/pagefind/pagefind.js"
+ },
+ {
+  "key": "explorer",
+  "name": "Foreign Aid Explorer",
+  "what": "the text of its pages",
+  "home": "/explorer/",
+  "own": "/explorer/_archive/search/?q={q}",
+  "pagefind": "/explorer/pagefind/pagefind.js"
+ },
+ {
+  "key": "scms",
+  "name": "Supply Chain Management System",
+  "what": "the text of its pages",
+  "home": "/scms/",
+  "own": "/scms/_archive/search/?q={q}",
+  "pagefind": "/scms/pagefind/pagefind.js"
+ },
+ {
+  "key": "origin",
+  "name": "USAID origin server (policy files)",
+  "what": "the text of its pages",
+  "home": "/origin/",
+  "own": "/origin/_archive/search/?q={q}",
+  "pagefind": "/origin/pagefind/pagefind.js"
+ },
+ {
+  "key": "map",
+  "name": "USAID project map",
+  "what": "the text of its pages",
+  "home": "/map/",
+  "own": "/map/_archive/search/?q={q}",
+  "pagefind": "/map/pagefind/pagefind.js"
+ },
+ {
+  "key": "staffcare",
+  "name": "USAID Staff Care",
+  "what": "the text of its pages",
+  "home": "/staffcare/",
+  "own": "/staffcare/_archive/search/?q={q}",
+  "pagefind": "/staffcare/pagefind/pagefind.js"
+ },
+ {
+  "key": "pages",
+  "name": "USAID pages",
+  "what": "the text of its pages",
+  "home": "/pages/",
+  "own": "/pages/_archive/search/?q={q}",
+  "pagefind": "/pages/pagefind/pagefind.js"
+ },
+ {
+  "key": "extra",
+  "name": "USAID Extra",
+  "what": "the text of its pages",
+  "home": "/extra/",
+  "own": "/extra/_archive/search/?q={q}",
+  "pagefind": "/extra/pagefind/pagefind.js"
+ },
+ {
+  "key": "eads",
+  "name": "USAID Data Services",
+  "what": "the text of its pages",
+  "home": "/eads/",
+  "own": "/eads/_archive/search/?q={q}",
+  "pagefind": "/eads/pagefind/pagefind.js"
+ },
+ {
+  "key": "partners",
+  "name": "USAID Development Partners Resources",
+  "what": "the text of its pages",
+  "home": "/partners/",
+  "own": "/partners/_archive/search/?q={q}",
+  "pagefind": "/partners/pagefind/pagefind.js"
+ },
+ {
+  "key": "action",
+  "name": "FWD campaign",
+  "what": "the text of its pages",
+  "home": "/action/",
+  "own": "/action/_archive/search/?q={q}",
+  "pagefind": "/action/pagefind/pagefind.js"
+ },
+ {
+  "key": "mrr",
+  "name": "Microenterprise Results Reporting",
+  "what": "the text of its pages",
+  "home": "/mrr/",
+  "own": "/mrr/_archive/search/?q={q}",
+  "pagefind": "/mrr/pagefind/pagefind.js"
+ },
+ {
+  "key": "tcb",
+  "name": "Trade Capacity Building database",
+  "what": "the text of its pages",
+  "home": "/tcb/",
+  "own": "/tcb/_archive/search/?q={q}",
+  "pagefind": "/tcb/pagefind/pagefind.js"
+ },
+ {
+  "key": "hawkeye-info",
+  "name": "AfricaLink",
+  "what": "the text of its pages",
+  "home": "/hawkeye-info/",
+  "own": "/hawkeye-info/_archive/search/?q={q}",
+  "pagefind": "/hawkeye-info/pagefind/pagefind.js"
+ },
+ {
+  "key": "panama",
+  "name": "USAID/Panama",
+  "what": "the text of its pages",
+  "home": "/panama/",
+  "own": "/panama/_archive/search/?q={q}",
+  "pagefind": "/panama/pagefind/pagefind.js"
+ },
+ {
+  "key": "cdie",
+  "name": "CDIE statistics",
+  "what": "the text of its pages",
+  "home": "/cdie/",
+  "own": "/cdie/_archive/search/?q={q}",
+  "pagefind": "/cdie/pagefind/pagefind.js"
+ },
+ {
+  "key": "commons",
+  "name": "Global Development Commons",
+  "what": "the text of its pages",
+  "home": "/commons/",
+  "own": "/commons/_archive/search/?q={q}",
+  "pagefind": "/commons/pagefind/pagefind.js"
+ },
+ {
+  "key": "java",
+  "name": "Telling Our Story",
+  "what": "the text of its pages",
+  "home": "/java/",
+  "own": "/java/_archive/search/?q={q}",
+  "pagefind": "/java/pagefind/pagefind.js"
+ },
+ {
+  "key": "universityengagement",
+  "name": "University Engagement",
+  "what": "the text of its pages",
+  "home": "/universityengagement/",
+  "own": "/universityengagement/_archive/search/?q={q}",
+  "pagefind": "/universityengagement/pagefind/pagefind.js"
+ },
+ {
+  "key": "portfolio",
+  "name": "USAID project search",
+  "what": "the text of its pages",
+  "home": "/portfolio/",
+  "own": "/portfolio/_archive/search/?q={q}",
+  "pagefind": "/portfolio/pagefind/pagefind.js"
+ },
+ {
+  "key": "mfwd",
+  "name": "FWD mobile site",
+  "what": "the text of its pages",
+  "home": "/mfwd/",
+  "own": "/mfwd/_archive/search/?q={q}",
+  "pagefind": "/mfwd/pagefind/pagefind.js"
+ },
+ {
+  "key": "extranet",
+  "name": "USAID web services extranet",
+  "what": "the text of its pages",
+  "home": "/extranet/",
+  "own": "/extranet/_archive/search/?q={q}",
+  "pagefind": "/extranet/pagefind/pagefind.js"
+ },
+ {
+  "key": "trainetweb",
+  "name": "TraiNet (trainetweb)",
+  "what": "the text of its pages",
+  "home": "/trainetweb/",
+  "own": "/trainetweb/_archive/search/?q={q}",
+  "pagefind": "/trainetweb/pagefind/pagefind.js"
+ },
+ {
+  "key": "trainet-vcs",
+  "name": "TraiNet-VCS",
+  "what": "the text of its pages",
+  "home": "/trainet-vcs/",
+  "own": "/trainet-vcs/_archive/search/?q={q}",
+  "pagefind": "/trainet-vcs/pagefind/pagefind.js"
+ },
+ {
+  "key": "sbmart",
+  "name": "SB-MART",
+  "what": "the text of its pages",
+  "home": "/sbmart/",
+  "own": "/sbmart/_archive/search/?q={q}",
+  "pagefind": "/sbmart/pagefind/pagefind.js"
+ },
+ {
+  "key": "bloguat",
+  "name": "USAID Impact blog (test copy)",
+  "what": "the text of its pages",
+  "home": "/bloguat/",
+  "own": "/bloguat/_archive/search/?q={q}",
+  "pagefind": "/bloguat/pagefind/pagefind.js"
+ },
+ {
+  "key": "uatweb-2021",
+  "name": "USAID.gov 2021 redesign (test copy)",
+  "what": "the text of its pages",
+  "home": "/uatweb-2021/",
+  "own": "/uatweb-2021/_archive/search/?q={q}",
+  "pagefind": "/uatweb-2021/pagefind/pagefind.js"
+ },
+ {
+  "key": "www-2021",
+  "name": "USAID.gov 2021 redesign (staging copy)",
+  "what": "the text of its pages",
+  "home": "/www-2021/",
+  "own": "/www-2021/_archive/search/?q={q}",
+  "pagefind": "/www-2021/pagefind/pagefind.js"
+ },
+ {
+  "key": "2017-2020-uat",
+  "name": "2017 to 2020 archive (test copy)",
+  "what": "the text of its pages",
+  "home": "/2017-2020-uat/",
+  "own": "/2017-2020-uat/_archive/search/?q={q}",
+  "pagefind": "/2017-2020-uat/pagefind/pagefind.js"
+ },
+ {
+  "key": "2012-2017-uat",
+  "name": "2012 to 2017 archive (test copy)",
+  "what": "the text of its pages",
+  "home": "/2012-2017-uat/",
+  "own": "/2012-2017-uat/_archive/search/?q={q}",
+  "pagefind": "/2012-2017-uat/pagefind/pagefind.js"
+ },
+ {
+  "key": "ideadev",
+  "name": "IDEA (development copy)",
+  "what": "the text of its pages",
+  "home": "/ideadev/",
+  "own": "/ideadev/_archive/search/?q={q}",
+  "pagefind": "/ideadev/pagefind/pagefind.js"
+ },
+ {
+  "key": "explorerdev",
+  "name": "Foreign Aid Explorer (development copy)",
+  "what": "the text of its pages",
+  "home": "/explorerdev/",
+  "own": "/explorerdev/_archive/search/?q={q}",
+  "pagefind": "/explorerdev/pagefind/pagefind.js"
+ },
+ {
+  "key": "mrrdev",
+  "name": "Microenterprise Results (development copy)",
+  "what": "the text of its pages",
+  "home": "/mrrdev/",
+  "own": "/mrrdev/_archive/search/?q={q}",
+  "pagefind": "/mrrdev/pagefind/pagefind.js"
+ },
+ {
+  "key": "tcbdev",
+  "name": "Trade Capacity Building (development copy)",
+  "what": "the text of its pages",
+  "home": "/tcbdev/",
+  "own": "/tcbdev/_archive/search/?q={q}",
+  "pagefind": "/tcbdev/pagefind/pagefind.js"
+ },
+ {
+  "key": "tcbuat",
+  "name": "Trade Capacity Building (test copy)",
+  "what": "the text of its pages",
+  "home": "/tcbuat/",
+  "own": "/tcbuat/_archive/search/?q={q}",
+  "pagefind": "/tcbuat/pagefind/pagefind.js"
+ },
+ {
+  "key": "eadsdev",
+  "name": "USAID Data Services (development copy)",
+  "what": "the text of its pages",
+  "home": "/eadsdev/",
+  "own": "/eadsdev/_archive/search/?q={q}",
+  "pagefind": "/eadsdev/pagefind/pagefind.js"
+ },
+ {
+  "key": "gh-usersguide-staging",
+  "name": "Global Health Users Guide (staging copy)",
+  "what": "the text of its pages",
+  "home": "/gh-usersguide-staging/",
+  "own": "/gh-usersguide-staging/_archive/search/?q={q}",
+  "pagefind": "/gh-usersguide-staging/pagefind/pagefind.js"
+ },
+ {
+  "key": "dectest",
+  "name": "DEC (test copy)",
+  "what": "the text of its pages",
+  "home": "/dectest/",
+  "own": "/dectest/_archive/search/?q={q}",
+  "pagefind": "/dectest/pagefind/pagefind.js"
+ },
+ {
   "key": "gaia-info",
   "name": "USAID Gaia",
   "what": "the text of its pages",
