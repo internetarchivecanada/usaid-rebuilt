@@ -25,20 +25,37 @@ SITE = "https://wayback-labs.sf.archive.org/usaid-rebuilt/"
 TITLE = "USAID, Rebuilt"
 DESC = ""   # set after GROUPS, once the number of rebuilds is known
 LABS = "https://wayback-labs.sf.archive.org/"
-# Counted in the Explorer database on 2026-12-25 (table pdf_live: unique PDF addresses the sites hold or list; those with a
-# pdf_text row are searchable). PDF_SITES is how many rebuilt sites the count covers: recount before changing it.
-PDF_SITES = "206"
-PDF_TOTAL = "441,318"
-# Gone and unsure are of the searchable ones. Live-web check: Dec 6-7; Egypt, El Salvador, Nepal Dec 24; the 140 newest of the 206 Dec 25 and 26.
-PDF_SEARCHABLE = "433,608"
-PDF_GONE = "315,886"
-PDF_UNSURE = "106,638"
-PDF_COUNT_DATE = "December 26, 2026"
+# PDF figures: written by tools/counts.py from the studio database. Never edit them by hand.
+_C = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "counts.json"), encoding="utf-8"))
+
+
+def _day(iso):
+    d = datetime.date.fromisoformat(iso)
+    return f"{d:%B} {d.day}, {d.year}"
+
+
+PDF_SITES = str(_C["sites"])
+PDF_TOTAL = f'{_C["total"]:,}'
+PDF_SEARCHABLE = f'{_C["searchable"]:,}'
+PDF_GONE = f'{_C["gone"]:,}'
+PDF_UNSURE = f'{_C["unsure"]:,}'
+PDF_COUNT_DATE = _day(_C["counted"])
+PDF_CHECKED = f'between {_day(_C["checked_first"])} and {_day(_C["checked_last"])}'
 # Date of the last passing accessibility check (security-accessibility-checks.md); update after each re-run.
 A11Y_ISO, A11Y_TEXT = "2026-12-26", "December 26, 2026"
 B = "./"  # relative on index/about; the 404 page switches to SITE so it works at any depth
 MAIL = "mailto:info@archive.org?subject=USAID%2C%20Rebuilt"
-NUMBER = ["zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve", "thirteen", "fourteen", "fifteen", "sixteen", "seventeen", "eighteen", "nineteen", "twenty", "twenty-one", "twenty-two", "twenty-three", "twenty-four", "twenty-five", "twenty-six", "twenty-seven", "twenty-eight", "twenty-nine", "thirty", "thirty-one", "thirty-two", "thirty-three", "thirty-four", "thirty-five", "thirty-six", "thirty-seven", "thirty-eight", "thirty-nine", "forty", "forty-one", "forty-two", "forty-three", "forty-four", "forty-five", "forty-six", "forty-seven", "forty-eight", "forty-nine", "fifty", "fifty-one", "fifty-two", "fifty-three", "fifty-four", "fifty-five", "fifty-six", "fifty-seven", "fifty-eight", "fifty-nine", "sixty", "sixty-one", "sixty-two", "sixty-three", "sixty-four", "sixty-five", "sixty-six", "sixty-seven", "sixty-eight", "sixty-nine", "seventy", "seventy-one", "seventy-two", "seventy-three", "seventy-four", "seventy-five", "seventy-six", "seventy-seven", "seventy-eight", "seventy-nine", "eighty", "eighty-one", "eighty-two", "eighty-three", "eighty-four", "eighty-five", "eighty-six", "eighty-seven", "eighty-eight", "eighty-nine", "ninety", "ninety-one", "ninety-two", "ninety-three", "ninety-four", "ninety-five", "ninety-six", "ninety-seven", "ninety-eight", "ninety-nine", "one hundred", "one hundred one", "one hundred two", "one hundred three", "one hundred four", "one hundred five", "one hundred six", "one hundred seven", "one hundred eight", "one hundred nine", "one hundred ten", "one hundred eleven", "one hundred twelve", "one hundred thirteen", "one hundred fourteen", "one hundred fifteen", "one hundred sixteen", "one hundred seventeen", "one hundred eighteen", "one hundred nineteen", "one hundred twenty", "one hundred twenty-one", "one hundred twenty-two", "one hundred twenty-three", "one hundred twenty-four", "one hundred twenty-five", "one hundred twenty-six", "one hundred twenty-seven", "one hundred twenty-eight", "one hundred twenty-nine", "one hundred thirty", "one hundred thirty-one", "one hundred thirty-two", "one hundred thirty-three", "one hundred thirty-four", "one hundred thirty-five", "one hundred thirty-six", "one hundred thirty-seven", "one hundred thirty-eight", "one hundred thirty-nine", "one hundred forty", "one hundred forty-one", "one hundred forty-two", "one hundred forty-three", "one hundred forty-four", "one hundred forty-five", "one hundred forty-six", "one hundred forty-seven", "one hundred forty-eight", "one hundred forty-nine", "one hundred fifty", "one hundred fifty-one", "one hundred fifty-two", "one hundred fifty-three", "one hundred fifty-four", "one hundred fifty-five", "one hundred fifty-six", "one hundred fifty-seven", "one hundred fifty-eight", "one hundred fifty-nine", "one hundred sixty", "one hundred sixty-one", "one hundred sixty-two", "one hundred sixty-three", "one hundred sixty-four", "one hundred sixty-five", "one hundred sixty-six", "one hundred sixty-seven", "one hundred sixty-eight", "one hundred sixty-nine", "one hundred seventy", "one hundred seventy-one", "one hundred seventy-two", "one hundred seventy-three", "one hundred seventy-four", "one hundred seventy-five", "one hundred seventy-six", "one hundred seventy-seven", "one hundred seventy-eight", "one hundred seventy-nine", "one hundred eighty", "one hundred eighty-one", "one hundred eighty-two", "one hundred eighty-three", "one hundred eighty-four", "one hundred eighty-five", "one hundred eighty-six", "one hundred eighty-seven", "one hundred eighty-eight", "one hundred eighty-nine", "one hundred ninety", "one hundred ninety-one", "one hundred ninety-two", "one hundred ninety-three", "one hundred ninety-four", "one hundred ninety-five", "one hundred ninety-six", "one hundred ninety-seven", "one hundred ninety-eight", "one hundred ninety-nine", "two hundred", "two hundred one", "two hundred two", "two hundred three", "two hundred four", "two hundred five", "two hundred six"]
+_ONES = "zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen".split()
+_TENS = "twenty thirty forty fifty sixty seventy eighty ninety".split()
+
+
+def number_words(n):
+    """0-999 in words, as the pages write a count at the start of a sentence."""
+    if n >= 100:
+        return _ONES[n // 100] + " hundred" + (" " + number_words(n % 100) if n % 100 else "")
+    if n >= 20:
+        return _TENS[n // 10 - 2] + ("-" + _ONES[n % 10] if n % 10 else "")
+    return _ONES[n]
 
 # Each rebuild's own tile text on the Wayback Labs page (waybacklabs tiles/<name>.menu, November 30, 2026).
 GROUPS = [
@@ -1536,8 +1553,19 @@ INSIDE = {"dec": "search?in=text&q={q}", "ecd": "search?in=text&q={q}"}
 PENDING = set()
 GROUPS = [(gid, gt, gd, [i for i in items if i[0] not in PENDING]) for gid, gt, gd, items in GROUPS]
 _N = sum(len(items) for _, _, _, items in GROUPS)
+if _N != _C["sites"]:
+    print(f"WARNING: the PDF figures cover {_C['sites']} sites but the page lists {_N}: load the new sites' PDFs, "
+          f"then run tools/counts.py --sites {_N}")
+_MENU = os.path.join(HERE, "..", ".menu")
+with open(_MENU, encoding="utf-8") as f:
+    _menu = f.read()
+_menu_new = re.sub(r"\t\d+ of USAID", f"\t{_N} of USAID", _menu, count=1)
+if _menu_new != _menu:
+    with open(_MENU, "w", encoding="utf-8") as f:
+        f.write(_menu_new)
+    print(f"WARNING: .menu now says {_N}; copy it to waybacklabs tiles/usaid-rebuilt.menu (the deploy stops if they differ)")
 DESC = (
-    f"{NUMBER[_N].capitalize()} of USAID’s websites, document libraries and data dashboards, no longer online as they were "
+    f"{number_words(_N).capitalize()} of USAID’s websites, document libraries and data dashboards, no longer online as they were "
     "(most taken offline or retired between 2023 and 2025, some replaced years earlier), rebuilt from the pages and files the Wayback Machine saved."
 )
 
@@ -1943,7 +1971,11 @@ def page(title, body, desc, cur, path, head="", home=False):
 
 def n_sites():
     n = sum(len(items) for _, _, _, items in GROUPS)
-    return NUMBER[n] if n < len(NUMBER) else str(n)
+    return number_words(n)
+
+
+def n_hosts():
+    return len(json.load(open(os.path.join(HERE, "hosts.json"), encoding="utf-8")))
 
 
 def find_form(action, extra):
@@ -1955,7 +1987,7 @@ def find_form(action, extra):
         f'<form class="find" id="find" action="{action}" role="search"><label for="q">Search inside all {_N} rebuilt sites</label><div class="frow">'
         f'<input id="q" name="q" type="search" autocomplete="off" placeholder="For example: Kenya malaria"{extra}><span class="tipwrap"><button aria-describedby="pdf-tip">Search</button>'
         f'<span class="tip" role="tooltip" id="pdf-tip">Full-text search reaches inside {PDF_SEARCHABLE} unique PDFs of the {PDF_TOTAL} that {PDF_SITES} of these sites hold or list (counted {PDF_COUNT_DATE}). '
-        f'{PDF_GONE} of them are no longer on the live web, and {PDF_UNSURE} could not be checked, mostly because the site refused, failed or did not answer (checked December 6–7, 2026; Egypt, El Salvador and Nepal December 24; PDFs added with the 140 newest sites December 25 and 26; some rechecked December 26).</span></span></div>'
+        f'{PDF_GONE} of them are no longer on the live web, and {PDF_UNSURE} could not be checked, mostly because the site refused, failed or did not answer (checked {PDF_CHECKED}).</span></span></div>'
         f'<div class="frow"><label class="scope" for="scope">Look in</label>'
         f'<select id="scope" name="scope"><option value="">Pages, documents and PDFs on the rebuilt sites</option>'
         f'<option value="pdf">Only inside the text of the {PDF_SEARCHABLE} PDFs</option></select></div></form>'
@@ -2219,8 +2251,8 @@ rebuilds were still copying files then, so their own pages may show newer counts
 <h2>What is left out</h2>
 <ul>
 <li><b>Other USAID sites.</b> USAID ran far more sites than these {n_sites()}. The <a href="{LABS}usaid/">USAID Website
-Explorer</a> lists everything the Wayback Machine saved from usaid.gov and 428 related host names, including the ones not
-rebuilt here; see <a href="{B}hosts/">the list of all 429</a>.</li>
+Explorer</a> lists everything the Wayback Machine saved from usaid.gov and {n_hosts() - 1} related host names, including the ones not
+rebuilt here; see <a href="{B}hosts/">the list of all {n_hosts()}</a>.</li>
 <li><b>What the Wayback Machine never saved.</b> Some pages, files and data were never saved, often because a site
 loaded them only when a visitor clicked. Each rebuild says what it is missing.</li>
 </ul>
