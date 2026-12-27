@@ -2578,7 +2578,7 @@ def websites():
 FRONT_CSS = """
 .fr{max-width:1080px;margin:0 auto;padding:0 18px 36px;font:16px/1.45 var(--f)}
 .fr h2.big{font:300 clamp(28px,4vw,40px)/1.15 var(--f);margin:30px 0 6px}
-.fr .lede{color:var(--mut);max-width:46em;margin:0 0 20px}
+.fr .lede{color:var(--mut);margin:0 0 20px}.fr .lede a{white-space:nowrap}
 .sbox{background:var(--card);border:1px solid var(--rule);border-radius:12px;padding:16px}
 .sbox fieldset{border:0;margin:0 0 10px;padding:0;display:flex;flex-wrap:wrap;gap:8px}.sbox legend{font-weight:700;padding:0;margin-bottom:8px}
 .sbox label{border:1px solid var(--rule);border-radius:99px;padding:6px 14px;cursor:pointer;display:flex;gap:6px;align-items:center}
