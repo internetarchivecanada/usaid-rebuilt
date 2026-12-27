@@ -1336,6 +1336,62 @@ const SITES = [
   "pagefind": "/jamaica/pagefind/pagefind.js"
  },
  {
+  "key": "usaid-info",
+  "name": "USAID information server",
+  "what": "the text of its pages",
+  "home": "/usaid-info/",
+  "own": "/usaid-info/_archive/search/?q={q}",
+  "pagefind": "/usaid-info/pagefind/pagefind.js"
+ },
+ {
+  "key": "www-origin",
+  "name": "USAID origin server (www)",
+  "what": "the text of its pages",
+  "home": "/www-origin/",
+  "own": "/www-origin/_archive/search/?q={q}",
+  "pagefind": "/www-origin/pagefind/pagefind.js"
+ },
+ {
+  "key": "uatweb",
+  "name": "USAID.gov (test copy)",
+  "what": "the text of its pages",
+  "home": "/uatweb/",
+  "own": "/uatweb/_archive/search/?q={q}",
+  "pagefind": "/uatweb/pagefind/pagefind.js"
+ },
+ {
+  "key": "oig",
+  "name": "USAID Office of Inspector General",
+  "what": "the text of its pages",
+  "home": "/oig/",
+  "own": "/oig/_archive/search/?q={q}",
+  "pagefind": "/oig/pagefind/pagefind.js"
+ },
+ {
+  "key": "forums-info",
+  "name": "USAID discussion forums",
+  "what": "the text of its pages",
+  "home": "/forums-info/",
+  "own": "/forums-info/_archive/search/?q={q}",
+  "pagefind": "/forums-info/pagefind/pagefind.js"
+ },
+ {
+  "key": "gemini-info",
+  "name": "USAID Gemini server",
+  "what": "the text of its pages",
+  "home": "/gemini-info/",
+  "own": "/gemini-info/_archive/search/?q={q}",
+  "pagefind": "/gemini-info/pagefind/pagefind.js"
+ },
+ {
+  "key": "library-info",
+  "name": "USAID Library server",
+  "what": "the text of its pages",
+  "home": "/library-info/",
+  "own": "/library-info/_archive/search/?q={q}",
+  "pagefind": "/library-info/pagefind/pagefind.js"
+ },
+ {
   "key": "serbia-montenegro",
   "name": "USAID/Serbia and Montenegro",
   "what": "the text of its pages",
