@@ -2276,7 +2276,10 @@ def page(title, body, desc, cur, path, head="", home=False):
     nav = "".join(
         f'<a href="{h}"{' aria-current="page"' if k == cur else ""}>{n}</a>'
         for k, h, n in (
-            ("home", B, "All rebuilds"),
+            ("home", B, "Home"),
+            ("sites", B + "websites.html", "Websites"),
+            ("documents", LABS + "usaid/library", "Documents"),
+            ("files", LABS + "usaid/", "Pages & files"),
             ("search", B + "search/", "Search"),
             ("about", B + "about.html", "About"),
             ("labs", LABS, "Wayback Labs"),
@@ -2499,7 +2502,7 @@ def counts():
 <p>That leaves {len(rows) - len(names)} of the {len(rows)} names not rebuilt. <a href="{B}hosts/">See the list of all {len(rows)}, what each was, and which are rebuilt</a>.</p>"""
 
 
-def index():
+def websites():
     listed = {i[0] for _, _, _, items in GROUPS for i in items}
     cards = []
     for gid, gt, gd, items in GROUPS:
@@ -2569,7 +2572,72 @@ def index():
 </section>
 </div>
 {FILTER_JS}"""
-    return page(TITLE, body, DESC, "home", "", home=True)
+    return page(f"Websites · {TITLE}", body, DESC, "sites", "websites.html", home=True)
+
+
+FRONT_CSS = """
+.fr{max-width:1080px;margin:0 auto;padding:0 18px 36px;font:16px/1.45 var(--f)}
+.fr h2.big{font:300 clamp(28px,4vw,40px)/1.15 var(--f);margin:30px 0 6px}
+.fr .lede{color:var(--mut);max-width:46em;margin:0 0 20px}
+.sbox{background:var(--card);border:1px solid var(--rule);border-radius:12px;padding:16px}
+.sbox fieldset{border:0;margin:0 0 10px;padding:0;display:flex;flex-wrap:wrap;gap:8px}.sbox legend{font-weight:700;padding:0;margin-bottom:8px}
+.sbox label{border:1px solid var(--rule);border-radius:99px;padding:6px 14px;cursor:pointer;display:flex;gap:6px;align-items:center}
+.sbox label:has(input:checked){border-color:var(--btn);background:var(--tint);font-weight:600}
+.srow{display:flex;gap:10px;flex-wrap:wrap}.srow input{flex:1 1 16rem;min-width:0;font:inherit;padding:11px 12px;border:1px solid var(--mut);border-radius:8px;background:var(--bg);color:var(--ink)}
+.srow button{font:700 16px var(--f);background:var(--btn);color:#fff;border:0;border-radius:8px;padding:11px 26px;cursor:pointer}
+.doors{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:16px;margin:26px 0}
+.door{background:var(--card);border:1px solid var(--rule);border-top:5px solid var(--c);border-radius:12px;padding:18px;display:flex;flex-direction:column}
+.door h3{margin:0;font:700 22px/1.2 var(--f)}.door .num{font-size:32px;font-weight:700;margin:8px 0 0}.door .num small{font-size:15px;font-weight:600;color:var(--mut)}
+.door p{margin:8px 0 12px}.door h4{font-size:13px;text-transform:uppercase;letter-spacing:.05em;color:var(--mut);margin:6px 0}
+.door ul{list-style:none;display:flex;flex-wrap:wrap;gap:6px;margin:0 0 16px;padding:0}
+.door li a{display:inline-block;border:1px solid var(--rule);border-radius:99px;padding:4px 11px;font-size:15px;text-decoration:none}
+.door a.go{margin-top:auto;text-align:center;background:var(--c);color:#fff;text-decoration:none;font-weight:700;border-radius:8px;padding:10px}
+"""
+# Addresses that used to mean the list of sites go on to it, with whatever they asked for.
+MOVED = '<script>if(/[?&](show|q|scope)=/.test(location.search))location.replace("websites.html"+location.search+location.hash)</script>\n'
+
+
+def front():
+    u = LABS + "usaid/"
+
+    def chips(items):
+        return "".join(f'<li><a href="{h}">{html.escape(n)}</a></li>' for n, h in items)
+
+    def door(colour, title, num, unit, text, head, items, href, go):
+        return (f'<section class="door" style="--c:{colour}"><h3>{title}</h3><p class="num">{num} <small>{unit}</small></p><p>{text}</p>'
+                f'<h4>{head}</h4><ul>{chips(items)}</ul><a class="go" href="{href}">{go}</a></section>')
+
+    w = B + "websites.html?show="
+    doors = (
+        door("#a8431b", "Visit a website", _N, "rebuilt sites", "Browse a site with its own pages and menus, much as visitors saw it.", "Popular starting points",
+             [("Health", w + "health"), ("Food and farming", w + "food"), ("Education", w + "education"), ("Kenya", w + "kenya"), ("Afghanistan", w + "afghanistan"), ("Haiti", w + "haiti")],
+             B + "websites.html", "All websites")
+        + door("#002f6c", "Find a document", f"{_C['library']:,}", "searchable PDFs", "Filter evaluations, reports and fact sheets by year, language, country and topic.", "By topic",
+               [("Health", u + "library?topic=Health"), ("Agriculture and food", u + "library?topic=Agriculture+and+food"), ("Education", u + "library?topic=Education"),
+                ("Economy and trade", u + "library?topic=Economy+and+trade"), ("Evaluations", u + "library?kind=Evaluation+or+assessment")],
+               u + "library", "All documents")
+        + door("#0f766e", "Look up a page or file", "4.25 million", "items", "Saved pages, videos, images and files, and whether and when they disappeared.", "Start from",
+               [("Gone after Jan 20, 2025", u + "gone-after"), ("Videos", u + "videos"), ("The site’s menu", u + "menu"), ("Timeline", u + "story")],
+               u, "Explore everything")
+    )
+    where = {"library": u + "library", "sites": B + "search/", "pages": u + "search"}
+    body = f"""<div class="fr">
+<h2 class="big">USAID’s public record, from the Wayback Machine</h2>
+<p class="lede">Visit its websites as they were, read its documents, or find out what happened to a particular page. <a href="{B}about.html">About these rebuilds</a>.</p>
+<form class="sbox" id="s" action="{where['library']}" role="search">
+<fieldset><legend>Search</legend>
+<label><input type="radio" name="in" value="library" checked> Inside documents</label>
+<label><input type="radio" name="in" value="sites"> Rebuilt websites</label>
+<label><input type="radio" name="in" value="pages"> Titles and addresses of everything</label></fieldset>
+<div class="srow"><input type="search" name="q" aria-label="Search words" placeholder="For example: malaria, land tenure, Kenya"><button>Search</button></div>
+</form>
+<div class="doors">{doors}</div>
+</div>
+<script>(function(){{var f=document.getElementById("s"),T={json.dumps(where)};
+f.addEventListener("submit",function(e){{e.preventDefault();var w=f.elements.q.value.trim();location.href=T[f.elements["in"].value]+(w?"?q="+encodeURIComponent(w):"")}})}})();</script>"""
+    out = page(TITLE, body, DESC, "home", "", head=f"<style>{FRONT_CSS}</style>\n{MOVED}", home=True)
+    # the accessibility statement dates from a review this page has not had yet
+    return re.sub(r"<!-- explorer-checks:note -->.*?<!-- /explorer-checks:note -->\n", "", out, flags=re.S)
 
 
 def about():
@@ -2689,7 +2757,7 @@ table.hosts thead th{{border-bottom:2px solid var(--rule)}}table.hosts td:nth-ch
 </style>
 <h1>{len(rows)} host names under usaid.gov</h1>
 <p>The Wayback Machine saved pages from {len(rows)} host names under usaid.gov before January 20, 2025. Not every one was a separate website: many are staff, partner or test systems, some are early or duplicate servers, and a few are the same host written with a port number.</p>
-<p><strong>{done} of them are rebuilt. {len(rows) - done} are not.</strong> Other rebuilds listed on <a href="{B}">the front page</a> are of USAID sites on their own domain names, such as pmi.gov or agrilinks.org, and are not in this list.</p>
+<p><strong>{done} of them are rebuilt. {len(rows) - done} are not.</strong> Other rebuilds listed on <a href="{B}websites.html">the websites page</a> are of USAID sites on their own domain names, such as pmi.gov or agrilinks.org, and are not in this list.</p>
 <p>Descriptions come from the names and saved pages of each host. “Addresses saved” counts everything captured at the host, including repeats of the same content and pages that only forward or show errors. The last column is what each name did when checked on December 24, 2026; it is not given for staff and test systems.</p>
 <div class="hf" hidden id="hf"><label for="hq">Find a host or word</label> <input id="hq" type="search" autocomplete="off">
 <label for="hs">Show</label> <select id="hs"><option value="">All</option><option value="1">Rebuilt</option><option value="0">Not rebuilt</option></select>
@@ -2717,7 +2785,8 @@ if __name__ == "__main__":
     os.makedirs(os.path.join(OUT, "search"), exist_ok=True)
     os.makedirs(os.path.join(OUT, "hosts"), exist_ok=True)
     for name, text in (
-        ("index.html", index()),
+        ("index.html", front()),
+        ("websites.html", websites()),
         ("about.html", about()),
         ("search/index.html", search()),
         ("search/search.js", search_js()),
@@ -2727,7 +2796,7 @@ if __name__ == "__main__":
         open(os.path.join(OUT, name), "w", encoding="utf-8").write(text)
     open(os.path.join(OUT, "sitemap.xml"), "w").write(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-        + "".join(f"<url><loc>{SITE}{p}</loc></url>\n" for p in ("", "about.html", "hosts/"))
+        + "".join(f"<url><loc>{SITE}{p}</loc></url>\n" for p in ("", "websites.html", "about.html", "hosts/"))
         + "</urlset>\n"
     )
     open(os.path.join(OUT, "robots.txt"), "w").write(f"Sitemap: {SITE}sitemap.xml\n")

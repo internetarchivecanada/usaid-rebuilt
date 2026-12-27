@@ -10,6 +10,7 @@ import argparse, datetime, json, os, subprocess
 PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "counts.json")
 QUERY = """select json_build_object(
   'total', count(*),
+  'library', (select count(*) from pdf_facet),
   'searchable', count(*) filter (where t.words > 0),
   'gone', count(*) filter (where t.words > 0 and l.verdict = 'gone'),
   'unsure', count(*) filter (where t.words > 0 and l.verdict = 'unknown'),
