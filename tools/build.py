@@ -2584,6 +2584,7 @@ FRONT_CSS = """
 .sbox label{border:1px solid var(--rule);border-radius:99px;padding:6px 14px;cursor:pointer;display:flex;gap:6px;align-items:center}
 .sbox label:has(input:checked){border-color:var(--btn);background:var(--tint);font-weight:600}
 .srow{display:flex;gap:10px;flex-wrap:wrap}.srow input{flex:1 1 16rem;min-width:0;font:inherit;padding:11px 12px;border:1px solid var(--mut);border-radius:8px;background:var(--bg);color:var(--ink)}
+.srow input::placeholder{color:var(--mut);opacity:1}
 .srow button{font:700 16px var(--f);background:var(--btn);color:#fff;border:0;border-radius:8px;padding:11px 26px;cursor:pointer}
 .doors{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:16px;margin:26px 0}
 .door{background:var(--card);border:1px solid var(--rule);border-top:5px solid var(--c);border-radius:12px;padding:18px;display:flex;flex-direction:column}
