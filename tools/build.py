@@ -2618,7 +2618,7 @@ def front():
                 ("Economy and trade", u + "library?topic=Economy+and+trade"), ("Evaluations", u + "library?kind=Evaluation+or+assessment")],
                u + "library", "All documents")
         + door("#0f766e", "Look up a page or file", "4.25 million", "items", "Saved pages, videos, images and files, and whether and when they disappeared.", "Start from",
-               [("Gone after Jan 20, 2025", u + "gone-after"), ("Videos", u + "videos"), ("The site’s menu", u + "menu"), ("Timeline", u + "story")],
+               [("Press releases", u + "press"), ("Gone after Jan 20, 2025", u + "gone-after"), ("Videos", u + "videos"), ("The site’s menu", u + "menu"), ("Timeline", u + "story")],
                u, "Explore everything")
     )
     where = {"library": u + "library", "sites": B + "search/", "pages": u + "search"}
