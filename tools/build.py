@@ -2280,6 +2280,7 @@ def page(title, body, desc, cur, path, head="", home=False):
             ("sites", B + "websites.html", "Websites"),
             ("documents", LABS + "usaid/library", "Documents"),
             ("files", LABS + "usaid/", "Pages & files"),
+            ("press", LABS + "usaid/press", "Press Releases"),
             ("search", B + "search/", "Search"),
             ("about", B + "about.html", "About"),
             ("labs", LABS, "Wayback Labs"),
